@@ -149,15 +149,15 @@ Thirty-seven reflective markers were placed on anatomical landmarks after the re
 | Index | Marker | Index | Marker |
 |-------|--------|-------|--------|
 | 1 | Forehead | 2/3 | Temple (R/L) |
-| 4/5 | Acromion — shoulder points (R/L) | 6 | C7 — spinous process of the 7th cervical vertebra (base of neck) |
-| 7 | Suprasternal notch (base of throat) | 8 | T8 — spinous process of the 8th thoracic vertebra (mid-back, below shoulder blades) |
-| 9 | Xiphoid process (bottom tip of breastbone) | 10/11 | Lateral epicondyle — outer elbows (R/L) |
-| 12/13 | Medial epicondyle — inner elbows (R/L) | 14/15 | Radial styloid — wrists, thumb side (R/L) |
-| 16/17 | Ulnar styloid — wrists, pinky side (R/L) | 18/19 | ASIS — anterior superior iliac spine, front of hip bones (R/L) |
-| 20/21 | PSIS — posterior superior iliac spine, lower back dimples (R/L) | 22/23 | Patella — kneecaps (R/L) |
-| 24/25 | Lateral tibial condyle — outer upper shins (R/L) | 26/27 | Medial tibial condyle — inner upper shins (R/L) |
-| 28/29 | Lateral malleolus — outer ankle bones (R/L) | 30/31 | Medial malleolus — inner ankle bones (R/L) |
-| 32/33 | Big toe (R/L) | 34/35 | Calcaneus — heels (R/L) |
+| 4/5 | Acromion, shoulder points (R/L) | 6 | C7, spinous process of the 7th cervical vertebra (base of neck) |
+| 7 | Suprasternal notch (base of throat) | 8 | T8, spinous process of the 8th thoracic vertebra (mid-back, below shoulder blades) |
+| 9 | Xiphoid process (bottom tip of breastbone) | 10/11 | Lateral epicondyle, outer elbows (R/L) |
+| 12/13 | Medial epicondyle, inner elbows (R/L) | 14/15 | Radial styloid, wrists, thumb side (R/L) |
+| 16/17 | Ulnar styloid, wrists, pinky side (R/L) | 18/19 | ASIS, anterior superior iliac spine, front of hip bones (R/L) |
+| 20/21 | PSIS, posterior superior iliac spine, lower back dimples (R/L) | 22/23 | Patella, kneecaps (R/L) |
+| 24/25 | Lateral tibial condyle, outer upper shins (R/L) | 26/27 | Medial tibial condyle, inner upper shins (R/L) |
+| 28/29 | Lateral malleolus, outer ankle bones (R/L) | 30/31 | Medial malleolus, inner ankle bones (R/L) |
+| 32/33 | Big toe (R/L) | 34/35 | Calcaneus, heels (R/L) |
 | 36/37 | Right-side identifiers | | |
 
 </details>
@@ -212,7 +212,7 @@ The numbers in the figure start at 1, those in the table at 0.
 
 | Activity | Tag structure | Values |
 |---|---|---|
-| Push / Pull | `[relation]` | `gc` (getting close) or `gf` (getting far) — direction relative to camera `c1`, which stands at the end of the path |
+| Push / Pull | `[relation]` | `gc` (getting close) or `gf` (getting far): direction relative to camera `c1`, which stands at the end of the path |
 | Stand | `na` | No task parameters apply; the tag is fixed as non-applicable |
 | Walk | `[relation][view]` | `relation`: `gc`/`gf` as above. `view`: `cv` (close-up view, cameras repositioned 2 m from the path center for the second half of the walking trials) or `rv` (regular view, default camera positions) |
 | Lift / Carry | `[size][direction][location][state]` | `size`: `s` (small), `m` (medium), `l` (large). `direction`: `r2l` (right-to-left) or `l2r` (left-to-right). `location`: `a` (adjacent shelves) or `d` (distant shelves). `state`: `f` (fixed cameras) or `m` (moving cameras) |

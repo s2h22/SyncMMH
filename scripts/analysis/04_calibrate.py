@@ -1,3 +1,6 @@
+"""Camera position and lens of every participant and camera, estimated from the named walking recordings.
+Usage: 04_calibrate.py 2 3 ... 25"""
+
 import sys
 import numpy as np
 import pandas as pd

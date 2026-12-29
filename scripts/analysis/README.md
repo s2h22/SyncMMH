@@ -21,7 +21,7 @@ Run the scripts from this folder.
 
 | Step | Script | Result |
 |---|---|---|
-| 1 | `01_inventory.py` (V), `02_pose_index.py`, `00_camera_mode.py` (V), `03_match.py` | Videos paired with motion capture recordings. Run `03` before `00`. |
+| 1 | `01_inventory.py` (V), `02_pose_index.py`, `03_match.py`, `00_camera_mode.py` (V) | Videos paired with motion capture recordings, and the camera settings |
 | 2 | `label_stats.py`, `07_label_all.py`; `06_label_validate.py 25 12 10 11` | Marker names for unnamed recordings, and a test against hand labels |
 | 3 | `04_calibrate.py 2 3 ... 25`, `08_lens.py`, `11_superview.py`, `12_cameras.py` | Lens model and camera positions from walking. `superview.npy` must not exist before `11`. |
 | 4 | `10_sync_group.py`, then `SPLIT=1 10_sync_group.py` | Time offsets; the second run gives lifts one camera position per box size and shelf layout |
