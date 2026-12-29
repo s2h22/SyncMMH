@@ -9,9 +9,9 @@ DELAYED_UNIT = "1115"  # last digits of the serial number of the camera whose so
 N = {}
 J = json.load(open(W + "decisions.json"))
 G = pd.read_parquet(W + "segments.parquet")
-G = G[G.subject != 1]
+G = G[(G.subject != 1) & (G.activity != "sit")]
 O = pd.read_parquet(W + "match.parquet")
-O = O[O.subject != 1]
+O = O[(O.subject != 1) & (O.act != "sit")]
 
 
 def tiers(R):
@@ -33,7 +33,7 @@ w["act"] = "walk"
 vid = O.groupby("act").apply(lambda x: len(x[["cam", "file", "params"]].drop_duplicates()))
 U = pd.concat([T[["s", "cam", "act", "mocap", "A", "B"]], w[["s", "cam", "act", "mocap", "A", "B"]]])
 tab = []
-for k in ("lift", "push", "pull", "walk", "stand", "sit"):
+for k in ("lift", "push", "pull", "walk", "stand"):
     q = U[U.act == k]
     tab.append(
         dict(act=k, videos=int(vid[k]), A=int(q.A.sum()), B=int(q.B.sum()), share=float((q.A | q.B).sum() / vid[k]))
@@ -87,8 +87,8 @@ try:
         in3=float((d.abs() <= 3).mean()),
         r=float(np.corrcoef(s.sound, s["sync"])[0, 1]),
     )
-    U = pd.read_parquet(W + "audio_cam.parquet")
-    u = U[U.CASN.astype(str).str.endswith(DELAYED_UNIT)]
+    Z = pd.read_parquet(W + "audio_cam.parquet")
+    u = Z[Z.CASN.astype(str).str.endswith(DELAYED_UNIT)]
     bad = set(zip(u.mocap, u.cam))
     k = ~np.array([((m, a) in bad) or ((m, b) in bad) for m, a, b in zip(s.mocap, s.a, s.b)])
     e = (s.sound - s["sync"])[k].abs()
@@ -99,7 +99,7 @@ try:
         p95_x=float(e.quantile(0.95)),
         unit=float(u.e.abs()[u.e.abs() > 2.5].median()),
         unit_share=float((u.e.abs() > 2.5).mean()),
-        late_all=int((U.e.abs() > 2.5).sum()),
+        late_all=int((Z.e.abs() > 2.5).sum()),
         late_unit=int((u.e.abs() > 2.5).sum()),
     )
 except Exception as x:
@@ -109,6 +109,9 @@ N["je"] = json.load(open(W + "joint_error.json"))
 views = G.groupby(["subject", "activity", "params", "cam"]).size()
 N["motions"] = {k: int(v) for k, v in views.groupby(level=[0, 1, 2]).max().groupby(level=1).sum().items()}
 N["views_act"] = {k: int(v) for k, v in views.groupby(level=1).sum().items()}
+V = U[(U.A | U.B) & (U.act != "sit")].merge(O[["cam", "file", "subject", "act", "params", "mocap"]], left_on=["s", "cam", "act", "mocap"], right_on=["subject", "cam", "act", "mocap"])
+V = G.merge(V[["subject", "cam", "act", "file", "params"]].drop_duplicates(), left_on=["subject", "cam", "activity", "file", "params"], right_on=["subject", "cam", "act", "file", "params"])
+N["ver"] = dict(views=len(V), lift=float((V.activity == "lift").mean()), hours=float((V.end - V.start + 1).sum() / 59.94 / 3600))
 N["dec"] = J
 json.dump(N, open(W + "numbers.json", "w"), indent=1)
 print(json.dumps({k: v for k, v in N.items() if k != "dec"}, indent=None)[:3500])

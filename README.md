@@ -1,23 +1,24 @@
 # SyncMMH: synchronized motion capture and video-based pose for manual material handling
 
-SyncMMH pairs marker-based motion capture with human pose estimated from up to five cameras while 24 people (12 men, 12 women) lift, carry, push, pull, walk, sit, and stand. Each paired video is listed with a time offset and a verification tier, so you can choose how strict to be.
+SyncMMH pairs marker-based motion capture with human pose estimated from up to five cameras while 24 people (12 men, 12 women) lift, carry, push, pull, walk, and stand. The recordings with verified timing are ready to use: motion capture and pose in one file, on one time axis, with a table that describes every motion.
 
 | | |
 |---|---|
-| Separate motions | 7,596 |
-| Camera views of those motions | 35,299 (about 27.7 hours of video) |
+| Motions with verified timing | 7,014 (6,059 lifts and carries) in 1,157 recordings |
+| Camera views of those motions | 25,044 (18.0 hours) |
+| All annotated camera views | 34,875 (25.9 hours) |
 | Lifting videos with verified timing | 81% |
 | Timing difference on held-out lift segments | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
-[Gallery](#gallery) · [Synchronization](#synchronization) · [Download](#data-download) · [Quick start](#quick-start) · [Data format](#modalities) · [Citation](#citation)
+[Gallery](#gallery) · [Get the dataset](#get-the-dataset) · [Synchronization](#synchronization) · [Download](#data-download) · [Quick start](#quick-start) · [Data format](#modalities) · [Citation](#citation)
 
 ## Gallery
 
 <p align="center">
-  <img src="visualization/lift.gif" width="820" alt="Lifting a box between shelves, seen in 3D and from five cameras">
+  <img src="visualization/lift.gif" width="820" alt="Lifting a box between shelves, seen in 3D and from four cameras">
 </p>
 
-Orange is the motion capture and blue is the pose BlazePose found in the video. The motion capture is projected into each camera with the estimated camera position and time offset. Participants can be identified in the videos, so only skeletons are shown.
+Orange is the motion capture and blue is the pose BlazePose found in the video. The motion capture is projected into each camera with the estimated camera position and time offset. Participants can be identified in the videos, so only skeletons are shown. Where the blue skeleton is missing, BlazePose found no person.
 
 <table>
   <tr>
@@ -29,18 +30,72 @@ Orange is the motion capture and blue is the pose BlazePose found in the video. 
     <td width="50%"><img src="visualization/walk.gif" width="100%" alt="Walking"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="visualization/stand.gif" width="100%" alt="Standing up"></td>
-    <td width="50%" valign="middle">There is no sitting example. People move too little while sitting to verify the timing, and only 2% of the sitting videos passed the checks.</td>
+    <td colspan="2" align="center"><img src="visualization/stand.gif" width="50%" alt="Standing"></td>
   </tr>
 </table>
 
 ## Dataset at a glance
 
 <p align="center">
-  <img src="figures/dataset_overview.png" width="640" alt="Trials and frames by activity and camera view">
+  <img src="figures/dataset_overview.png" width="640" alt="Camera views and frames with verified timing, by activity and camera">
 </p>
 
-Every camera view is counted separately, and pilot participant `s1` is left out. The counts come from `scripts/dataset_summary.py`.
+Views with verified timing (tiers A and B). Every camera that recorded a motion adds one view, and pilot participant `s1` is left out. The counts and the figure come from `scripts/dataset_summary.py`.
+
+## Get the dataset
+
+The recordings are attached to the [latest release](https://github.com/s2h22/SyncMMH/releases/latest), one zip file per participant (1.5 GB in total). Unzip them in `data/`. One recording is included as a sample, so the code below runs right after cloning.
+
+```
+data/
+├── motions.csv            one row per motion: activity, box, direction, start and end, hand heights, cameras
+├── views.csv              one row per motion and camera: video frames, time offset, tier
+├── recordings.csv         one row per motion capture recording
+├── sample/s03_push_01.npz
+└── recordings/s02/s02_lift_01.npz, ...   (from the release)
+```
+
+```python
+import sys, pandas as pd
+sys.path.append("scripts")
+from load_recording import Recording
+
+r = Recording("data/sample/s03_push_01.npz")
+mocap, pose = r.aligned("c1")       # both (n_frames, 16, 3): the same 16 joints at the same instants
+print(r.cameras, r.joint_names)
+
+motions = pd.read_csv("data/motions.csv")
+low_lifts = motions[(motions.activity == "lift") & (motions.start_hand_height_cm < 75)]
+m = low_lifts.iloc[0]               # joints of this lift: joints[int(m.start_sample):int(m.end_sample) + 1]
+```
+
+**Recording file (`.npz`)**
+
+| Array | Meaning |
+|---|---|
+| `markers` | `(n_samples, 37, 3)`: marker positions in meters at 60 Hz, `NaN` where a marker was hidden. X is mediolateral, Y up, Z along the walkway |
+| `joints` | `(n_samples, 16, 3)`: joint positions derived from the markers, as used in the analysis. Elbows, wrists, knees, and ankles are midpoints of the medial and lateral markers, hips come from a regression on the pelvis markers (Harrington et al., 2007), and shoulders, heels, and toes are single markers. Gaps are filled only when short (0.2 s, or 1 s when the other marker of a pair is visible) |
+| `c1_frame` | Video frame index (from 0) of every pose from camera 1. The same arrays exist for each camera with verified timing |
+| `c1_mocap_sample` | The motion capture sample (fractional, from 0) at the instant of that frame |
+| `c1_world`, `c1_image` | `(n_frames, 22, 3)`: unfiltered BlazePose result, in meters with the origin at the hips, and in image coordinates from 0 to 1 |
+| `c1_camera` | Camera parameters for `project` in `scripts/analysis/synclib.py` (not available for walking) |
+| `marker_names`, `joint_names`, `keypoint_names` | Names of the 37 markers, 16 joints, and 22 BlazePose keypoints |
+
+Video frames without a pose are left out, so check `c1_frame` for gaps.
+
+**Motion table (`motions.csv`)**
+
+| Column | Meaning |
+|---|---|
+| `motion`, `recording`, `participant` | Identifiers. `s02_lift_01_003` is the third motion of recording `s02_lift_01` |
+| `activity` | `lift`, `carry`, `walk`, `push`, `pull`, or `stand` |
+| `box`, `direction`, `shelves` | Box size, direction of the lift, and adjacent or distant shelves. For walking and the cart, `direction` is toward or away from camera 1 |
+| `layout` | Walking only: regular or close-up camera positions |
+| `start_sample`, `end_sample`, `duration_s` | Extent in the motion capture (median of the cameras) and duration |
+| `start_hand_height_cm`, `end_hand_height_cm` | Lifts and carries: height of the hands above the floor from motion capture, empty where markers were hidden |
+| `cameras` | Cameras with verified timing |
+
+In `recordings.csv`, `marker_names` tells whether the markers were named by hand or automatically, and `missing_markers` is the share of hidden markers. The pose of the five further models in `data/pose_3d/` uses the same video frames: match `camera`, `task_parameters`, and `video` with `views.csv`, then use `offset_frames + rate * frame`.
 
 ## Synchronization
 
@@ -73,7 +128,6 @@ Walking trials share one camera position across many short recordings. Their tie
 | Pull | 431 | 122 | 68% |
 | Walk | 1,754 | 494 | 84% |
 | Stand | 47 | 65 | 29% |
-| Sit | 5 | 2 | 2% |
 
 As a check that does not use pose at all, the time between cameras was also measured from their sound for 872 camera pairs. The median difference from the table was 1.1 frames. One camera unit recorded sound about 4 frames apart from its own images in part of the sessions. Without that unit, 98% of pairs agreed within 3 frames.
 
@@ -81,19 +135,20 @@ As a check that does not use pose at all, the time between cameras was also meas
 
 - All videos were recorded in the GoPro **SuperView** mode, which stretches the image sideways, most strongly near the edges. A pinhole or purely radial lens model does not fit.
 - Cameras were moved between some box sizes and shelf layouts. Use a separate camera position for each combination.
-- Twelve close-up walking trials of `s25`, camera 1, are labeled as regular view (`rv`) in `data/metadata.txt` and in the pose files. `data/sync/label_corrections.csv` lists the correct labels. The original identifiers are unchanged so that the files still match each other.
+- Fourteen videos have a wrong label in `data/metadata.txt` and in the pose files: twelve close-up walking trials of `s25`, camera 1, are labeled as regular view (`rv`), and one push and one pull of `s15`, camera 2, are swapped. `data/sync/label_corrections.csv` lists the correct labels, which `motions.csv` and `views.csv` already use. The original identifiers are unchanged so that the files still match each other.
 - The released BlazePose output covers about 79% of the annotated frames.
 
 ## Data Download
 
-The large data files are hosted externally. See the [Modalities](#modalities) section below for download links and the folder structure to use after downloading.
+Most users only need the [recordings with verified timing](#get-the-dataset). The complete source files are listed here. The large ones are hosted externally. See the [Modalities](#modalities) section below for download links and the folder structure to use after downloading.
 
 | Component | Size | Format | Host | Remark |
 |---|---|---|---|---|
-| Motion capture | 304 GB | `.trc` + Cortex-associated files | Available upon request — contact the author ([apps.ehee@gmail.com](mailto:apps.ehee@gmail.com)) | `.trc` (coordinate data) plus Cortex auxiliary files (`.add`, `.cap`, `.trb`) and mocap camera video (`.avi`) |
+| Recordings with verified timing | 1.5 GB | `.npz` | [Latest release](https://github.com/s2h22/SyncMMH/releases/latest) | Motion capture and BlazePose on one time axis |
+| Original motion capture | 304 GB | `.trc` + Cortex-associated files | Available upon request — contact the author ([apps.ehee@gmail.com](mailto:apps.ehee@gmail.com)) | `.trc` (coordinate data) plus Cortex auxiliary files (`.add`, `.cap`, `.trb`) and mocap camera video (`.avi`) |
 | Pose (all cameras) | 1.80 GB (zipped) | `.txt` | [Google Drive](https://drive.google.com/file/d/1kFead_cqOQhWXmUuxC7emiEo0Fn1GDDw/view?usp=sharing) | 4 files after unzipping: `raw_poses_3d_normalized.txt` (1.76 GB), `raw_poses_3d_world.txt` (1.85 GB), `pre_processed_poses_3d_normalized.txt` (1.82 GB), `pre_processed_poses_3d_world.txt` (1.91 GB) |
 | Pose at lift start and end from five further models | 151 MB | `.npz` | Included in this repo (`data/pose_3d/`) | Lifts with verified timing only; see [below](#further-pose-models-npz) |
-| Metadata | 559 KB | `.txt` | Included in this repo (`data/metadata.txt`) | |
+| Metadata | 498 KB | `.txt` | Included in this repo (`data/metadata.txt`) | |
 
 ## Experimental Setup
 
@@ -103,7 +158,7 @@ Five GoPro Hero8 Black cameras (1920×1080, 59.94 Hz, SuperView) and a 14-camera
   <img src="figures/experimental_layout.png" width="460" alt="Camera and shelf layout seen from above">
 </p>
 
-Seven tasks were recorded across five sessions (with a 10-min break between sessions): pushing and pulling a cart, sitting and standing, walking, lifting, and carrying.
+The dataset covers six tasks: pushing and pulling a cart, standing, walking, lifting, and carrying.
 
 ## Quick start
 
@@ -135,7 +190,7 @@ The activity and experimental conditions for each trial are encoded into a **tri
 
 | Field | Values |
 |---|---|
-| `activity` | `push`, `pull`, `sit`, `stand`, `walk`, `lift`, `carry` |
+| `activity` | `push`, `pull`, `stand`, `walk`, `lift`, `carry` |
 | `camera` | `c1`–`c5` |
 | `subject` | `s2`–`s25` |
 | `filename` | GoPro video filename (e.g., `GH010014`) |
@@ -145,7 +200,7 @@ The activity and experimental conditions for each trial are encoded into a **tri
 | Activity | Tag structure | Values |
 |---|---|---|
 | Push / Pull | `[relation]` | `gc` (getting close) or `gf` (getting far) — direction relative to camera `c1`, which stands at the end of the path |
-| Sit / Stand | `na` | No task parameters apply; the tag is fixed as non-applicable |
+| Stand | `na` | No task parameters apply; the tag is fixed as non-applicable |
 | Walk | `[relation][view]` | `relation`: `gc`/`gf` as above. `view`: `cv` (close-up view, cameras repositioned 2 m from the path center for the second half of the walking trials) or `rv` (regular view, default camera positions) |
 | Lift / Carry | `[size][direction][location][state]` | `size`: `s` (small), `m` (medium), `l` (large). `direction`: `r2l` (right-to-left) or `l2r` (left-to-right). `location`: `a` (adjacent shelves) or `d` (distant shelves). `state`: `f` (fixed cameras) or `m` (moving cameras) |
 
@@ -157,7 +212,7 @@ Raw multi-view video (1.24 TB, five cameras; see [Experimental Setup](#experimen
 
 ### 1. Motion Capture (`.trc`)
 
-3D motion capture data (304 GB total, `.trc` and Cortex-associated files). Available upon request — contact the author ([apps.ehee@gmail.com](mailto:apps.ehee@gmail.com)).
+Original motion capture files (304 GB total, `.trc` and Cortex-associated files). The positions of all markers in the recordings with verified timing are in the [release](#get-the-dataset). The original files are available upon request — contact the author ([apps.ehee@gmail.com](mailto:apps.ehee@gmail.com)).
 
 - **System**: Cortex v7.02.1815 (Motion Analysis Corp.), 14 infrared cameras, 60 Hz
 - **Markers**: 37 reflective markers (ISB placement; [Wu et al., 2002](https://doi.org/10.1016/S0021-9290(01)00222-6), [2005](https://doi.org/10.1016/j.jbiomech.2004.05.042))
@@ -188,7 +243,7 @@ Thirty-seven reflective markers were attached to anatomical landmarks following 
 
 </details>
 
-Motion capture was recorded at 60 Hz. Use `data/sync/sync_offsets.csv` to align it with the video. For lifting tasks (Session 4), participants lifted three box sizes between two adjacent five-level shelves (small/medium) or four-level shelves (large).
+Motion capture was recorded at 60 Hz. Use `data/sync/sync_offsets.csv` to align it with the video. For lifting tasks, participants lifted three box sizes between two adjacent five-level shelves (small/medium) or four-level shelves (large).
 
 | Shelf | Boxes | Height of each level above the floor (m) |
 |---|---|---|
@@ -215,7 +270,7 @@ data/
 - **Shape after loading**: `(n_frames, 22, 3)`
 - **Coordinate system**: Origin at hip midpoint; X = mediolateral, Y = vertical, Z = anterior-posterior (m for `_world`, image-space for `_normalized` — see below)
 - **`raw_` vs `pre_processed_`**: `raw_` is the direct BlazePose output; `pre_processed_` has a zero-phase 5th-order Butterworth low-pass filter applied at 3 Hz
-- **File structure**: each file is a sequence of blocks — a header line `<camera>-<subject>-<task parameters>-<filename>.MP4;<activity class>` (`activity class`: `0`=push, `1`=pull, `2`=sit, `3`=stand, `4`=walk, `5`=lift, `6`=carry — note this header line omits the `push_`/`lift_`/etc. activity prefix that `data/metadata.txt` identifiers have; the numeric class is the only activity marker here) followed by one line per tracked frame, `<frame_index>;<66 comma-separated values>` (66 = 22 keypoints × 3 X/Y/Z coordinates, see below). A blank line separates blocks; lifting/carrying recordings contain multiple blocks per file (one per trial), matching the multi-trial identifiers described in [File Naming Convention](#file-naming-convention)
+- **File structure**: each file is a sequence of blocks — a header line `<camera>-<subject>-<task parameters>-<filename>.MP4;<activity class>` (`activity class`: `0`=push, `1`=pull, `3`=stand, `4`=walk, `5`=lift, `6`=carry; blocks of class `2` are not part of the dataset and can be skipped — note this header line omits the `push_`/`lift_`/etc. activity prefix that `data/metadata.txt` identifiers have; the numeric class is the only activity marker here) followed by one line per tracked frame, `<frame_index>;<66 comma-separated values>` (66 = 22 keypoints × 3 X/Y/Z coordinates, see below). A blank line separates blocks; lifting/carrying recordings contain multiple blocks per file (one per trial), matching the multi-trial identifiers described in [File Naming Convention](#file-naming-convention)
 
 <p align="center">
   <img src="figures/blazepose_keypoints.png" width="240" alt="The 22 BlazePose keypoints">

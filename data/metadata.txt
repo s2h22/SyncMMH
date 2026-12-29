@@ -37,15 +37,6 @@ push_c1-s2-gc-GH010084
 pull_c1-s2-gf-GH010085
 75/559
 
-sit_c1-s2-na-GH010086
-89/889
-
-sit_c1-s2-na-GH010087
-55/899
-
-sit_c1-s2-na-GH010088
-55/899
-
 stand_c1-s2-na-GH010092
 65/911
 
@@ -531,18 +522,6 @@ pull_c1-s3-gf-GH010141
 push_c1-s3-gc-GH010142
 116/370
 
-sit_c1-s3-na-GH010143
-10/900
-
-sit_c1-s3-na-GH010144
-11/907
-
-sit_c1-s3-na-GH010145
-34/904
-
-sit_c1-s3-na-GH010146
-24/906
-
 walk_c1-s3-gfrv-GH010151
 51/331
 
@@ -972,18 +951,6 @@ push_c1-s4-gf-GH010190
 pull_c1-s4-gc-GH010191
 100/497
 
-sit_c1-s4-na-GH010192
-10/892
-
-sit_c1-s4-na-GH010193
-10/897
-
-sit_c1-s4-na-GH010194
-10/922
-
-sit_c1-s4-na-GH010195
-10/901
-
 push_c1-s4-gc-GH010196
 103/365
 
@@ -1383,18 +1350,6 @@ push_c1-s5-gc-GH010254
 
 pull_c1-s5-gf-GH010255
 101/439
-
-sit_c1-s5-na-GH010256
-10/907
-
-sit_c1-s5-na-GH010257
-10/906
-
-sit_c1-s5-na-GH010258
-10/896
-
-sit_c1-s5-na-GH010259
-10/870
 
 stand_c1-s5-na-GH010260
 10/874
@@ -1797,18 +1752,6 @@ pull_c1-s6-gf-GH010313
 
 push_c1-s6-gc-GH010314
 138/342
-
-sit_c1-s6-na-GH010315
-10/910
-
-sit_c1-s6-na-GH010316
-10/905
-
-sit_c1-s6-na-GH010317
-10/884
-
-sit_c1-s6-na-GH010318
-10/907
 
 stand_c1-s6-na-GH010319
 10/917
@@ -2264,18 +2207,6 @@ pull_c1-s7-gf-GH010376
 
 push_c1-s7-gc-GH010377
 185/481
-
-sit_c1-s7-na-GH010378
-10/911
-
-sit_c1-s7-na-GH010379
-10/907
-
-sit_c1-s7-na-GH010380
-10/909
-
-sit_c1-s7-na-GH010381
-10/911
 
 stand_c1-s7-na-GH010382
 10/914
@@ -3088,18 +3019,6 @@ pull_c1-s9-gf-GH010511
 push_c1-s9-gc-GH010512
 215/503
 
-sit_c1-s9-na-GH010513
-10/915
-
-sit_c1-s9-na-GH010514
-10/911
-
-sit_c1-s9-na-GH010515
-10/910
-
-sit_c1-s9-na-GH010516
-10/909
-
 stand_c1-s9-na-GH010517
 10/907
 
@@ -3551,18 +3470,6 @@ pull_c1-s10-gf-GH010574
 
 push_c1-s10-gc-GH010575
 92/341
-
-sit_c1-s10-na-GH010576
-10/906
-
-sit_c1-s10-na-GH010577
-10/902
-
-sit_c1-s10-na-GH010578
-10/907
-
-sit_c1-s10-na-GH010579
-10/910
 
 stand_c1-s10-na-GH010580
 10/903
@@ -4039,18 +3946,6 @@ push_c1-s11-gf-GH010630
 
 pull_c1-s11-gc-GH010631
 160/632
-
-sit_c1-s11-na-GH010632
-10/895
-
-sit_c1-s11-na-GH010633
-10/902
-
-sit_c1-s11-na-GH010634
-10/891
-
-sit_c1-s11-na-GH010635
-10/881
 
 stand_c1-s11-na-GH010636
 10/904
@@ -4918,18 +4813,6 @@ pull_c1-s13-gf-GH010776
 push_c1-s13-gc-GH010777
 123/355
 
-sit_c1-s13-na-GH010778
-10/902
-
-sit_c1-s13-na-GH010779
-10/914
-
-sit_c1-s13-na-GH010780
-10/903
-
-sit_c1-s13-na-GH010781
-10/906
-
 stand_c1-s13-na-GH010782
 10/907
 
@@ -5453,9 +5336,6 @@ pull_c1-s14-gf-GH010845
 push_c1-s14-gc-GH010846
 121/353
 
-sit_c1-s14-na-GH010850
-10/905
-
 stand_c1-s14-na-GH010851
 10/911
 
@@ -5921,24 +5801,6 @@ pull_c1-s15-gf-GH010913
 push_c1-s15-gc-GH010914
 130/456
 
-sit_c1-s15-na-GH010915
-10/879
-
-sit_c1-s15-na-GH010916
-10/908
-
-sit_c1-s15-na-GH010917
-10/873
-
-sit_c1-s15-na-GH010918
-10/908
-
-sit_c1-s15-na-GH010919
-10/902
-
-sit_c1-s15-na-GH010920
-10/917
-
 stand_c1-s15-na-GH010921
 10/864
 
@@ -6288,18 +6150,6 @@ pull_c1-s16-gf-GH010978
 
 push_c1-s16-gc-GH010979
 93/324
-
-sit_c1-s16-na-GH010980
-10/904
-
-sit_c1-s16-na-GH010981
-10/908
-
-sit_c1-s16-na-GH010982
-10/914
-
-sit_c1-s16-na-GH010983
-10/913
 
 stand_c1-s16-na-GH010984
 10/907
@@ -6759,18 +6609,6 @@ pull_c1-s17-gf-GH011039
 
 push_c1-s17-gc-GH011040
 202/583
-
-sit_c1-s17-na-GH011041
-10/883
-
-sit_c1-s17-na-GH011042
-10/907
-
-sit_c1-s17-na-GH011043
-10/907
-
-sit_c1-s17-na-GH011044
-10/912
 
 stand_c1-s17-na-GH011045
 10/896
@@ -7561,18 +7399,6 @@ carry_c1-s18-ll2rdf-GH011149
 2631/2859
 3112/3319
 
-sit_c1-s19-na-GH011150
-10/906
-
-sit_c1-s19-na-GH011151
-10/923
-
-sit_c1-s19-na-GH011152
-10/971
-
-sit_c1-s19-na-GH011153
-10/926
-
 stand_c1-s19-na-GH011154
 10/921
 
@@ -8331,18 +8157,6 @@ pull_c1-s21-gf-GH011347
 push_c1-s21-gc-GH011348
 93/341
 
-sit_c1-s21-na-GH011349
-10/904
-
-sit_c1-s21-na-GH011350
-10/894
-
-sit_c1-s21-na-GH011351
-10/876
-
-sit_c1-s21-na-GH011352
-10/884
-
 stand_c1-s21-na-GH011353
 10/887
 
@@ -9060,18 +8874,6 @@ pull_c1-s23-gf-GH011454of3
 
 push_c1-s23-gc-GH011455of3
 108/389
-
-sit_c1-s23-na-GH011456of3
-10/882
-
-sit_c1-s23-na-GH011457of3
-10/901
-
-sit_c1-s23-na-GH011458of3
-10/902
-
-sit_c1-s23-na-GH011459of3
-10/876
 
 stand_c1-s23-na-GH011460of3
 10/1322
@@ -10226,15 +10028,6 @@ pull_c2-s1-gc-GH010039
 push_c2-s1-gf-GH010040
 190/519
 
-sit_c2-s1-na-GH010041
-10/899
-
-sit_c2-s1-na-GH010042
-10/904
-
-sit_c2-s1-na-GH010043
-10/890
-
 stand_c2-s1-na-GH010044
 10/908
 
@@ -10330,12 +10123,6 @@ push_c2-s2-gc-GH010075
 
 pull_c2-s2-gf-GH010076
 74/505
-
-sit_c2-s2-na-GH010077
-10/901
-
-sit_c2-s2-na-GH010078
-10/902
 
 stand_c2-s2-na-GH010083
 10/904
@@ -10823,18 +10610,6 @@ pull_c2-s3-gf-GH010132
 push_c2-s3-gc-GH010133
 67/423
 
-sit_c2-s3-na-GH010134
-10/907
-
-sit_c2-s3-na-GH010135
-10/907
-
-sit_c2-s3-na-GH010136
-10/910
-
-sit_c2-s3-na-GH010137
-10/913
-
 walk_c2-s3-gfrv-GH010142
 53/326
 
@@ -11246,18 +11021,6 @@ push_c2-s4-gf-GH010182
 pull_c2-s4-gc-GH010183
 132/431
 
-sit_c2-s4-na-GH010184
-10/893
-
-sit_c2-s4-na-GH010185
-10/900
-
-sit_c2-s4-na-GH010186
-10/903
-
-sit_c2-s4-na-GH010187
-10/900
-
 push_c2-s4-gc-GH010188
 118/372
 
@@ -11658,18 +11421,6 @@ push_c2-s5-gc-GH010246
 
 pull_c2-s5-gf-GH010247
 62/438
-
-sit_c2-s5-na-GH010248
-10/902
-
-sit_c2-s5-na-GH010249
-10/902
-
-sit_c2-s5-na-GH010250
-10/901
-
-sit_c2-s5-na-GH010251
-10/906
 
 stand_c2-s5-na-GH010252
 10/924
@@ -12073,18 +11824,6 @@ pull_c2-s6-gf-GH010305
 push_c2-s6-gc-GH010306
 118/391
 
-sit_c2-s6-na-GH010307
-10/920
-
-sit_c2-s6-na-GH010308
-10/912
-
-sit_c2-s6-na-GH010309
-10/890
-
-sit_c2-s6-na-GH010310
-10/904
-
 stand_c2-s6-na-GH010311
 10/911
 
@@ -12316,18 +12055,6 @@ pull_c2-s7-gf-GH010368
 
 push_c2-s7-gc-GH010369
 136/572
-
-sit_c2-s7-na-GH010370
-10/914
-
-sit_c2-s7-na-GH010371
-10/922
-
-sit_c2-s7-na-GH010372
-10/912
-
-sit_c2-s7-na-GH010373
-10/916
 
 stand_c2-s7-na-GH010374
 10/911
@@ -12796,18 +12523,6 @@ push_c2-s8-gc-GH010435
 pull_c2-s8-gf-GH010436
 47/519
 
-sit_c2-s8-na-GH010437
-10/907
-
-sit_c2-s8-na-GH010438
-10/911
-
-sit_c2-s8-na-GH010439
-10/906
-
-sit_c2-s8-na-GH010440
-10/905
-
 stand_c2-s8-na-GH010441
 10/910
 
@@ -13175,18 +12890,6 @@ pull_c2-s9-gf-GH010505
 
 push_c2-s9-gc-GH010506
 147/582
-
-sit_c2-s9-na-GH010507
-10/914
-
-sit_c2-s9-na-GH010508
-10/914
-
-sit_c2-s9-na-GH010509
-10/920
-
-sit_c2-s9-na-GH010510
-10/904
 
 stand_c2-s9-na-GH010511
 10/909
@@ -13640,18 +13343,6 @@ pull_c2-s10-gf-GH010568
 push_c2-s10-gc-GH010569
 126/423
 
-sit_c2-s10-na-GH010570
-10/905
-
-sit_c2-s10-na-GH010571
-10/903
-
-sit_c2-s10-na-GH010572
-10/906
-
-sit_c2-s10-na-GH010573
-10/903
-
 stand_c2-s10-na-GH010574
 10/908
 
@@ -14091,18 +13782,6 @@ push_c2-s11-gf-GH010624
 
 pull_c2-s11-gc-GH010625
 150/688
-
-sit_c2-s11-na-GH010626
-10/906
-
-sit_c2-s11-na-GH010627
-10/903
-
-sit_c2-s11-na-GH010628
-10/881
-
-sit_c2-s11-na-GH010629
-10/875
 
 stand_c2-s11-na-GH010630
 10/904
@@ -14975,18 +14654,6 @@ pull_c2-s13-gf-GH010767
 push_c2-s13-gc-GH010768
 120/381
 
-sit_c2-s13-na-GH010769
-10/910
-
-sit_c2-s13-na-GH010770
-10/906
-
-sit_c2-s13-na-GH010771
-10/909
-
-sit_c2-s13-na-GH010772
-10/906
-
 stand_c2-s13-na-GH010773
 10/918
 
@@ -15412,9 +15079,6 @@ pull_c2-s14-gf-GH010836
 
 push_c2-s14-gc-GH010837
 94/411
-
-sit_c2-s14-na-GH010841
-10/910
 
 stand_c2-s14-na-GH010842
 10/915
@@ -15881,24 +15545,6 @@ pull_c2-s15-gf-GH010904
 push_c2-s15-gc-GH010905
 127/482
 
-sit_c2-s15-na-GH010906
-10/873
-
-sit_c2-s15-na-GH010907
-10/871
-
-sit_c2-s15-na-GH010908
-10/902
-
-sit_c2-s15-na-GH010909
-10/907
-
-sit_c2-s15-na-GH010910
-10/886
-
-sit_c2-s15-na-GH010911
-10/931
-
 stand_c2-s15-na-GH010912
 10/878
 
@@ -16248,18 +15894,6 @@ pull_c2-s16-gf-GH010969
 
 push_c2-s16-gc-GH010970
 109/354
-
-sit_c2-s16-na-GH010971
-10/903
-
-sit_c2-s16-na-GH010972
-10/914
-
-sit_c2-s16-na-GH010973
-10/918
-
-sit_c2-s16-na-GH010974
-10/909
 
 stand_c2-s16-na-GH010975
 10/904
@@ -16717,18 +16351,6 @@ pull_c2-s17-gf-GH011030
 
 push_c2-s17-gc-GH011031
 176/668
-
-sit_c2-s17-na-GH011032
-10/874
-
-sit_c2-s17-na-GH011033
-10/909
-
-sit_c2-s17-na-GH011034
-10/906
-
-sit_c2-s17-na-GH011035
-10/918
 
 stand_c2-s17-na-GH011036
 10/901
@@ -17200,18 +16822,6 @@ pull_c2-s18-gf-GH011094
 push_c2-s18-gc-GH011095
 130/436
 
-sit_c2-s18-na-GH011096
-10/919
-
-sit_c2-s18-na-GH011097
-10/914
-
-sit_c2-s18-na-GH011098
-10/908
-
-sit_c2-s18-na-GH011099
-10/902
-
 stand_c2-s18-na-GH011100
 10/912
 
@@ -17527,18 +17137,6 @@ carry_c2-s18-ll2rdf-GH011139
 2300/2410
 2620/2850
 3093/3305
-
-sit_c2-s19-na-GH011140
-10/908
-
-sit_c2-s19-na-GH011141
-10/907
-
-sit_c2-s19-na-GH011142
-10/970
-
-sit_c2-s19-na-GH011143
-10/930
 
 stand_c2-s19-na-GH011144
 10/919
@@ -17947,18 +17545,6 @@ pull_c2-s20-gf-GH011227
 push_c2-s20-gc-GH011229
 76/306
 
-sit_c2-s20-na-GH011230
-10/903
-
-sit_c2-s20-na-GH011231
-10/922
-
-sit_c2-s20-na-GH011232
-10/904
-
-sit_c2-s20-na-GH011233
-10/922
-
 stand_c2-s20-na-GH011234
 10/908
 
@@ -18309,18 +17895,6 @@ pull_c2-s21-gf-GH011328
 
 push_c2-s21-gc-GH011329
 89/350
-
-sit_c2-s21-na-GH011330
-10/900
-
-sit_c2-s21-na-GH011331
-10/880
-
-sit_c2-s21-na-GH011332
-10/880
-
-sit_c2-s21-na-GH011333
-10/880
 
 stand_c2-s21-na-GH011334
 10/883
@@ -18680,18 +18254,6 @@ push_c2-s22-gc-GH011394
 pull_c2-s22-gf-GH011395
 113/472
 
-sit_c2-s22-na-GH011396
-10/901
-
-sit_c2-s22-na-GH011397
-10/947
-
-sit_c2-s22-na-GH011398
-10/926
-
-sit_c2-s22-na-GH011399
-10/900
-
 stand_c2-s22-na-GH011400
 10/921
 
@@ -19050,18 +18612,6 @@ pull_c2-s23-gf-GH011461
 
 push_c2-s23-gc-GH011462
 99/418
-
-sit_c2-s23-na-GH011463
-10/903
-
-sit_c2-s23-na-GH011464
-10/903
-
-sit_c2-s23-na-GH011465
-10/900
-
-sit_c2-s23-na-GH011466
-10/886
 
 stand_c2-s23-na-GH011467
 10/1328
@@ -19437,21 +18987,6 @@ pull_c2-s24-gf-GH011532
 push_c2-s24-gc-GH011533
 116/414
 
-sit_c2-s24-na-GH011534
-10/902
-
-sit_c2-s24-na-GH011535
-10/900
-
-sit_c2-s24-na-GH011536
-10/906
-
-sit_c2-s24-na-GH011537
-10/905
-
-sit_c2-s24-na-GH011538
-10/900
-
 stand_c2-s24-na-GH011539
 10/883
 
@@ -19795,18 +19330,6 @@ push_c2-s25-gc-GH011597
 
 pull_c2-s25-gf-GH011598
 82/506
-
-sit_c2-s25-na-GH011599
-10/901
-
-sit_c2-s25-na-GH011600
-10/903
-
-sit_c2-s25-na-GH011601
-10/900
-
-sit_c2-s25-na-GH011602
-10/890
 
 stand_c2-s25-na-GH011603
 10/901
@@ -20243,15 +19766,6 @@ pull_c3-s1-gc-GH010033
 push_c3-s1-gf-GH010034
 209/535
 
-sit_c3-s1-na-GH010035
-10/913
-
-sit_c3-s1-na-GH010036
-10/907
-
-sit_c3-s1-na-GH010037
-10/865
-
 stand_c3-s1-na-GH010038
 10/908
 
@@ -20326,12 +19840,6 @@ push_c3-s2-gc-GH010069of4
 
 pull_c3-s2-gf-GH010070of4
 113/480
-
-sit_c3-s2-na-GH010071of4
-10/902
-
-sit_c3-s2-na-GH010072of4
-10/909
 
 stand_c3-s2-na-GH010077of4
 10/907
@@ -20780,18 +20288,6 @@ pull_c3-s3-gf-GH010122
 push_c3-s3-gc-GH010123
 113/394
 
-sit_c3-s3-na-GH010124
-10/901
-
-sit_c3-s3-na-GH010125
-10/919
-
-sit_c3-s3-na-GH010126
-10/932
-
-sit_c3-s3-na-GH010127
-10/907
-
 walk_c3-s3-gfrv-GH010132
 30/314
 
@@ -21203,18 +20699,6 @@ push_c3-s4-gf-GH010172
 pull_c3-s4-gc-GH010173
 126/430
 
-sit_c3-s4-na-GH010174
-10/901
-
-sit_c3-s4-na-GH010175
-10/902
-
-sit_c3-s4-na-GH010176
-10/906
-
-sit_c3-s4-na-GH010177
-10/897
-
 push_c3-s4-gc-GH010178
 84/335
 
@@ -21613,18 +21097,6 @@ push_c3-s5-gc-GH010236
 
 pull_c3-s5-gf-GH010237
 95/444
-
-sit_c3-s5-na-GH010238
-10/901
-
-sit_c3-s5-na-GH010239
-10/912
-
-sit_c3-s5-na-GH010240
-10/902
-
-sit_c3-s5-na-GH010241
-10/899
 
 stand_c3-s5-na-GH010242
 10/917
@@ -22027,18 +21499,6 @@ pull_c3-s6-gf-GH010295
 
 push_c3-s6-gc-GH010296
 157/378
-
-sit_c3-s6-na-GH010297
-10/916
-
-sit_c3-s6-na-GH010298
-10/908
-
-sit_c3-s6-na-GH010299
-10/905
-
-sit_c3-s6-na-GH010300
-10/909
 
 stand_c3-s6-na-GH010301
 10/911
@@ -22494,18 +21954,6 @@ pull_c3-s7-gf-GH010358
 
 push_c3-s7-gc-GH010359
 143/557
-
-sit_c3-s7-na-GH010360
-10/905
-
-sit_c3-s7-na-GH010361
-10/919
-
-sit_c3-s7-na-GH010362
-10/914
-
-sit_c3-s7-na-GH010363
-10/919
 
 stand_c3-s7-na-GH010364
 10/908
@@ -22974,18 +22422,6 @@ push_c3-s8-gc-GH010425
 pull_c3-s8-gf-GH010426
 124/528
 
-sit_c3-s8-na-GH010427
-10/908
-
-sit_c3-s8-na-GH010428
-10/913
-
-sit_c3-s8-na-GH010429
-10/915
-
-sit_c3-s8-na-GH010430
-10/901
-
 stand_c3-s8-na-GH010431
 10/909
 
@@ -23354,18 +22790,6 @@ pull_c3-s9-gf-GH010495
 
 push_c3-s9-gc-GH010496
 138/531
-
-sit_c3-s9-na-GH010497
-10/907
-
-sit_c3-s9-na-GH010498
-10/911
-
-sit_c3-s9-na-GH010499
-10/906
-
-sit_c3-s9-na-GH010500
-10/906
 
 stand_c3-s9-na-GH010501
 10/907
@@ -23819,18 +23243,6 @@ pull_c3-s10-gf-GH010558
 push_c3-s10-gc-GH010559
 95/425
 
-sit_c3-s10-na-GH010560
-10/905
-
-sit_c3-s10-na-GH010561
-10/905
-
-sit_c3-s10-na-GH010562
-10/906
-
-sit_c3-s10-na-GH010563
-10/905
-
 stand_c3-s10-na-GH010564
 10/905
 
@@ -24274,18 +23686,6 @@ push_c3-s11-gf-GH010614
 
 pull_c3-s11-gc-GH010615
 154/636
-
-sit_c3-s11-na-GH010616
-10/883
-
-sit_c3-s11-na-GH010617
-10/906
-
-sit_c3-s11-na-GH010618
-10/906
-
-sit_c3-s11-na-GH010619
-10/870
 
 stand_c3-s11-na-GH010620
 10/874
@@ -25205,18 +24605,6 @@ pull_c3-s13-gf-GH010760
 push_c3-s13-gc-GH010761
 82/362
 
-sit_c3-s13-na-GH010762
-10/901
-
-sit_c3-s13-na-GH010763
-10/919
-
-sit_c3-s13-na-GH010764
-10/906
-
-sit_c3-s13-na-GH010765
-10/900
-
 stand_c3-s13-na-GH010766
 10/928
 
@@ -25971,24 +25359,6 @@ pull_c3-s15-gf-GH010897
 push_c3-s15-gc-GH010898
 121/461
 
-sit_c3-s15-na-GH010899
-10/881
-
-sit_c3-s15-na-GH010900
-10/908
-
-sit_c3-s15-na-GH010901
-10/867
-
-sit_c3-s15-na-GH010902
-10/903
-
-sit_c3-s15-na-GH010903
-10/908
-
-sit_c3-s15-na-GH010904
-10/912
-
 stand_c3-s15-na-GH010905
 10/889
 
@@ -26338,18 +25708,6 @@ pull_c3-s16-gf-GH010962
 
 push_c3-s16-gc-GH010963
 106/351
-
-sit_c3-s16-na-GH010964
-10/875
-
-sit_c3-s16-na-GH010965
-10/916
-
-sit_c3-s16-na-GH010966
-10/921
-
-sit_c3-s16-na-GH010967
-10/902
 
 stand_c3-s16-na-GH010968
 10/907
@@ -26804,18 +26162,6 @@ pull_c3-s17-gf-GH011023
 
 push_c3-s17-gc-GH011024
 172/662
-
-sit_c3-s17-na-GH011025
-10/863
-
-sit_c3-s17-na-GH011026
-10/907
-
-sit_c3-s17-na-GH011027
-10/907
-
-sit_c3-s17-na-GH011028
-10/903
 
 stand_c3-s17-na-GH011029
 10/878
@@ -27284,18 +26630,6 @@ pull_c3-s18-gf-GH011087
 push_c3-s18-gc-GH011088
 127/437
 
-sit_c3-s18-na-GH011089
-10/907
-
-sit_c3-s18-na-GH011090
-10/914
-
-sit_c3-s18-na-GH011091
-10/907
-
-sit_c3-s18-na-GH011092
-10/877
-
 stand_c3-s18-na-GH011093
 10/923
 
@@ -27611,18 +26945,6 @@ carry_c3-s18-ll2rdf-GH011132
 2297/2399
 2614/2810
 3090/3295
-
-sit_c3-s19-na-GH011133
-10/894
-
-sit_c3-s19-na-GH011134
-10/910
-
-sit_c3-s19-na-GH011135
-10/965
-
-sit_c3-s19-na-GH011136
-10/912
 
 stand_c3-s19-na-GH011137
 10/901
@@ -28031,18 +27353,6 @@ pull_c3-s20-gf-GH011220
 push_c3-s20-gc-GH011222
 56/296
 
-sit_c3-s20-na-GH011223
-10/896
-
-sit_c3-s20-na-GH011224
-10/920
-
-sit_c3-s20-na-GH011225
-10/892
-
-sit_c3-s20-na-GH011226
-10/926
-
 stand_c3-s20-na-GH011227
 10/897
 
@@ -28394,18 +27704,6 @@ pull_c3-s21-gf-GH011321
 
 push_c3-s21-gc-GH011322
 84/350
-
-sit_c3-s21-na-GH011323
-10/881
-
-sit_c3-s21-na-GH011324
-10/885
-
-sit_c3-s21-na-GH011325
-10/881
-
-sit_c3-s21-na-GH011326
-10/866
 
 stand_c3-s21-na-GH011327
 10/883
@@ -28765,18 +28063,6 @@ push_c3-s22-gc-GH011387
 pull_c3-s22-gf-GH011388
 115/480
 
-sit_c3-s22-na-GH011389
-182/885
-
-sit_c3-s22-na-GH011390
-10/949
-
-sit_c3-s22-na-GH011391
-10/926
-
-sit_c3-s22-na-GH011392
-10/887
-
 stand_c3-s22-na-GH011393
 10/918
 
@@ -29134,18 +28420,6 @@ pull_c3-s23-gf-GH011480of1
 
 push_c3-s23-gc-GH011481of1
 94/390
-
-sit_c3-s23-na-GH011482of1
-10/903
-
-sit_c3-s23-na-GH011483of1
-10/903
-
-sit_c3-s23-na-GH011484of1
-10/896
-
-sit_c3-s23-na-GH011485of1
-10/877
 
 stand_c3-s23-na-GH011486of1
 10/1336
@@ -29521,21 +28795,6 @@ pull_c3-s24-gf-GH011525
 push_c3-s24-gc-GH011526
 114/405
 
-sit_c3-s24-na-GH011527
-10/889
-
-sit_c3-s24-na-GH011528
-10/900
-
-sit_c3-s24-na-GH011529
-10/904
-
-sit_c3-s24-na-GH011530
-10/887
-
-sit_c3-s24-na-GH011531
-10/893
-
 stand_c3-s24-na-GH011532
 10/872
 
@@ -29875,18 +29134,6 @@ push_c3-s25-gc-GH011588
 
 pull_c3-s25-gf-GH011589
 87/513
-
-sit_c3-s25-na-GH011590
-10/901
-
-sit_c3-s25-na-GH011591
-10/903
-
-sit_c3-s25-na-GH011592
-10/897
-
-sit_c3-s25-na-GH011593
-10/893
 
 stand_c3-s25-na-GH011594
 10/885
@@ -30322,15 +29569,6 @@ pull_c4-s1-gc-GH010033
 push_c4-s1-gf-GH010034
 227/501
 
-sit_c4-s1-na-GH010035
-10/905
-
-sit_c4-s1-na-GH010036
-10/908
-
-sit_c4-s1-na-GH010037
-10/876
-
 stand_c4-s1-na-GH010038
 10/905
 
@@ -30423,18 +29661,6 @@ push_c4-s2-gc-GH010071of5
 
 pull_c4-s2-gf-GH010072of5
 112/545
-
-sit_c4-s2-na-GH010073of5
-10/879
-
-sit_c4-s2-na-GH010074of5
-10/907
-
-sit_c4-s2-na-GH010075of5
-10/907
-
-sit_c4-s2-na-GH010076of5
-10/918
 
 stand_c4-s2-na-GH010077of5
 10/976
@@ -30878,18 +30104,6 @@ pull_c4-s3-gf-GH010126
 push_c4-s3-gc-GH010127
 111/414
 
-sit_c4-s3-na-GH010128
-10/907
-
-sit_c4-s3-na-GH010129
-10/909
-
-sit_c4-s3-na-GH010130
-10/916
-
-sit_c4-s3-na-GH010131
-10/906
-
 walk_c4-s3-gcrv-GH010141
 23/275
 
@@ -31238,18 +30452,6 @@ push_c4-s4-gf-GH010176
 
 pull_c4-s4-gc-GH010177
 137/442
-
-sit_c4-s4-na-GH010178
-10/874
-
-sit_c4-s4-na-GH010179
-10/907
-
-sit_c4-s4-na-GH010180
-10/905
-
-sit_c4-s4-na-GH010181
-10/870
 
 push_c4-s4-gc-GH010182
 86/336
@@ -31614,15 +30816,6 @@ push_c4-s5-gc-GH010240
 pull_c4-s5-gf-GH010241
 71/449
 
-sit_c4-s5-na-GH010242
-10/883
-
-sit_c4-s5-na-GH010243
-10/908
-
-sit_c4-s5-na-GH010244
-10/905
-
 stand_c4-s5-na-GH010246
 10/905
 
@@ -31982,18 +31175,6 @@ pull_c4-s6-gf-GH010299
 
 push_c4-s6-gc-GH010300
 116/364
-
-sit_c4-s6-na-GH010301
-10/941
-
-sit_c4-s6-na-GH010302
-10/917
-
-sit_c4-s6-na-GH010303
-10/889
-
-sit_c4-s6-na-GH010304
-10/913
 
 stand_c4-s6-na-GH010305
 10/905
@@ -32444,18 +31625,6 @@ pull_c4-s7-gf-GH010362
 
 push_c4-s7-gc-GH010363
 119/529
-
-sit_c4-s7-na-GH010364
-10/907
-
-sit_c4-s7-na-GH010365
-10/925
-
-sit_c4-s7-na-GH010366
-10/914
-
-sit_c4-s7-na-GH010367
-10/924
 
 stand_c4-s7-na-GH010368
 10/914
@@ -32917,18 +32086,6 @@ push_c4-s8-gc-GH010429
 pull_c4-s8-gf-GH010430
 119/592
 
-sit_c4-s8-na-GH010431
-10/913
-
-sit_c4-s8-na-GH010432
-10/909
-
-sit_c4-s8-na-GH010433
-10/910
-
-sit_c4-s8-na-GH010434
-10/901
-
 stand_c4-s8-na-GH010435
 10/913
 
@@ -33295,18 +32452,6 @@ pull_c4-s9-gf-GH010499
 
 push_c4-s9-gc-GH010500
 143/553
-
-sit_c4-s9-na-GH010501
-10/912
-
-sit_c4-s9-na-GH010502
-10/916
-
-sit_c4-s9-na-GH010503
-10/914
-
-sit_c4-s9-na-GH010504
-10/906
 
 stand_c4-s9-na-GH010505
 10/908
@@ -33704,18 +32849,6 @@ pull_c4-s10-gf-GH010562
 
 push_c4-s10-gc-GH010563
 98/417
-
-sit_c4-s10-na-GH010564
-10/907
-
-sit_c4-s10-na-GH010565
-10/903
-
-sit_c4-s10-na-GH010566
-10/912
-
-sit_c4-s10-na-GH010567
-10/909
 
 stand_c4-s10-na-GH010568
 10/922
@@ -34152,18 +33285,6 @@ pull_c4-s11-gc-GH010619of5
 
 push_c4-s11-gf-GH010620of5
 220/664
-
-sit_c4-s11-na-GH010622of5
-10/883
-
-sit_c4-s11-na-GH010623of5
-10/910
-
-sit_c4-s11-na-GH010624of5
-10/905
-
-sit_c4-s11-na-GH010625of5
-10/871
 
 stand_c4-s11-na-GH010626of5
 10/881
@@ -35088,18 +34209,6 @@ pull_c4-s13-gf-GH010764of5
 push_c4-s13-gc-GH010765of5
 91/374
 
-sit_c4-s13-na-GH010766of5
-10/900
-
-sit_c4-s13-na-GH010767of5
-10/915
-
-sit_c4-s13-na-GH010768of5
-10/906
-
-sit_c4-s13-na-GH010769of5
-10/901
-
 stand_c4-s13-na-GH010770of5
 10/918
 
@@ -35238,18 +34347,6 @@ pull_c4-s14-gf-GH010833of5
 
 push_c4-s14-gc-GH010834of5
 79/396
-
-sit_c4-s14-na-GH010835of5
-10/880
-
-sit_c4-s14-na-GH010836of5
-10/942
-
-sit_c4-s14-na-GH010837of5
-10/908
-
-sit_c4-s14-na-GH010838of5
-10/905
 
 stand_c4-s14-na-GH010839of5
 10/915
@@ -35610,24 +34707,6 @@ pull_c4-s15-gf-GH010901of5
 push_c4-s15-gc-GH010902of5
 125/470
 
-sit_c4-s15-na-GH010903of5
-10/810
-
-sit_c4-s15-na-GH010904of5
-10/907
-
-sit_c4-s15-na-GH010905of5
-10/881
-
-sit_c4-s15-na-GH010906of5
-10/904
-
-sit_c4-s15-na-GH010907of5
-10/896
-
-sit_c4-s15-na-GH010908of5
-10/925
-
 stand_c4-s15-na-GH010909of5
 10/886
 
@@ -35977,18 +35056,6 @@ pull_c4-s16-gf-GH010966of5
 
 push_c4-s16-gc-GH010967of5
 99/353
-
-sit_c4-s16-na-GH010968of5
-10/881
-
-sit_c4-s16-na-GH010969of5
-10/917
-
-sit_c4-s16-na-GH010970of5
-10/924
-
-sit_c4-s16-na-GH010971of5
-10/904
 
 stand_c4-s16-na-GH010972of5
 10/906
@@ -36415,18 +35482,6 @@ pull_c4-s17-gf-GH011027
 
 push_c4-s17-gc-GH011028
 131/659
-
-sit_c4-s17-na-GH011029
-10/862
-
-sit_c4-s17-na-GH011030
-10/906
-
-sit_c4-s17-na-GH011031
-10/905
-
-sit_c4-s17-na-GH011032
-10/906
 
 stand_c4-s17-na-GH011034
 10/902
@@ -36882,18 +35937,6 @@ pull_c4-s18-gf-GH011091of5
 push_c4-s18-gc-GH011092of5
 130/478
 
-sit_c4-s18-na-GH011093of5
-10/915
-
-sit_c4-s18-na-GH011094of5
-10/921
-
-sit_c4-s18-na-GH011095of5
-10/908
-
-sit_c4-s18-na-GH011096of5
-10/890
-
 stand_c4-s18-na-GH011097of5
 10/913
 
@@ -37189,18 +36232,6 @@ lift_c4-s18-ll2raf-GH011134of5
 5358/5479
 5688/5770
 5986/6062
-
-sit_c4-s19-na-GH011137of5
-10/905
-
-sit_c4-s19-na-GH011138of5
-10/923
-
-sit_c4-s19-na-GH011139of5
-10/985
-
-sit_c4-s19-na-GH011140of5
-10/922
 
 stand_c4-s19-na-GH011141of5
 10/915
@@ -37609,18 +36640,6 @@ pull_c4-s20-gf-GH011228of5
 push_c4-s20-gc-GH011230of5
 60/287
 
-sit_c4-s20-na-GH011231of5
-10/902
-
-sit_c4-s20-na-GH011232of5
-10/922
-
-sit_c4-s20-na-GH011233of5
-10/900
-
-sit_c4-s20-na-GH011234of5
-10/927
-
 stand_c4-s20-na-GH011235of5
 10/901
 
@@ -37951,18 +36970,6 @@ pull_c4-s21-gf-GH011329of5
 push_c4-s21-gc-GH011330of5
 96/355
 
-sit_c4-s21-na-GH011331of5
-10/892
-
-sit_c4-s21-na-GH011332of5
-10/885
-
-sit_c4-s21-na-GH011333of5
-10/883
-
-sit_c4-s21-na-GH011334of5
-10/872
-
 stand_c4-s21-na-GH011335of5
 10/889
 
@@ -38124,18 +37131,6 @@ push_c4-s22-gc-GH011395of5
 
 pull_c4-s22-gf-GH011396of5
 118/487
-
-sit_c4-s22-na-GH011397of5
-130/892
-
-sit_c4-s22-na-GH011398of5
-10/953
-
-sit_c4-s22-na-GH011399of5
-10/936
-
-sit_c4-s22-na-GH011400of5
-10/896
 
 stand_c4-s22-na-GH011401of5
 10/927
@@ -38452,18 +37447,6 @@ pull_c4-s23-gf-GH011462of5
 
 push_c4-s23-gc-GH011463of5
 105/412
-
-sit_c4-s23-na-GH011464of5
-10/890
-
-sit_c4-s23-na-GH011465of5
-10/909
-
-sit_c4-s23-na-GH011466of5
-10/900
-
-sit_c4-s23-na-GH011467of5
-10/875
 
 stand_c4-s23-na-GH011468of5
 10/1340
@@ -38783,21 +37766,6 @@ pull_c4-s24-gf-GH011533of5
 push_c4-s24-gc-GH011534of5
 112/403
 
-sit_c4-s24-na-GH011535of5
-10/895
-
-sit_c4-s24-na-GH011536of5
-10/906
-
-sit_c4-s24-na-GH011537of5
-10/912
-
-sit_c4-s24-na-GH011538of5
-10/892
-
-sit_c4-s24-na-GH011539of5
-10/904
-
 stand_c4-s24-na-GH011540of5
 10/874
 
@@ -39013,18 +37981,6 @@ push_c4-s25-gc-GH011598of5
 pull_c4-s25-gf-GH011599of5
 83/494
 
-sit_c4-s25-na-GH011600of5
-10/902
-
-sit_c4-s25-na-GH011601of5
-10/905
-
-sit_c4-s25-na-GH011602of5
-10/901
-
-sit_c4-s25-na-GH011603of5
-10/900
-
 stand_c4-s25-na-GH011604of5
 10/780
 
@@ -39203,15 +38159,6 @@ pull_c5-s1-gc-GH010035
 push_c5-s1-gf-GH010036
 210/540
 
-sit_c5-s1-na-GH010037
-10/902
-
-sit_c5-s1-na-GH010038
-10/913
-
-sit_c5-s1-na-GH010039
-10/884
-
 stand_c5-s1-na-GH010040
 10/908
 
@@ -39304,12 +38251,6 @@ push_c5-s2-gc-GH010070of3
 
 pull_c5-s2-gf-GH010071of3
 85/531
-
-sit_c5-s2-na-GH010072of3
-10/896
-
-sit_c5-s2-na-GH010073of3
-10/907
 
 stand_c5-s2-na-GH010078of3
 10/905
@@ -39678,18 +38619,6 @@ pull_c5-s3-gf-GH010128
 
 push_c5-s3-gc-GH010129
 113/397
-
-sit_c5-s3-na-GH010130
-10/908
-
-sit_c5-s3-na-GH010131
-10/911
-
-sit_c5-s3-na-GH010132
-10/912
-
-sit_c5-s3-na-GH010133
-10/907
 
 walk_c5-s3-gfrv-GH010138
 29/292
@@ -40099,18 +39028,6 @@ push_c5-s4-gf-GH010178
 pull_c5-s4-gc-GH010179
 140/449
 
-sit_c5-s4-na-GH010180
-10/874
-
-sit_c5-s4-na-GH010181
-10/905
-
-sit_c5-s4-na-GH010182
-10/907
-
-sit_c5-s4-na-GH010183
-10/884
-
 push_c5-s4-gc-GH010184
 93/342
 
@@ -40508,15 +39425,6 @@ push_c5-s5-gc-GH010242
 
 pull_c5-s5-gf-GH010243
 73/406
-
-sit_c5-s5-na-GH010244
-10/901
-
-sit_c5-s5-na-GH010245
-10/911
-
-sit_c5-s5-na-GH010246
-10/905
 
 stand_c5-s5-na-GH010248
 10/914
@@ -40916,18 +39824,6 @@ pull_c5-s6-gf-GH010301
 
 push_c5-s6-gc-GH010302
 173/410
-
-sit_c5-s6-na-GH010303
-10/915
-
-sit_c5-s6-na-GH010304
-10/912
-
-sit_c5-s6-na-GH010305
-10/911
-
-sit_c5-s6-na-GH010306
-10/907
 
 stand_c5-s6-na-GH010307
 10/911
@@ -41383,18 +40279,6 @@ pull_c5-s7-gf-GH010364
 
 push_c5-s7-gc-GH010365
 165/564
-
-sit_c5-s7-na-GH010366
-10/909
-
-sit_c5-s7-na-GH010367
-10/930
-
-sit_c5-s7-na-GH010368
-10/915
-
-sit_c5-s7-na-GH010369
-10/927
 
 stand_c5-s7-na-GH010370
 10/911
@@ -41857,18 +40741,6 @@ push_c5-s8-gc-GH010431
 pull_c5-s8-gf-GH010432
 106/568
 
-sit_c5-s8-na-GH010433
-10/909
-
-sit_c5-s8-na-GH010434
-10/922
-
-sit_c5-s8-na-GH010435
-10/909
-
-sit_c5-s8-na-GH010436
-10/902
-
 stand_c5-s8-na-GH010437
 10/905
 
@@ -42236,18 +41108,6 @@ pull_c5-s9-gf-GH010501
 
 push_c5-s9-gc-GH010502
 152/604
-
-sit_c5-s9-na-GH010503
-10/909
-
-sit_c5-s9-na-GH010504
-10/920
-
-sit_c5-s9-na-GH010505
-10/920
-
-sit_c5-s9-na-GH010506
-10/902
 
 stand_c5-s9-na-GH010507
 10/912
@@ -42701,18 +41561,6 @@ pull_c5-s10-gf-GH010564
 push_c5-s10-gc-GH010565
 144/426
 
-sit_c5-s10-na-GH010566
-10/905
-
-sit_c5-s10-na-GH010567
-10/905
-
-sit_c5-s10-na-GH010568
-10/909
-
-sit_c5-s10-na-GH010569
-10/907
-
 stand_c5-s10-na-GH010570
 10/904
 
@@ -43152,18 +42000,6 @@ push_c5-s11-gf-GH010618of4
 
 pull_c5-s11-gc-GH010619of4
 149/632
-
-sit_c5-s11-na-GH010620of4
-10/900
-
-sit_c5-s11-na-GH010621of4
-10/905
-
-sit_c5-s11-na-GH010622of4
-10/907
-
-sit_c5-s11-na-GH010623of4
-10/882
 
 stand_c5-s11-na-GH010624of4
 10/888
@@ -44107,18 +42943,6 @@ pull_c5-s13-gf-GH010764of4
 push_c5-s13-gc-GH010765of4
 98/367
 
-sit_c5-s13-na-GH010766of4
-10/902
-
-sit_c5-s13-na-GH010767of4
-10/910
-
-sit_c5-s13-na-GH010768of4
-10/908
-
-sit_c5-s13-na-GH010769of4
-10/902
-
 stand_c5-s13-na-GH010770of4
 10/941
 
@@ -44483,9 +43307,6 @@ pull_c5-s14-gf-GH010833of4
 
 push_c5-s14-gc-GH010834of4
 95/452
-
-sit_c5-s14-na-GH010838of4
-10/900
 
 stand_c5-s14-na-GH010842of4
 10/917
@@ -44943,24 +43764,6 @@ pull_c5-s15-gf-GH010901of4
 push_c5-s15-gc-GH010902of4
 129/471
 
-sit_c5-s15-na-GH010903of4
-10/885
-
-sit_c5-s15-na-GH010904of4
-10/909
-
-sit_c5-s15-na-GH010905of4
-10/880
-
-sit_c5-s15-na-GH010906of4
-10/904
-
-sit_c5-s15-na-GH010907of4
-10/892
-
-sit_c5-s15-na-GH010908of4
-10/913
-
 stand_c5-s15-na-GH010909of4
 10/896
 
@@ -45310,18 +44113,6 @@ pull_c5-s16-gf-GH010966of4
 
 push_c5-s16-gc-GH010967of4
 113/360
-
-sit_c5-s16-na-GH010968of4
-10/873
-
-sit_c5-s16-na-GH010969of4
-10/925
-
-sit_c5-s16-na-GH010970of4
-10/915
-
-sit_c5-s16-na-GH010971of4
-10/907
 
 stand_c5-s16-na-GH010972of4
 10/908
@@ -45776,18 +44567,6 @@ pull_c5-s17-gf-GH011027
 push_c5-s17-gc-GH011028
 170/746
 
-sit_c5-s17-na-GH011029
-10/881
-
-sit_c5-s17-na-GH011030
-10/922
-
-sit_c5-s17-na-GH011031
-10/925
-
-sit_c5-s17-na-GH011032
-10/914
-
 stand_c5-s17-na-GH011033
 10/884
 
@@ -46233,18 +45012,6 @@ pull_c5-s18-gf-GH011089of4
 push_c5-s18-gc-GH011090of4
 127/446
 
-sit_c5-s18-na-GH011091of4
-10/908
-
-sit_c5-s18-na-GH011092of4
-10/917
-
-sit_c5-s18-na-GH011093of4
-10/909
-
-sit_c5-s18-na-GH011094of4
-10/878
-
 stand_c5-s18-na-GH011095of4
 10/911
 
@@ -46609,18 +45376,6 @@ pull_c5-s20-gf-GH011223of4
 push_c5-s20-gc-GH011225of4
 63/284
 
-sit_c5-s20-na-GH011226of4
-10/902
-
-sit_c5-s20-na-GH011227of4
-10/925
-
-sit_c5-s20-na-GH011228of4
-10/890
-
-sit_c5-s20-na-GH011229of4
-10/927
-
 stand_c5-s20-na-GH011230of4
 10/896
 
@@ -46971,18 +45726,6 @@ pull_c5-s21-gf-GH011324of4
 
 push_c5-s21-gc-GH011325of4
 96/341
-
-sit_c5-s21-na-GH011326of4
-10/887
-
-sit_c5-s21-na-GH011327of4
-10/886
-
-sit_c5-s21-na-GH011328of4
-10/875
-
-sit_c5-s21-na-GH011329of4
-10/860
 
 stand_c5-s21-na-GH011330of4
 10/883
@@ -47341,18 +46084,6 @@ push_c5-s22-gc-GH011390of4
 pull_c5-s22-gf-GH011391of4
 114/469
 
-sit_c5-s22-na-GH011392of4
-70/881
-
-sit_c5-s22-na-GH011393of4
-10/947
-
-sit_c5-s22-na-GH011394of4
-10/927
-
-sit_c5-s22-na-GH011395of4
-10/900
-
 stand_c5-s22-na-GH011396of4
 10/916
 
@@ -47710,18 +46441,6 @@ pull_c5-s23-gf-GH011457of4
 
 push_c5-s23-gc-GH011458of4
 94/380
-
-sit_c5-s23-na-GH011459of4
-10/887
-
-sit_c5-s23-na-GH011460of4
-10/900
-
-sit_c5-s23-na-GH011461of4
-10/890
-
-sit_c5-s23-na-GH011462of4
-10/873
 
 stand_c5-s23-na-GH011463of4
 10/1334
@@ -48097,21 +46816,6 @@ pull_c5-s24-gf-GH011528of4
 push_c5-s24-gc-GH011529of4
 125/408
 
-sit_c5-s24-na-GH011530of4
-10/886
-
-sit_c5-s24-na-GH011531of4
-10/889
-
-sit_c5-s24-na-GH011532of4
-10/905
-
-sit_c5-s24-na-GH011533of4
-10/886
-
-sit_c5-s24-na-GH011534of4
-10/882
-
 stand_c5-s24-na-GH011535of4
 10/878
 
@@ -48455,18 +47159,6 @@ push_c5-s25-gc-GH011593of4
 
 pull_c5-s25-gf-GH011594of4
 78/478
-
-sit_c5-s25-na-GH011595of4
-10/900
-
-sit_c5-s25-na-GH011596of4
-10/904
-
-sit_c5-s25-na-GH011597of4
-10/893
-
-sit_c5-s25-na-GH011598of4
-10/893
 
 stand_c5-s25-na-GH011599of4
 10/885

@@ -1,112 +1,91 @@
-from collections import defaultdict
+"""Counts of camera views and frames by activity, camera, and participant.
 
-total_trials = 0
-total_frames = 0
-total_duration = 0
+python dataset_summary.py                 all annotated views and those with verified timing (tier A or B)
+python dataset_summary.py --figure x.png  also draw the overview of the views with verified timing
+"""
 
-trials_per_activity = defaultdict(int)
-trials_per_camera = defaultdict(int)
-trials_per_subject = defaultdict(int)
-trials_per_task_parameters = defaultdict(int)
+import argparse
+from pathlib import Path
+import pandas as pd
 
-frames_per_activity = defaultdict(int)
-frames_per_camera = defaultdict(int)
-frames_per_subject = defaultdict(int)
-frames_per_task_parameters = defaultdict(int)
+DATA = Path(__file__).resolve().parent.parent / "data"
+FPS = 59.94
+ORDER = ["lift", "carry", "walk", "push", "pull", "stand"]
 
-duration_per_activity = defaultdict(float)
-duration_per_camera = defaultdict(float)
-duration_per_subject = defaultdict(int)
-duration_per_task_parameters = defaultdict(int)
 
-with open('../data/metadata.txt', 'r') as f:
-    while True:
-        # for file identifier lines (e.g., lift_c1-s1-sr2laf-GH010014)
-        line = f.readline().rstrip()
-        if not line:
-            break
-        activity, details = line.split('_')
-        camera, subject, task_parameters, filename = details.split('-')
-        if task_parameters in ['ll2rdf', 'lr2ldf']:
-            activity = 'carry'
-        task_parameters += f"_{activity}"
+def load():
+    rows, head = [], None
+    for line in open(DATA / "metadata.txt"):
+        line = line.strip()
+        if "_" in line:
+            activity, rest = line.split("_")
+            head = [activity, *rest.split("-")]
+        elif line:
+            start, end = map(int, line.split("/"))
+            rows.append([*head, end - start + 1])
+    d = pd.DataFrame(rows, columns=["activity", "camera", "subject", "task_parameters", "video", "frames"])
+    d["subject"] = d.subject.str[1:].astype(int)
+    d = d[d.subject != 1].reset_index(drop=True)  # pilot participant
+    s = pd.read_csv(DATA / "sync" / "sync_offsets.csv").rename(columns={"cam": "camera"})
+    key = ["activity", "camera", "subject", "task_parameters", "video"]
+    carry = d.activity == "carry"
+    d.loc[carry, "activity"] = "lift"  # one recording type in sync_offsets.csv
+    d = d.merge(s[key + ["tier"]], on=key, how="left", validate="many_to_one")
+    d["verified"] = d.tier.isin(["A", "B"])
+    d.loc[carry.to_numpy(), "activity"] = "carry"
+    return d
 
-        # for trial lines (e.g., 24/704)
-        while True:
-            line = f.readline()
-            if line == '\n': break
-            if subject == 's1': # to exclude s1
-                continue
-            total_trials += 1
-            trials_per_activity[activity] += 1
-            trials_per_camera[camera] += 1
-            trials_per_subject[subject] += 1
-            trials_per_task_parameters[task_parameters] += 1
 
-            start_frame, end_frame = map(int, line.split('/'))
-            trial_frames = end_frame - start_frame + 1
-            total_frames += trial_frames
-            frames_per_activity[activity] += trial_frames
-            frames_per_camera[camera] += trial_frames
-            frames_per_subject[subject] += trial_frames
-            frames_per_task_parameters[task_parameters] += trial_frames
+def table(d, by):
+    t = pd.DataFrame({"views": d.groupby(by).size(), "frames": d.groupby(by).frames.sum()})
+    v = d[d.verified].groupby(by)
+    t["verified_views"], t["verified_frames"] = v.size(), v.frames.sum()
+    return t.fillna(0).astype(int)
 
-            trial_duraiton = end_frame - start_frame
-            total_duration += trial_duraiton
-            duration_per_activity[activity] += trial_duraiton
-            duration_per_camera[camera] += trial_duraiton
-            duration_per_subject[subject] += trial_duraiton
-            duration_per_task_parameters[task_parameters] += trial_duraiton
-#########################################################
-print(f"-----------------------------------------------")
-print(f"Total Trials: {total_trials:,}")
-print(f"Total Frames: {total_frames:,}")
-print(f"Total Duration: {total_duration / 59.4 / 60:,.2f} minutes")
-print(f"-----------------------------------------------")
-for activity in ['push', 'pull', 'sit', 'stand', 'walk', 'lift', 'carry']:
-    t_count = trials_per_activity[activity]
-    f_count = frames_per_activity[activity]
-    d_count = duration_per_activity[activity]
-    print(f"{activity}: {t_count:,} trials ({t_count / total_trials * 100:.2f}%) | "
-          f"{f_count:,} frames ({f_count / total_frames * 100:.2f}%) | "
-          f"{d_count / 59.4 / 60:,.2f} minutes ({d_count / total_duration * 100:.2f}%)")
-print(f"-----------------------------------------------")
-for camera in ['c1', 'c2', 'c3', 'c4', 'c5']:
-    t_count = trials_per_camera[camera]
-    f_count = frames_per_camera[camera]
-    d_count = duration_per_camera[camera]
-    print(f"{camera}: {t_count:,} trials ({t_count / total_trials * 100:.2f}%) | "
-          f"{f_count:,} frames ({f_count / total_frames * 100:.2f}%) | "
-          f"{d_count / 59.4 / 60:,.2f} minutes ({d_count / total_duration * 100:.2f}%)")
-print(f"-----------------------------------------------")
-for subject in [f"s{i}" for i in range(1,26)]:
-    t_count = trials_per_subject[subject]
-    f_count = frames_per_subject[subject]
-    d_count = duration_per_subject[subject]
-    print(f"{subject}: {t_count:,} trials ({t_count / total_trials * 100:.2f}%) | "
-          f"{f_count:,} frames ({f_count / total_frames * 100:.2f}%) | "
-          f"{d_count / 59.4 / 60:,.2f} minutes ({d_count / total_duration * 100:.2f}%)")
-print(f"-----------------------------------------------")
-for task_parameters in trials_per_task_parameters.keys():
-    t_count = trials_per_task_parameters[task_parameters]
-    f_count = frames_per_task_parameters[task_parameters]
-    d_count = duration_per_task_parameters[task_parameters]
-    print(f"{task_parameters}: {t_count:,} trials ({t_count / total_trials * 100:.2f}%) | "
-          f"{f_count:,} frames ({f_count / total_frames * 100:.2f}%) | "
-          f"{d_count / 59.4 / 60:,.2f} minutes ({d_count / total_duration * 100:.2f}%)")
-# print(f"-----------------------------------------------")
-# print(total_trials
-#       == sum(trials_per_activity.values())
-#       == sum(trials_per_camera.values())
-#       == sum(trials_per_subject.values())
-#       == sum(trials_per_task_parameters.values()))
-# print(total_frames
-#       == sum(frames_per_activity.values())
-#       == sum(frames_per_camera.values())
-#       == sum(frames_per_subject.values())
-#       == sum(frames_per_task_parameters.values()))
-# print(total_duration
-#       == sum(duration_per_activity.values())
-#       == sum(duration_per_camera.values())
-#       == sum(duration_per_subject.values())
-#       == sum(duration_per_task_parameters.values()))
+
+def figure(d, path):
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"]})
+    v = d[d.verified]
+    act = dict(zip(ORDER, ["#2a78d6", "#1baf7a", "#eda100", "#4a3aa7", "#e34948", "#7a7974"]))
+    cam = dict(zip(["c1", "c2", "c3", "c4", "c5"], ["#0d366b", "#1c5cab", "#3987e5", "#86b6ef", "#cde2fb"]))
+    fig = plt.figure(figsize=(7.2, 3.35))
+    for r, (name, val) in enumerate([("Camera views", None), ("Frames", "frames")]):
+        for c, (by, col, nm) in enumerate(
+            [("activity", act, str.capitalize), ("camera", cam, lambda k: "Camera " + k[1])]
+        ):
+            g = v.groupby(by)
+            n = (g.size() if val is None else g[val].sum()).reindex(list(col))
+            ax = fig.add_axes([0.05 + 0.5 * c, 0.475 - 0.465 * r, 0.205, 0.44])
+            ax.pie(n, colors=list(col.values()), startangle=90, counterclock=False,
+                   wedgeprops=dict(edgecolor="white", linewidth=0.8))
+            tx = fig.add_axes([0.275 + 0.5 * c, 0.475 - 0.465 * r, 0.22, 0.44])
+            tx.set(xlim=(0, 1), ylim=(0, 1))
+            tx.axis("off")
+            for i, k in enumerate(n.index):
+                y = 0.5 + ((len(n) - 1) / 2 - i) * 0.145
+                tx.add_patch(plt.Rectangle((0.0, y - 0.035), 0.055, 0.07, color=col[k], lw=0))
+                tx.text(0.09, y, nm(k), va="center", fontsize=8)
+                tx.text(0.70, y, f"{n[k]:,}", va="center", ha="right", fontsize=8)
+                tx.text(0.98, y, f"{100 * n[k] / n.sum():.1f}%", va="center", ha="right", fontsize=8, color="#52514e")
+            if r == 0:
+                fig.text(0.05 + 0.5 * c, 0.96, by.capitalize(), fontsize=10, weight="bold", va="center")
+        fig.text(0.02, 0.695 - 0.465 * r, name, rotation=90, fontsize=9, weight="bold", va="center", ha="center")
+    fig.savefig(path, dpi=400, facecolor="white")
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--figure")
+    a = p.parse_args()
+    d = load()
+    v = d[d.verified]
+    print(f"All views: {len(d):,}, {d.frames.sum():,} frames, {d.frames.sum() / FPS / 3600:.1f} h")
+    print(f"Verified timing: {len(v):,}, {v.frames.sum():,} frames, {v.frames.sum() / FPS / 3600:.1f} h")
+    print("\n", table(d, "activity").reindex(ORDER), "\n\n", table(d, "camera"), "\n\n", table(d, "subject"))
+    if a.figure:
+        figure(d, a.figure)

@@ -103,79 +103,83 @@ def full(mo):
     return X, np.stack([H[0] if n == "Lhip" else H[1] if n == "Rhip" else r14.pairmid(X, m) for n, m in zip(NM, MM)], 1)
 
 
-def pick(act, pars):
-    """recording with the most complete markers among those with verified sync in at least 3 cameras"""
-    R = pd.read_pickle(W + ("sync_group_all_split.pkl" if act == "lift" else "sync_group_all.pkl"))
-    R = sync_checks(R)
-    R = R[(R.act == act) & (R.err_even < 10) & (R.ho <= 1.5) & (R.ul <= 4)]
+LIMBS = [(0, 2), (2, 4), (1, 3), (3, 5), (6, 8), (8, 10), (7, 9), (9, 11)]
+
+
+def flaws(M):
+    """motion capture of one repetition: (share of missing joints, largest change of a limb length, largest jump in cm)"""
+    miss = 1 - np.isfinite(M).mean()
+    if miss > 0:
+        return miss, np.inf, np.inf
+    L = np.stack([np.linalg.norm(M[:, a] - M[:, b], axis=1) for a, b in LIMBS], 1)
+    return 0.0, float(np.abs(L / np.median(L, 0) - 1).max()), float(np.linalg.norm(np.diff(M, 2, axis=0), axis=2).max() * 100)
+
+
+def candidates(act, pars):
+    """recordings with verified sync: (participant, parameters, mocap file, {camera: (offset, camera parameters, video)})"""
     O = pd.read_parquet(W + "match.parquet")
     O = O[(O.act == act) & O.params.isin(pars) & O.mocap.notna()]
-    R = R[R.mocap.isin(O.mocap)]
-    n = R.groupby(["s", "mocap"]).cam.nunique()
-    n = n[n >= 3]
-    b = []
-    G_ = pd.read_parquet(W + "segments.parquet")
-    for s, mo in n.index:
-        _, J = full(mo)
-        g = G_[(G_.subject == s)]
-        v = []
-        for q in O[O.mocap == mo].itertuples():
-            p = load_pose(q.cam, s, q.params, q.file)
-            w = g[(g.cam == q.cam) & (g.file == q.file)]
-            if p is not None:
-                v.append(len(p[0]) / max(1, (w.end - w.start).sum()))
-        b.append((np.isfinite(J).all((1, 2)).mean() + min(1, np.mean(v or [0])) + 0.5 * n[(s, mo)], s, mo))  # prefer all five cameras
-    b.sort(reverse=True)
-    v, s, mo = b[0]
-    return int(s), O[O.mocap == mo].params.iloc[0], mo, round(v, 2)
+    if act == "walk":
+        D = pd.read_parquet(W + "sync_walk.parquet")
+        D = D[(D.err < 10) & ((D.up - D.lo).abs() <= 1) & D.params.isin(pars)]
+        C = pickle.load(open(W + "cams.pkl", "rb"))[1]
+        for (s, par, mo), q in D.groupby(["s", "params", "mocap"]):
+            yield int(s), par, mo, {r.cam: (r.off, np.array(C[(s, r.cam, r.view)][0]), r.file) for r in q.itertuples()}
+        return
+    R = sync_checks(pd.read_pickle(W + ("sync_group_all_split.pkl" if act == "lift" else "sync_group_all.pkl")))
+    R = R[(R.act == act) & R.accepted]
+    for (s, mo), q in R.groupby(["s", "mocap"]):
+        x = O[(O.mocap == mo) & (O.subject == s)].drop_duplicates("cam").set_index("cam")
+        K = {r.cam: (r.off, np.array(r.th), x.file[r.cam]) for r in q.itertuples() if r.cam in x.index}
+        if K:
+            yield int(s), x.params.iloc[0], mo, K
+
+
+def pick(act, pars, cams, need):
+    """repetitions in which every motion capture joint is present from start to end, without jumps or limbs that change
+    length. Among recordings with enough of them, the one with the most complete pose from the video."""
+    G = pd.read_parquet(W + "segments.parquet")
+    best = None
+    for s, par, mo, K in candidates(act, pars):
+        if len(K) < cams:
+            continue
+        cs = sorted(K)
+        ref = cs[len(cs) // 2]
+        J = full(mo)[1]
+        P = {c: load_pose(c, s, par, K[c][2]) for c in cs}
+        if any(p is None for p in P.values()):
+            continue
+        g = G[(G.cam == ref) & (G.file == K[ref][2]) & (G.subject == s) & (G.params == par)]
+        B = []
+        for q in g.itertuples():
+            t = np.arange(K[ref][0] + r14.R2 * q.start, K[ref][0] + r14.R2 * min(q.end, q.start + 330))
+            miss, limb, jump = flaws(at(J, t))
+            if miss == 0 and limb < 0.15 and jump < 2.5:
+                v = {c: np.mean([np.abs(P[c][0] - (x - K[c][0]) / r14.R2).min() <= 1.5 for x in t[::6]]) for c in cs}
+                hand = at(J, t)[:, 4:6, 1].mean(1)
+                rise = min(1, (hand.max() - hand.min()) / 0.8) if cams > 1 else 0  # a lift with a clear change of height
+                B.append((0.6 * rise + 2 * (np.mean(list(v.values())) if cams > 1 else max(v.values())), q.start, t[::2], limb, jump))
+        B.sort(key=lambda b: -b[0])
+        n = np.cumsum([len(b[2]) for b in B])
+        B = B[: 1 + int(np.searchsorted(n, need))]
+        if B:
+            z = 2 * min(1, sum(len(b[2]) for b in B) / need) + np.mean([b[0] for b in B])
+            if best is None or z > best[0]:
+                best = (z, s, par, mo, K, P, J, sorted(B, key=lambda b: b[1]))
+    return best[1:]
 
 
 def make(a):
-    out, title, act, par, s = a
-    want = None
-    if s is None:
-        s, par, want, _ = pick(act, par)
-    R = pd.read_pickle(W + ("sync_group_all_split.pkl" if act == "lift" else "sync_group_all.pkl"))
-    O = pd.read_parquet(W + "match.parquet")
-    G = pd.read_parquet(W + "segments.parquet")
-    if act == "walk":
-        D = pd.read_parquet(W + "sync_walk.parquet")
-        C = pickle.load(open(W + "cams.pkl", "rb"))[1]
-        D = D[(D.s == s) & (D.params == par)]
-        mo = D.groupby("mocap").cam.nunique().idxmax()
-        K = {q.cam: (q.off, np.array(C[(s, q.cam, q.view)][0]), q.file) for q in D[D.mocap == mo].itertuples()}
-    else:
-        x = O[(O.subject == s) & (O.act == act) & (O.params == par) & O.mocap.notna()]
-        R = R[(R.s == s) & (R.act == act) & R.mocap.isin(x.mocap) & (R.err_even < 10)]
-        n = R.groupby("mocap").cam.nunique()
-        mo = want or n.idxmax()
-        K = {
-            q.cam: (q.off, np.array(q.th), x[(x.mocap == mo) & (x.cam == q.cam)].file.iloc[0])
-            for q in R[R.mocap == mo].itertuples()
-        }
-    X, J = full(mo)
-    cs = [c for c in ("c4", "c5", "c1", "c2", "c3") if c in K]
-    ref = cs[len(cs) // 2]
-    sg = G[(G.cam == ref) & (G.file == K[ref][2]) & (G.subject == s) & (G.params == par)].sort_values("start")
-    P = {c: load_pose(c, s, par, K[c][2]) for c in cs}
-    B = []
-    for q in sg.itertuples():  # most complete repetitions: mocap joints present and video pose available in all cameras
-        t = np.arange(K[ref][0] + r14.R2 * q.start, K[ref][0] + r14.R2 * min(q.end, q.start + 330), 2)
-        f = np.isfinite(at(J, t)).all(2).mean()
-        v = np.mean([np.mean([np.abs(P[c][0] - (x - K[c][0]) / r14.R2).min() <= 1.5 for x in t[::3]]) for c in cs])
-        B.append((f + v, q.start, t))
-    B.sort(key=lambda b: -b[0])
-    n = np.cumsum([len(b[2]) for b in B])
-    B = sorted(B[: 1 + int(np.searchsorted(n, 170))], key=lambda b: b[1])  # the best repetitions, about 6 s
+    out, title, act, pars, cams = a
+    s, par, mo, K, P, J, B = pick(act, pars, cams, 170)
     small = os.path.basename(out) != "lift.gif"  # the lift shows every camera, the other clips the one with the most complete pose
-    seen = lambda c, t: np.array([video_pose(P[c], (x - K[c][0]) / r14.R2) is not None for x in t])
+    cs = sorted(K)
     if small:
-        cs = [max(cs, key=lambda c: sum(seen(c, b[2]).sum() for b in B))]
-    for n, (v, start, t) in enumerate(B):  # begin and end where the video pose is available
-        ok = np.flatnonzero(np.mean([seen(c, t) for c in cs], 0) >= 0.8)
-        B[n] = (v, start, t[ok[0] : ok[-1] + 1]) if len(ok) else (v, start, t)
+        seen = lambda c: sum(video_pose(P[c], (x - K[c][0]) / r14.R2) is not None for b in B for x in b[2])
+        cs = [max(cs, key=seen)]
     T = np.concatenate([b[2] for b in B])
     M = at(J, T)
+    assert np.isfinite(M).all()
     E = np.cumsum([0] + [len(b[2]) for b in B])  # first frame of every repetition; the view follows the person, smoothed separately in each repetition
 
     def follow(q):
@@ -187,7 +191,11 @@ def make(a):
     nc, nr = (2, 1) if small else (3, 2)
     TOP, GAP, pw, ph = 50, 8, 349, 320
     W0, H0 = nc * pw + (nc + 1) * GAP, TOP + nr * (ph + GAP)
-    cell = lambda j: (GAP + (j % nc) * (pw + GAP), TOP + (j // nc) * (ph + GAP))
+    tall = not small and len(cs) == 4  # four cameras: the 3D view fills the left column
+    place = lambda j: (0, 0) if j == 0 else ((j - 1) % 2 + 1, (j - 1) // 2) if tall else (j % nc, j // nc)
+    cell = lambda j: (GAP + place(j)[0] * (pw + GAP), TOP + place(j)[1] * (ph + GAP))
+    h3 = 2 * ph + GAP if tall else ph  # height of the 3D view
+    s3 = min(h3 - 78, 420)  # drawn height of the person
     err, ims, boxes = [], [], {}
     cs = sorted(cs)
     for c in cs:
@@ -209,16 +217,16 @@ def make(a):
             x, z = x * np.cos(yaw) + z * np.sin(yaw), -x * np.sin(yaw) + z * np.cos(yaw)
             y = q[..., 1] - hi / 2
             y, z = y * 0.96 - z * 0.27, z * 0.96 + y * 0.27
-            k = (ph - 78) / hi * 5 / (5 - z)
-            return np.stack([ox + pw / 2 + x * k, oy + ph / 2 + 6 - y * k], -1) * S
+            k = s3 / hi * 5 / (5 - z)
+            return np.stack([ox + pw / 2 + x * k, oy + h3 / 2 + 6 - y * k], -1) * S
 
-        d.rounded_rectangle([ox * S, oy * S, (ox + pw) * S, (oy + ph) * S], 8 * S, fill=PANEL)
+        d.rounded_rectangle([ox * S, oy * S, (ox + pw) * S, (oy + h3) * S], 8 * S, fill=PANEL)
         g0 = np.round(cen[i, [0, 2]] / 0.4) * 0.4  # floor lines stay in place while the person moves over them
         for g in np.arange(-0.8, 0.81, 0.4):
             for a, b in (((g, -0.8), (g, 0.8)), ((-0.8, g), (0.8, g))):
                 L = P3(np.array([[a[0] + g0[0], 0, a[1] + g0[1]], [b[0] + g0[0], 0, b[1] + g0[1]]]))
                 d.line([tuple(L[0]), tuple(L[1])], fill=GRID, width=S)
-        d.rectangle([0, (oy + ph) * S + 1, W0 * S, (oy + ph + GAP) * S], fill=BACK)
+        d.rectangle([0, (oy + h3) * S + 1, W0 * S, (oy + h3 + GAP) * S], fill=BACK)
         d.rectangle([0, 0, ox * S - 1, H0 * S], fill=BACK)
         d.rectangle([(ox + pw) * S + 1, 0, (ox + pw + GAP) * S, H0 * S], fill=BACK)
         i0 = E[np.searchsorted(E, i, side="right") - 1]  # path of the hands during the last second
@@ -260,19 +268,19 @@ def make(a):
     pal = pal.quantize(64)
     ims = [x.quantize(palette=pal, dither=0) for x in ims]
     ims[0].save(out, save_all=True, append_images=ims[1:], duration=30, loop=0, optimize=True)
-    return out, mo, cs, len(ims), "median distance px %.1f" % np.nanmedian(err)
+    return out, mo, cs, len(ims), "limb change %.3f, jump %.2f cm" % (max(b[3] for b in B), max(b[4] for b in B)), "median distance px %.1f" % np.nanmedian(err)
 
 
 if __name__ == "__main__":
     V = FIGURES + "animations/"
     os.makedirs(V, exist_ok=True)
     A = [
-        (V + "lift.gif", "Lifting a box between shelves", "lift", ["sr2laf", "sl2raf", "mr2laf", "ml2raf"], None),
-        (V + "carry.gif", "Carrying a large box", "lift", ["lr2ldf", "ll2rdf"], None),
-        (V + "push.gif", "Pushing a cart", "push", "gf", 25),
-        (V + "pull.gif", "Pulling a cart", "pull", "gc", 25),
-        (V + "walk.gif", "Walking", "walk", "gfrv", 25),
-        (V + "stand.gif", "Standing up", "stand", "na", 25),
+        (V + "lift.gif", "Lifting a box between shelves", "lift", ["sr2laf", "sl2raf", "mr2laf", "ml2raf"], 4),
+        (V + "carry.gif", "Carrying a large box", "lift", ["lr2ldf", "ll2rdf"], 1),
+        (V + "push.gif", "Pushing a cart", "push", ["gf", "gc"], 1),
+        (V + "pull.gif", "Pulling a cart", "pull", ["gc", "gf"], 1),
+        (V + "walk.gif", "Walking", "walk", ["gfrv", "gcrv"], 1),
+        (V + "stand.gif", "Standing", "stand", ["na"], 1),
     ]
     A = [a for a in A if not sys.argv[1:] or os.path.basename(a[0])[:-4] in sys.argv[1:]]  # e.g. 18_render.py lift walk
     with ProcessPoolExecutor(5) as P:

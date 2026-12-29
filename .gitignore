@@ -14,12 +14,17 @@ __pycache__/
 # Data (large/local files, downloaded separately -- see README)
 data/*
 !data/metadata.txt
+!data/motions.csv
+!data/views.csv
+!data/recordings.csv
+!data/sample/
 !data/sync/
 !data/pose_3d/
 
 # Scripts (only the released ones)
 scripts/*
 !scripts/dataset_summary.py
+!scripts/load_recording.py
 !scripts/analysis/
 
 # Full-quality multiview mp4s (GIFs in visualization/ are the tracked previews)

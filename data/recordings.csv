@@ -1,0 +1,1158 @@
+recording,participant,activity,motions,samples,marker_names,missing_markers,cameras,original_name
+s02_carry_01,s02,carry,11,3363,automatic,0.1953,c1 c2 c3 c4,Sub02_lifting_4_large_lefttoright_distant_01
+s02_carry_02,s02,carry,11,3349,automatic,0.1942,c1 c2 c3 c4,Sub02_lifting_4_large_righttolieft_distant_01
+s02_lift_01,s02,lift,57,10004,by hand,0.0442,c1 c2 c3 c4,Sub02_lifting_101
+s02_lift_02,s02,lift,55,9609,by hand,0.0506,c1 c2 c3 c4,Sub02_lifting_201
+s02_lift_03,s02,lift,35,8037,by hand,0.0742,c1,Sub02_lifting_3_large_01
+s02_lift_04,s02,lift,36,8100,automatic,0.246,c3 c4,Sub02_lifting_3_large_02
+s02_lift_05,s02,lift,37,8553,automatic,0.2007,c1 c4,Sub02_lifting_3_large_lefttoright_01
+s02_lift_06,s02,lift,40,10224,automatic,0.1433,c1,Sub02_lifting_3_medium_01
+s02_lift_07,s02,lift,58,11838,by hand,0.0329,c1 c3 c4,Sub02_lifting_3_medium_02
+s02_lift_08,s02,lift,59,10939,by hand,0.0384,c1 c2 c3 c4,Sub02_lifting_3_medium_03
+s02_pull_01,s02,pull,1,920,automatic,0.078,c4,Sub02_pulling_trial_101
+s02_pull_02,s02,pull,1,892,automatic,0.1077,c4,Sub02_pulling_trial_201
+s02_pull_03,s02,pull,1,836,automatic,0.0615,c4,Sub02_pulling_trial_301
+s02_pull_04,s02,pull,1,798,automatic,0.0664,c3 c4,Sub02_pulling_trial_601
+s02_pull_05,s02,pull,1,850,automatic,0.1319,c2 c3 c4,Sub02_pulling_trial_701
+s02_push_01,s02,push,1,891,automatic,0.0781,c4,Sub02_pushing_trial_101
+s02_push_02,s02,push,1,708,automatic,0.0629,c1 c4,Sub02_pushing_trial_201
+s02_push_03,s02,push,1,656,automatic,0.0643,c4,Sub02_pushing_trial_301
+s02_push_04,s02,push,1,685,automatic,0.0808,c1 c3 c4,Sub02_pushing_trial_401
+s02_push_05,s02,push,1,645,automatic,0.1161,c4,Sub02_pushing_trial_501
+s02_push_06,s02,push,1,653,automatic,0.093,c3 c4,Sub02_pushing_trial_601
+s02_push_07,s02,push,1,629,automatic,0.0734,c3 c4,Sub02_pushing_trial_701
+s02_stand_01,s02,stand,1,1025,automatic,0.0782,c4,Sub02_standing_trial_101
+s02_stand_02,s02,stand,1,1090,automatic,0.054,c4,Sub02_standing_trial_201
+s02_stand_03,s02,stand,1,946,automatic,0.0496,c1 c4,Sub02_standing_trial_301
+s02_stand_04,s02,stand,1,971,automatic,0.0519,c1,Sub02_standing_trial_401
+s02_walk_01,s02,walk,1,367,by hand,0.0007,c1 c2 c3 c4,Sub02_gait_1.5_trial_1001
+s02_walk_02,s02,walk,1,387,by hand,0.0,c1 c2 c3 c4,Sub02_gait_1.5_trial_101
+s02_walk_03,s02,walk,1,570,by hand,0.0018,c1 c2 c3 c4,Sub02_gait_1.5_trial_102
+s02_walk_04,s02,walk,1,356,by hand,0.0027,c1 c2 c3,Sub02_gait_1.5_trial_1101
+s02_walk_05,s02,walk,1,388,by hand,0.0021,c1 c2 c3 c4,Sub02_gait_1.5_trial_201
+s02_walk_06,s02,walk,1,427,by hand,0.0018,c1 c2 c3 c4,Sub02_gait_1.5_trial_301
+s02_walk_07,s02,walk,1,403,by hand,0.0004,c1 c3 c4,Sub02_gait_1.5_trial_401
+s02_walk_08,s02,walk,1,484,by hand,0.0278,c1 c2 c3,Sub02_gait_1.5_trial_501
+s02_walk_09,s02,walk,1,495,by hand,0.0005,c1 c2 c3 c4,Sub02_gait_1.5_trial_601
+s02_walk_10,s02,walk,1,596,by hand,0.0033,c1 c2 c3,Sub02_gait_1.5_trial_701
+s02_walk_11,s02,walk,1,363,by hand,0.0036,c1 c2 c3 c4,Sub02_gait_1.5_trial_801
+s02_walk_12,s02,walk,1,395,by hand,0.0008,c1 c2 c3,Sub02_gait_1.5_trial_901
+s02_walk_13,s02,walk,1,427,by hand,0.0007,c1 c3 c4,Sub02_gait_trial_1001
+s02_walk_14,s02,walk,1,446,by hand,0.0428,c1 c2 c3 c4,Sub02_gait_trial_101
+s02_walk_15,s02,walk,1,494,by hand,0.0426,c1 c3 c4,Sub02_gait_trial_201
+s02_walk_16,s02,walk,1,492,by hand,0.0545,c1 c2 c3 c4,Sub02_gait_trial_301
+s02_walk_17,s02,walk,1,539,by hand,0.0542,c1 c3 c4,Sub02_gait_trial_401
+s02_walk_18,s02,walk,1,487,by hand,0.0007,c1 c2 c3 c4,Sub02_gait_trial_501
+s02_walk_19,s02,walk,1,466,by hand,0.0005,c1 c3 c4,Sub02_gait_trial_601
+s02_walk_20,s02,walk,1,409,by hand,0.0,c1 c2 c3 c4,Sub02_gait_trial_701
+s02_walk_21,s02,walk,1,427,by hand,0.0034,c1 c2 c3 c4,Sub02_gait_trial_801
+s02_walk_22,s02,walk,1,431,by hand,0.0061,c1 c2 c3 c4,Sub02_gait_trial_901
+s03_carry_01,s03,carry,11,2998,by hand,0.0279,c2 c3 c4,Sub03_lifting_trial_large_lefttoright_distant_01
+s03_carry_02,s03,carry,11,3075,automatic,0.1043,c1 c2 c3 c4,Sub03_lifting_trial_large_righttoleft_distant_01
+s03_lift_01,s03,lift,35,6012,by hand,0.0169,c1 c2 c3 c4,Sub03_lifting_trial_large_leftttoright_01
+s03_lift_02,s03,lift,35,6430,automatic,0.1018,c1 c2 c3 c4,Sub03_lifting_trial_large_righttoleft_01
+s03_lift_03,s03,lift,54,8072,automatic,0.176,c1 c2 c3 c4,Sub03_lifting_trial_medium_lefttoright_01
+s03_lift_04,s03,lift,54,9008,automatic,0.0911,c1 c2 c3 c4,Sub03_lifting_trial_medium_righttoleft_01
+s03_lift_05,s03,lift,54,7669,automatic,0.1292,c1 c2 c3 c4,Sub03_lifting_trial_small_lefttoright_02
+s03_pull_01,s03,pull,1,770,automatic,0.007,c3 c4,Sub03_pulling_trial_101
+s03_pull_02,s03,pull,1,706,automatic,0.0067,c1 c3 c4,Sub03_pulling_trial_201
+s03_pull_03,s03,pull,1,626,automatic,0.0066,c1 c2 c3 c4,Sub03_pulling_trial_301
+s03_pull_04,s03,pull,1,626,automatic,0.0163,c2 c3,Sub03_pulling_trial_401
+s03_pull_05,s03,pull,1,601,automatic,0.0088,c2 c3 c4,Sub03_pulling_trial_501
+s03_pull_06,s03,pull,1,568,automatic,0.0132,c2 c3 c4,Sub03_pulling_trial_601
+s03_push_01,s03,push,1,770,automatic,0.018,c1 c3 c4,Sub03_pushing_trial_101
+s03_push_02,s03,push,1,620,automatic,0.0181,c1 c2 c3,Sub03_pushing_trial_201
+s03_push_03,s03,push,1,553,automatic,0.0159,c1 c2 c3 c4,Sub03_pushing_trial_301
+s03_push_04,s03,push,1,565,automatic,0.0335,c2 c3 c4,Sub03_pushing_trial_401
+s03_push_05,s03,push,1,529,automatic,0.0697,c2 c3 c4,Sub03_pushing_trial_501
+s03_push_06,s03,push,1,538,automatic,0.0312,c2 c3 c4,Sub03_pushing_trial_601
+s03_walk_01,s03,walk,1,301,by hand,0.0,c1 c2 c3 c4,Sub03_gait_1.5_trial_1001
+s03_walk_02,s03,walk,1,414,by hand,0.0,c1 c2 c3 c4,Sub03_gait_1.5_trial_101
+s03_walk_03,s03,walk,1,289,by hand,0.0,c2 c3 c4,Sub03_gait_1.5_trial_201
+s03_walk_04,s03,walk,1,317,by hand,0.0,c1 c2 c3 c4,Sub03_gait_1.5_trial_301
+s03_walk_05,s03,walk,1,290,by hand,0.0,c1 c2 c3 c4,Sub03_gait_1.5_trial_401
+s03_walk_06,s03,walk,1,313,by hand,0.0,c1 c2 c3 c4,Sub03_gait_1.5_trial_501
+s03_walk_07,s03,walk,1,290,by hand,0.0001,c1 c2 c3 c4,Sub03_gait_1.5_trial_601
+s03_walk_08,s03,walk,1,315,by hand,0.0,c1 c2 c3 c4,Sub03_gait_1.5_trial_701
+s03_walk_09,s03,walk,1,301,by hand,0.0,c1 c2 c3 c4,Sub03_gait_1.5_trial_801
+s03_walk_10,s03,walk,1,271,by hand,0.0,c1 c2 c3 c4,Sub03_gait_1.5_trial_901
+s03_walk_11,s03,walk,1,355,by hand,0.0012,c1 c2 c3,Sub03_gait_trial_1001
+s03_walk_12,s03,walk,1,431,by hand,0.0009,c1 c2 c3,Sub03_gait_trial_101
+s03_walk_13,s03,walk,1,423,by hand,0.0009,c1 c2 c3,Sub03_gait_trial_201
+s03_walk_14,s03,walk,1,381,by hand,0.0,c1 c2 c3,Sub03_gait_trial_301
+s03_walk_15,s03,walk,1,351,by hand,0.0025,c1 c2 c3,Sub03_gait_trial_401
+s03_walk_16,s03,walk,1,468,by hand,0.0044,c1 c2 c3,Sub03_gait_trial_501
+s03_walk_17,s03,walk,1,371,by hand,0.0042,c1 c2 c3,Sub03_gait_trial_601
+s03_walk_18,s03,walk,1,362,by hand,0.004,c1 c2 c3,Sub03_gait_trial_701
+s03_walk_19,s03,walk,1,376,by hand,0.0028,c1 c2 c3,Sub03_gait_trial_801
+s03_walk_20,s03,walk,1,371,by hand,0.0002,c1 c2 c3,Sub03_gait_trial_901
+s04_lift_01,s04,lift,54,8515,by hand,0.064,c1 c2 c3 c4,Sub04_lifting_lefttoright_01
+s04_lift_02,s04,lift,35,5678,automatic,0.133,c1 c2 c3 c4,Sub04_lifting_lefttoright_large_01
+s04_lift_03,s04,lift,56,8644,automatic,0.1916,c1 c2 c3 c4,Sub04_lifting_lefttoright_medium_01
+s04_lift_04,s04,lift,53,9700,automatic,0.1903,c1 c2 c3 c4,Sub04_lifting_righttoleft_01
+s04_lift_05,s04,lift,35,5732,automatic,0.1439,c1 c2 c3 c4,Sub04_lifting_righttoleft_large_01
+s04_pull_01,s04,pull,1,575,automatic,0.0211,c2 c3 c4,Sub04_pulling_trial_101
+s04_pull_02,s04,pull,1,621,automatic,0.0197,c2 c3 c4,Sub04_pulling_trial_201
+s04_pull_03,s04,pull,1,619,automatic,0.0215,c2 c3 c4,Sub04_pulling_trial_301
+s04_pull_04,s04,pull,1,599,automatic,0.0219,c2 c3 c4,Sub04_pulling_trial_401
+s04_pull_05,s04,pull,1,579,automatic,0.0518,c2 c3 c4,Sub04_pulling_trial_501
+s04_pull_06,s04,pull,1,593,automatic,0.0596,c2 c3 c4,Sub04_pulling_trial_601
+s04_push_01,s04,push,1,470,automatic,0.022,c2 c3 c4,Sub04_pushing_trial_101
+s04_push_02,s04,push,1,549,automatic,0.0275,c2 c3 c4,Sub04_pushing_trial_201
+s04_push_03,s04,push,1,483,automatic,0.0232,c2 c3 c4,Sub04_pushing_trial_301
+s04_push_04,s04,push,1,467,automatic,0.0472,c2 c3 c4,Sub04_pushing_trial_401
+s04_push_05,s04,push,1,527,automatic,0.0268,c2 c3 c4,Sub04_pushing_trial_501
+s04_push_06,s04,push,1,528,automatic,0.0478,c2 c3 c4,Sub04_pushing_trial_601
+s04_stand_01,s04,stand,1,942,automatic,0.0081,c4,Sub04_standing_trial_101
+s04_stand_02,s04,stand,1,926,automatic,0.0067,c4,Sub04_standing_trial_201
+s04_stand_03,s04,stand,1,941,automatic,0.0033,c3,Sub04_standing_trial_301
+s04_stand_04,s04,stand,1,953,automatic,0.034,c4,Sub04_standing_trial_401
+s04_walk_01,s04,walk,1,380,by hand,0.011,c1 c2 c3 c4,Sub04_gait_1.5m_trial_1001
+s04_walk_02,s04,walk,1,400,by hand,0.0226,c1 c2 c3 c4,Sub04_gait_1.5m_trial_101
+s04_walk_03,s04,walk,1,3651,by hand,0.0072,c1,Sub04_gait_1.5m_trial_1101
+s04_walk_04,s04,walk,1,413,by hand,0.0122,c1 c2 c3 c4,Sub04_gait_1.5m_trial_201
+s04_walk_05,s04,walk,1,430,by hand,0.0131,c1 c2 c3 c4,Sub04_gait_1.5m_trial_301
+s04_walk_06,s04,walk,1,461,by hand,0.0137,c1 c2 c3 c4,Sub04_gait_1.5m_trial_401
+s04_walk_07,s04,walk,1,442,by hand,0.0172,c1 c2 c3 c4,Sub04_gait_1.5m_trial_501
+s04_walk_08,s04,walk,1,413,by hand,0.0157,c1 c2 c3 c4,Sub04_gait_1.5m_trial_601
+s04_walk_09,s04,walk,1,439,by hand,0.0151,c1 c2 c3 c4,Sub04_gait_1.5m_trial_701
+s04_walk_10,s04,walk,1,431,by hand,0.0083,c1 c2 c3 c4,Sub04_gait_1.5m_trial_801
+s04_walk_11,s04,walk,1,422,by hand,0.0121,c1 c2 c3 c4,Sub04_gait_1.5m_trial_901
+s04_walk_12,s04,walk,1,419,by hand,0.0177,c2 c3 c4,Sub04_gait_trial_1001
+s04_walk_13,s04,walk,1,455,by hand,0.0162,c1 c2 c3,Sub04_gait_trial_101
+s04_walk_14,s04,walk,1,461,by hand,0.0184,c2 c3,Sub04_gait_trial_201
+s04_walk_15,s04,walk,1,477,by hand,0.0224,c1 c2 c3 c4,Sub04_gait_trial_301
+s04_walk_16,s04,walk,1,466,by hand,0.0162,c1 c2 c3 c4,Sub04_gait_trial_401
+s04_walk_17,s04,walk,1,434,by hand,0.0174,c1 c2 c3 c4,Sub04_gait_trial_501
+s04_walk_18,s04,walk,1,483,by hand,0.0251,c2 c3 c4,Sub04_gait_trial_601
+s04_walk_19,s04,walk,1,459,by hand,0.0205,c1 c2 c3 c4,Sub04_gait_trial_701
+s04_walk_20,s04,walk,1,455,by hand,0.0244,c2 c3 c4,Sub04_gait_trial_801
+s04_walk_21,s04,walk,1,411,by hand,0.0203,c1 c2 c3 c4,Sub04_gait_trial_901
+s05_carry_01,s05,carry,8,3232,automatic,0.2341,c1 c3 c4,Sub05_gait_trial_liftng_lefttoright_large_distant_01
+s05_carry_02,s05,carry,8,3114,automatic,0.2505,c1 c3 c4,Sub05_gait_trial_liftng_righttoleft_large_distant_01
+s05_lift_01,s05,lift,20,6037,automatic,0.2068,c1 c2 c3,Sub05_gait_trial_liftng_lefttoright_large_01
+s05_lift_02,s05,lift,37,8989,automatic,0.2339,c1 c3 c4,Sub05_gait_trial_liftng_lefttoright_medium_01
+s05_lift_03,s05,lift,35,6306,automatic,0.2064,c1 c3 c4,Sub05_gait_trial_liftng_lefttoright_small_01
+s05_lift_04,s05,lift,37,7580,automatic,0.1675,c1 c3 c4,Sub05_gait_trial_liftng_righttoleft_01
+s05_lift_05,s05,lift,20,5963,automatic,0.2388,c1 c2 c3 c4,Sub05_gait_trial_liftng_righttoleft_large_01
+s05_lift_06,s05,lift,35,10011,automatic,0.1936,c1 c3 c4,Sub05_gait_trial_liftng_righttoleft_medium_01
+s05_pull_01,s05,pull,1,704,automatic,0.0439,c2 c3 c4,Sub05_pulling_trial_401
+s05_pull_02,s05,pull,1,753,automatic,0.0897,c2 c3 c4,Sub05_pulling_trial_501
+s05_pull_03,s05,pull,1,697,automatic,0.1612,c2 c3 c4,Sub05_pulling_trial_601
+s05_pull_04,s05,pull,1,947,automatic,0.0173,c1 c3 c4,Sub05_pullng_trial_101
+s05_pull_05,s05,pull,1,891,automatic,0.0379,c1 c3 c4,Sub05_pullng_trial_201
+s05_pull_06,s05,pull,1,751,automatic,0.0479,c1 c3 c4,Sub05_pullng_trial_301
+s05_push_01,s05,push,1,745,automatic,0.0944,c2 c3 c4,Sub05_pushing_trial_101
+s05_push_02,s05,push,1,635,automatic,0.143,c1 c2 c4,Sub05_pushing_trial_301
+s05_push_03,s05,push,1,697,automatic,0.066,c2 c3 c4,Sub05_pushing_trial_401
+s05_push_04,s05,push,1,650,automatic,0.1012,c3 c4,Sub05_pushing_trial_501
+s05_push_05,s05,push,1,694,automatic,0.1209,c3,Sub05_pushing_trial_601
+s05_push_06,s05,push,1,816,automatic,0.0473,c1 c2 c3 c4,Sub05_pushng_trial_101
+s05_push_07,s05,push,1,668,automatic,0.0863,c2 c3 c4,Sub05_pushng_trial_201
+s05_stand_01,s05,stand,1,961,automatic,0.0125,c1 c2 c3 c4,Sub05_standing_trial_101
+s05_stand_02,s05,stand,1,947,automatic,0.0249,c1 c2 c3,Sub05_standing_trial_201
+s05_stand_03,s05,stand,1,953,automatic,0.0003,c1 c2 c3 c4,Sub05_standing_trial_301
+s05_stand_04,s05,stand,1,958,automatic,0.0025,c1 c2 c4,Sub05_standing_trial_401
+s05_walk_01,s05,walk,1,313,by hand,0.0244,c1 c5,Sub05_2_gait_1.5m_trial_1001
+s05_walk_02,s05,walk,1,336,by hand,0.0154,c1 c5,Sub05_2_gait_1.5m_trial_101
+s05_walk_03,s05,walk,1,322,by hand,0.022,c1 c5,Sub05_2_gait_1.5m_trial_1101
+s05_walk_04,s05,walk,1,324,by hand,0.0203,c1 c5,Sub05_2_gait_1.5m_trial_1201
+s05_walk_05,s05,walk,1,307,by hand,0.0214,c1 c5,Sub05_2_gait_1.5m_trial_201
+s05_walk_06,s05,walk,1,340,by hand,0.0236,c1 c5,Sub05_2_gait_1.5m_trial_301
+s05_walk_07,s05,walk,1,320,by hand,0.026,c1 c5,Sub05_2_gait_1.5m_trial_401
+s05_walk_08,s05,walk,1,320,by hand,0.023,c1 c5,Sub05_2_gait_1.5m_trial_501
+s05_walk_09,s05,walk,1,330,by hand,0.0328,c1 c5,Sub05_2_gait_1.5m_trial_601
+s05_walk_10,s05,walk,1,327,by hand,0.0217,c1 c5,Sub05_2_gait_1.5m_trial_701
+s05_walk_11,s05,walk,1,305,by hand,0.0224,c1 c5,Sub05_2_gait_1.5m_trial_801
+s05_walk_12,s05,walk,1,309,by hand,0.0184,c1 c5,Sub05_2_gait_1.5m_trial_901
+s05_walk_13,s05,walk,1,391,by hand,0.062,c2 c3 c5,Sub05_2_gait_trial_1001
+s05_walk_14,s05,walk,1,443,by hand,0.0414,c2 c3 c5,Sub05_2_gait_trial_101
+s05_walk_15,s05,walk,1,348,by hand,0.0352,c2 c3 c5,Sub05_2_gait_trial_1101
+s05_walk_16,s05,walk,1,353,by hand,0.0438,c2 c3 c5,Sub05_2_gait_trial_1201
+s05_walk_17,s05,walk,1,460,by hand,0.0371,c2 c3 c5,Sub05_2_gait_trial_201
+s05_walk_18,s05,walk,1,402,by hand,0.0544,c2 c3 c5,Sub05_2_gait_trial_301
+s05_walk_19,s05,walk,1,383,by hand,0.0519,c2 c3 c5,Sub05_2_gait_trial_401
+s05_walk_20,s05,walk,1,334,by hand,0.0331,c2 c3 c5,Sub05_2_gait_trial_501
+s05_walk_21,s05,walk,1,309,by hand,0.0318,c2 c3 c5,Sub05_2_gait_trial_601
+s05_walk_22,s05,walk,1,336,by hand,0.0326,c2 c3 c5,Sub05_2_gait_trial_701
+s05_walk_23,s05,walk,1,340,by hand,0.0352,c2 c3 c5,Sub05_2_gait_trial_801
+s05_walk_24,s05,walk,1,336,by hand,0.0319,c2 c3 c5,Sub05_2_gait_trial_901
+s05_walk_25,s05,walk,1,427,by hand,0.0334,c4,Sub05_gait_trial_1.5m_101
+s05_walk_26,s05,walk,1,437,by hand,0.0698,c4,Sub05_gait_trial_1.5m_201
+s05_walk_27,s05,walk,1,533,by hand,0.0222,c4,Sub05_gait_trial_1.5m_301
+s05_walk_28,s05,walk,1,402,by hand,0.0433,c4,Sub05_gait_trial_1.5m_401
+s05_walk_29,s05,walk,1,405,by hand,0.011,c4,Sub05_gait_trial_1.5m_501
+s05_walk_30,s05,walk,1,425,by hand,0.0369,c4,Sub05_gait_trial_1.5m_601
+s05_walk_31,s05,walk,1,423,by hand,0.0216,c4,Sub05_gait_trial_1.5m_701
+s05_walk_32,s05,walk,1,447,by hand,0.0551,c4,Sub05_gait_trial_1.5m_801
+s05_walk_33,s05,walk,1,420,by hand,0.0851,c4,Sub05_gait_trial_1.5m_901
+s06_carry_01,s06,carry,11,5570,automatic,0.1313,c1 c2 c3 c4,Sub06_lifting_trial_lefttoright_distant_101
+s06_carry_02,s06,carry,11,4862,automatic,0.1288,c1 c2 c3 c4,Sub06_lifting_trial_righttoleft_distant_101
+s06_lift_01,s06,lift,35,12805,automatic,0.1193,c1 c2 c3 c4,Sub06_lifting_trial_large_lefttoright_101
+s06_lift_02,s06,lift,35,12610,automatic,0.095,c1 c2 c3 c4,Sub06_lifting_trial_large_righttoleft_101
+s06_lift_03,s06,lift,54,17031,automatic,0.1174,c1 c3 c4,Sub06_lifting_trial_medium_lefttoright_101
+s06_lift_04,s06,lift,53,16868,automatic,0.1409,c1 c3 c4,Sub06_lifting_trial_medium_righttoleft_101
+s06_lift_05,s06,lift,54,13262,automatic,0.0816,c1 c3 c4,Sub06_lifting_trial_small_101
+s06_lift_06,s06,lift,54,12767,automatic,0.1258,c1 c3 c4,Sub06_lifting_trial_small_lefttoright_101
+s06_pull_01,s06,pull,1,596,automatic,0.0336,c1 c2 c3 c4,Sub06_pulling_trial_101
+s06_pull_02,s06,pull,1,586,automatic,0.0203,c1 c2 c3 c4,Sub06_pulling_trial_201
+s06_pull_03,s06,pull,1,600,automatic,0.0238,c1 c2 c3 c4,Sub06_pulling_trial_301
+s06_pull_04,s06,pull,1,536,automatic,0.0055,c2 c3 c4,Sub06_pulling_trial_401
+s06_pull_05,s06,pull,1,535,automatic,0.0182,c2 c3 c4,Sub06_pulling_trial_501
+s06_pull_06,s06,pull,1,1088,automatic,0.0714,c3 c4,Sub06_pulling_trial_601
+s06_push_01,s06,push,1,498,automatic,0.026,c1 c2 c3 c4,Sub06_pushing_trial_101
+s06_push_02,s06,push,1,513,automatic,0.0256,c2 c3 c4,Sub06_pushing_trial_201
+s06_push_03,s06,push,1,516,automatic,0.0254,c2 c3 c4,Sub06_pushing_trial_301
+s06_push_04,s06,push,1,495,automatic,0.0186,c2 c3 c4,Sub06_pushing_trial_401
+s06_push_05,s06,push,1,512,automatic,0.0103,c2 c3 c4,Sub06_pushing_trial_501
+s06_push_06,s06,push,1,501,automatic,0.0179,c2 c3 c4,Sub06_pushing_trial_601
+s06_push_07,s06,push,1,504,automatic,0.0151,c2 c3 c4,Sub06_pushing_trial_702
+s06_stand_01,s06,stand,1,950,automatic,0.003,c1 c2 c3,Sub06_standing_trial_101
+s06_stand_02,s06,stand,1,948,automatic,0.0,c1 c2,Sub06_standing_trial_201
+s06_stand_03,s06,stand,1,956,automatic,0.0,c1 c2,Sub06_standing_trial_301
+s06_stand_04,s06,stand,1,948,automatic,0.0,c1,Sub06_standing_trial_401
+s06_walk_01,s06,walk,1,367,by hand,0.0038,c1 c2 c3 c4,Sub06_gait_1.5m_trial_101
+s06_walk_02,s06,walk,1,367,by hand,0.0094,c1 c2 c3 c4,Sub06_gait_1.5m_trial_201
+s06_walk_03,s06,walk,1,352,by hand,0.007,c1 c2 c3 c4,Sub06_gait_1.5m_trial_301
+s06_walk_04,s06,walk,1,342,by hand,0.0026,c1 c2 c3 c4,Sub06_gait_1.5m_trial_401
+s06_walk_05,s06,walk,1,344,by hand,0.0064,c1 c2 c3 c4,Sub06_gait_1.5m_trial_501
+s06_walk_06,s06,walk,1,334,by hand,0.0008,c1 c2 c3 c4,Sub06_gait_1.5m_trial_601
+s06_walk_07,s06,walk,1,348,by hand,0.0046,c1 c2 c3 c4,Sub06_gait_1.5m_trial_701
+s06_walk_08,s06,walk,1,369,by hand,0.0021,c1 c2 c3 c4,Sub06_gait_trial_1001
+s06_walk_09,s06,walk,1,425,by hand,0.0047,c1 c2 c3 c4,Sub06_gait_trial_101
+s06_walk_10,s06,walk,1,360,by hand,0.0025,c1 c2 c3 c4,Sub06_gait_trial_1101
+s06_walk_11,s06,walk,1,369,by hand,0.0021,c1 c2 c3 c4,Sub06_gait_trial_1201
+s06_walk_12,s06,walk,1,336,by hand,0.0034,c1 c2 c3 c4,Sub06_gait_trial_1301
+s06_walk_13,s06,walk,1,398,by hand,0.0041,c1 c2 c3 c4,Sub06_gait_trial_201
+s06_walk_14,s06,walk,1,402,by hand,0.0031,c1 c2 c3 c4,Sub06_gait_trial_301
+s06_walk_15,s06,walk,1,400,by hand,0.0052,c1 c2 c3 c4,Sub06_gait_trial_401
+s06_walk_16,s06,walk,1,403,by hand,0.0019,c1 c2 c3 c4,Sub06_gait_trial_501
+s06_walk_17,s06,walk,1,407,by hand,0.0021,c1 c2 c3 c4,Sub06_gait_trial_601
+s06_walk_18,s06,walk,1,396,by hand,0.0052,c1 c2 c3 c4,Sub06_gait_trial_701
+s06_walk_19,s06,walk,1,404,by hand,0.0056,c1 c2 c3 c4,Sub06_gait_trial_801
+s06_walk_20,s06,walk,1,393,by hand,0.0058,c1 c2 c3 c4,Sub06_gait_trial_901
+s07_carry_01,s07,carry,11,6703,automatic,0.1129,c1 c3,Sub07_lifting_lefttoright_large_distant_01
+s07_carry_02,s07,carry,11,6053,automatic,0.1352,c1 c2 c3 c4,Sub07_lifting_righttoleft_large_distant_01
+s07_lift_01,s07,lift,35,15599,automatic,0.1682,c1 c2 c3 c4,Sub07_lifting_lefttoright_large_01
+s07_lift_02,s07,lift,54,21133,automatic,0.1973,c1 c2 c3 c4,Sub07_lifting_lefttoright_medium_01
+s07_lift_03,s07,lift,54,18401,automatic,0.1706,c1 c2 c3 c4,Sub07_lifting_lefttoright_small_01
+s07_lift_04,s07,lift,35,15583,automatic,0.1616,c1 c2 c3 c4,Sub07_lifting_righttoleft_large_01
+s07_lift_05,s07,lift,54,24257,automatic,0.1589,c1 c2 c3 c4,Sub07_lifting_righttoleft_medium_01
+s07_lift_06,s07,lift,54,16459,automatic,0.1509,c1 c2 c3 c4,Sub07_lifting_righttoleft_small_01
+s07_pull_01,s07,pull,1,840,automatic,0.0067,c1 c3 c4,Sub07_pulling_trial_201
+s07_pull_02,s07,pull,1,911,automatic,0.0106,c1 c3 c4,Sub07_pulling_trial_301
+s07_pull_03,s07,pull,1,819,automatic,0.01,c1 c2 c3 c4,Sub07_pulling_trial_401
+s07_pull_04,s07,pull,1,743,automatic,0.0047,c2 c3 c4,Sub07_pulling_trial_501
+s07_pull_05,s07,pull,1,791,automatic,0.0084,c2 c3 c4,Sub07_pulling_trial_601
+s07_pull_06,s07,pull,1,791,automatic,0.0051,c2 c3 c4,Sub07_pulling_trial_701
+s07_pull_07,s07,pull,1,896,automatic,0.0169,c1 c3 c4,Sub07_pushin_trial_102
+s07_push_01,s07,push,1,944,automatic,0.0391,c1 c2 c3,Sub07_pushin_trial_101
+s07_push_02,s07,push,1,805,automatic,0.0114,c1 c3 c4,Sub07_pushing_trial_201
+s07_push_03,s07,push,1,878,automatic,0.0135,c1 c3 c4,Sub07_pushing_trial_301
+s07_push_04,s07,push,1,752,automatic,0.0174,c1 c3 c4,Sub07_pushing_trial_401
+s07_push_05,s07,push,1,667,automatic,0.0089,c3 c4,Sub07_pushing_trial_501
+s07_push_06,s07,push,1,662,automatic,0.0352,c3 c4,Sub07_pushing_trial_601
+s07_push_07,s07,push,1,734,automatic,0.0052,c2 c3 c4,Sub07_pushing_trial_701
+s07_stand_01,s07,stand,1,958,automatic,0.0,c2 c3,Sub07_standing_trial_201
+s07_stand_02,s07,stand,1,934,automatic,0.0,c2 c3,Sub07_standing_trial_301
+s07_stand_03,s07,stand,1,956,automatic,0.0104,c3 c4,Sub07_standing_trial_401
+s07_walk_01,s07,walk,1,663,by hand,0.0037,c1 c2 c3 c4,Sub07_gait_1.5m_trial_1001
+s07_walk_02,s07,walk,1,533,by hand,0.0001,c1 c2 c3 c4,Sub07_gait_1.5m_trial_101
+s07_walk_03,s07,walk,1,603,by hand,0.0,c1 c2 c3 c4,Sub07_gait_1.5m_trial_1101
+s07_walk_04,s07,walk,1,671,by hand,0.0003,c1 c2 c3 c4,Sub07_gait_1.5m_trial_1201
+s07_walk_05,s07,walk,1,403,by hand,0.0005,c1 c2 c3 c4,Sub07_gait_1.5m_trial_201
+s07_walk_06,s07,walk,1,427,by hand,0.0001,c1 c2 c3 c4,Sub07_gait_1.5m_trial_301
+s07_walk_07,s07,walk,1,395,by hand,0.0003,c1 c2 c3 c4,Sub07_gait_1.5m_trial_401
+s07_walk_08,s07,walk,1,450,by hand,0.0001,c1 c2 c3 c4,Sub07_gait_1.5m_trial_555555501
+s07_walk_09,s07,walk,1,458,by hand,0.0009,c1 c2 c3 c4,Sub07_gait_1.5m_trial_601
+s07_walk_10,s07,walk,1,434,by hand,0.0,c1 c2 c3 c4,Sub07_gait_1.5m_trial_701
+s07_walk_11,s07,walk,1,437,by hand,0.0009,c1 c2 c3 c4,Sub07_gait_1.5m_trial_801
+s07_walk_12,s07,walk,1,446,by hand,0.0,c1 c2 c3 c4,Sub07_gait_1.5m_trial_901
+s07_walk_13,s07,walk,1,527,by hand,0.003,c1 c2 c3 c4,Sub07_gait_trial_1001
+s07_walk_14,s07,walk,1,717,by hand,0.0041,c1 c2 c3 c4,Sub07_gait_trial_101
+s07_walk_15,s07,walk,1,553,by hand,0.0013,c1 c2 c3 c4,Sub07_gait_trial_1101
+s07_walk_16,s07,walk,1,700,by hand,0.0014,c1 c2 c3 c4,Sub07_gait_trial_1201
+s07_walk_17,s07,walk,1,619,by hand,0.0025,c1 c2 c3 c4,Sub07_gait_trial_201
+s07_walk_18,s07,walk,1,923,by hand,0.0036,c1 c2 c3 c4,Sub07_gait_trial_301
+s07_walk_19,s07,walk,1,667,by hand,0.0014,c1 c2 c3 c4,Sub07_gait_trial_401
+s07_walk_20,s07,walk,1,578,by hand,0.0092,c1 c2 c3 c4,Sub07_gait_trial_501
+s07_walk_21,s07,walk,1,545,by hand,0.0019,c1 c2 c3 c4,Sub07_gait_trial_601
+s07_walk_22,s07,walk,1,555,by hand,0.0023,c1 c2 c3 c4,Sub07_gait_trial_701
+s07_walk_23,s07,walk,1,483,by hand,0.002,c1 c2 c3 c4,Sub07_gait_trial_801
+s07_walk_24,s07,walk,1,516,by hand,0.0032,c1 c2 c3 c4,Sub07_gait_trial_901
+s08_carry_01,s08,carry,8,4032,by hand,0.0739,c2 c3 c4,Sub08_lifting_righttoleft_large_distant_01
+s08_lift_01,s08,lift,20,8811,by hand,0.0822,c1 c2 c3 c4,Sub08_lifting_lefttoright_large_01
+s08_lift_02,s08,lift,25,11593,by hand,0.0291,c1 c2 c3 c4,Sub08_lifting_righttoleft_large_01
+s08_lift_03,s08,lift,36,15943,by hand,0.0216,c3 c4,Sub08_lifting_righttoleft_medium_01
+s08_pull_01,s08,pull,1,994,automatic,0.0717,c2 c3 c4,Sub08_pulling_trial_101
+s08_pull_02,s08,pull,1,725,automatic,0.0232,c2 c3 c4,Sub08_pulling_trial_201
+s08_pull_03,s08,pull,1,756,automatic,0.0487,c2 c3 c4,Sub08_pulling_trial_301
+s08_pull_04,s08,pull,1,776,automatic,0.0259,c2 c3 c4,Sub08_pulling_trial_401
+s08_pull_05,s08,pull,1,633,automatic,0.0157,c2 c3 c4,Sub08_pulling_trial_501
+s08_pull_06,s08,pull,1,723,automatic,0.0167,c2 c3 c4,Sub08_pulling_trial_601
+s08_pull_07,s08,pull,1,595,automatic,0.026,c2 c3 c4,Sub08_pulling_trial_701
+s08_pull_08,s08,pull,1,768,automatic,0.0469,c2 c3 c4,Sub08_pulling_trial_801
+s08_push_01,s08,push,1,568,automatic,0.045,c2 c3 c4,Sub08_pushing_trial_101
+s08_push_02,s08,push,1,559,automatic,0.0149,c2 c3 c4,Sub08_pushing_trial_201
+s08_push_03,s08,push,1,553,automatic,0.0517,c2 c3 c4,Sub08_pushing_trial_301
+s08_push_04,s08,push,1,570,automatic,0.0436,c2 c3 c4,Sub08_pushing_trial_401
+s08_push_05,s08,push,1,498,automatic,0.0202,c2 c3 c4,Sub08_pushing_trial_501
+s08_push_06,s08,push,1,499,automatic,0.043,c2 c3 c4,Sub08_pushing_trial_601
+s08_push_07,s08,push,1,541,automatic,0.0372,c2 c3 c4,Sub08_pushing_trial_701
+s08_push_08,s08,push,1,603,automatic,0.0705,c3 c4,Sub08_pushing_trial_801
+s08_walk_01,s08,walk,1,408,by hand,0.0001,c2 c3 c4,Sub08_gait_1.5m_trial_1001
+s08_walk_02,s08,walk,1,361,by hand,0.0,c2 c3 c4,Sub08_gait_1.5m_trial_101
+s08_walk_03,s08,walk,1,407,by hand,0.0108,c1 c2 c3 c4,Sub08_gait_1.5m_trial_102
+s08_walk_04,s08,walk,1,410,by hand,0.0,c1 c2 c3 c4,Sub08_gait_1.5m_trial_1101
+s08_walk_05,s08,walk,1,408,by hand,0.0005,c2 c3 c4,Sub08_gait_1.5m_trial_1201
+s08_walk_06,s08,walk,1,386,by hand,0.0001,c1 c2 c3 c4,Sub08_gait_1.5m_trial_201
+s08_walk_07,s08,walk,1,412,by hand,0.0003,c2 c3 c4,Sub08_gait_1.5m_trial_301
+s08_walk_08,s08,walk,1,411,by hand,0.0012,c1 c2 c3 c4,Sub08_gait_1.5m_trial_401
+s08_walk_09,s08,walk,1,421,by hand,0.01,c2 c3 c4,Sub08_gait_1.5m_trial_501
+s08_walk_10,s08,walk,1,402,by hand,0.027,c1 c2 c3 c4,Sub08_gait_1.5m_trial_601
+s08_walk_11,s08,walk,1,385,by hand,0.0001,c2 c3 c4,Sub08_gait_1.5m_trial_602
+s08_walk_12,s08,walk,1,421,by hand,0.0,c2 c3 c4,Sub08_gait_1.5m_trial_701
+s08_walk_13,s08,walk,1,398,by hand,0.0001,c2 c3 c4,Sub08_gait_1.5m_trial_801
+s08_walk_14,s08,walk,1,428,by hand,0.0011,c1 c2 c3 c4,Sub08_gait_1.5m_trial_901
+s08_walk_15,s08,walk,1,443,by hand,0.013,c2 c3 c4,Sub08_gait_trial_1001
+s08_walk_16,s08,walk,1,542,by hand,0.0194,c2 c3 c4,Sub08_gait_trial_101
+s08_walk_17,s08,walk,1,433,by hand,0.0185,c2 c3 c4,Sub08_gait_trial_1101
+s08_walk_18,s08,walk,1,398,by hand,0.0143,c2 c3 c4,Sub08_gait_trial_1201
+s08_walk_19,s08,walk,1,420,by hand,0.0124,c2 c3 c4,Sub08_gait_trial_201
+s08_walk_20,s08,walk,1,464,by hand,0.0183,c2 c3 c4,Sub08_gait_trial_301
+s08_walk_21,s08,walk,1,433,by hand,0.0134,c2 c3 c4,Sub08_gait_trial_401
+s08_walk_22,s08,walk,1,390,by hand,0.0179,c2 c3 c4,Sub08_gait_trial_501
+s08_walk_23,s08,walk,1,375,by hand,0.0117,c3,Sub08_gait_trial_601
+s08_walk_24,s08,walk,1,404,by hand,0.0188,c2 c3,Sub08_gait_trial_701
+s08_walk_25,s08,walk,1,452,by hand,0.0143,c2 c3,Sub08_gait_trial_801
+s08_walk_26,s08,walk,1,466,by hand,0.0193,c2 c3 c4,Sub08_gait_trial_901
+s09_carry_01,s09,carry,11,5535,automatic,0.247,c4,Sub09_lifting_lefttoright_large_distant_01
+s09_carry_02,s09,carry,11,5637,automatic,0.2081,c1 c2 c3 c4,Sub09_lifting_righttoleft_large_distant_01
+s09_lift_01,s09,lift,35,13834,automatic,0.1114,c3 c4,Sub09_lifting_lefttoright_large_01
+s09_lift_02,s09,lift,56,20850,automatic,0.0972,c2 c4,Sub09_lifting_lefttoright_medium_01
+s09_lift_03,s09,lift,54,17248,automatic,0.0843,c2 c3 c4,Sub09_lifting_lefttoright_small_01
+s09_lift_04,s09,lift,29,11733,automatic,0.093,c3 c4,Sub09_lifting_righttoleft_large_01
+s09_lift_05,s09,lift,54,21320,automatic,0.0901,c2 c3 c4,Sub09_lifting_righttoleft_medium_01
+s09_lift_06,s09,lift,54,16776,automatic,0.0997,c2 c4,Sub09_lifting_righttoleft_small_01
+s09_pull_01,s09,pull,1,909,automatic,0.0045,c3 c4,Sub09_pulling_trial_101
+s09_pull_02,s09,pull,1,938,automatic,0.0054,c3 c4,Sub09_pulling_trial_201
+s09_pull_03,s09,pull,1,942,automatic,0.0091,c3 c4,Sub09_pulling_trial_301
+s09_pull_04,s09,pull,1,997,automatic,0.0069,c3 c4,Sub09_pulling_trial_401
+s09_pull_05,s09,pull,1,1058,automatic,0.1343,c2 c3 c4,Sub09_pulling_trial_601
+s09_pull_06,s09,pull,1,866,automatic,0.0131,c2 c3 c4,Sub09_pulling_trial_701
+s09_pull_07,s09,pull,1,884,automatic,0.0559,c2 c3 c4,Sub09_pulling_trial_801
+s09_pull_08,s09,pull,1,1016,automatic,0.1655,c2 c3 c4,Sub09_pullng_trial_501
+s09_push_01,s09,push,1,619,automatic,0.0029,c2 c3 c4,Sub09_pushing_trial_01
+s09_push_02,s09,push,1,818,automatic,0.0051,c2 c3 c4,Sub09_pushing_trial_201
+s09_push_03,s09,push,1,694,automatic,0.0067,c2 c3 c4,Sub09_pushing_trial_301
+s09_push_04,s09,push,1,768,automatic,0.0067,c2 c3 c4,Sub09_pushing_trial_401
+s09_push_05,s09,push,1,866,automatic,0.1804,c2 c3 c4,Sub09_pushing_trial_501
+s09_push_06,s09,push,1,796,automatic,0.1766,c2 c3 c4,Sub09_pushing_trial_601
+s09_push_07,s09,push,1,724,automatic,0.0377,c2 c3 c4,Sub09_pushing_trial_701
+s09_push_08,s09,push,1,746,automatic,0.0545,c2 c3 c4,Sub09_pushing_trial_801
+s09_stand_01,s09,stand,1,938,automatic,0.027,c1,Sub09_standing_trial_101
+s09_stand_02,s09,stand,1,956,automatic,0.0,c1,Sub09_standing_trial_201
+s09_stand_03,s09,stand,1,942,automatic,0.0,c1,Sub09_standing_trial_301
+s09_stand_04,s09,stand,1,946,automatic,0.0,c1,Sub09_standing_trial_401
+s09_walk_01,s09,walk,1,377,by hand,0.0,c1 c2 c3 c4,Sub09_gait_1.5m_tri01
+s09_walk_02,s09,walk,1,390,by hand,0.0,c1 c2 c3 c4,Sub09_gait_1.5m_trial_1001
+s09_walk_03,s09,walk,1,388,by hand,0.0001,c1 c2 c3 c4,Sub09_gait_1.5m_trial_1101
+s09_walk_04,s09,walk,1,421,by hand,0.0003,c1 c2 c3 c4,Sub09_gait_1.5m_trial_1201
+s09_walk_05,s09,walk,1,394,by hand,0.0006,c1 c2 c3 c4,Sub09_gait_1.5m_trial_201
+s09_walk_06,s09,walk,1,397,by hand,0.0,c1 c2 c3 c4,Sub09_gait_1.5m_trial_301
+s09_walk_07,s09,walk,1,388,by hand,0.0,c1 c2 c3 c4,Sub09_gait_1.5m_trial_401
+s09_walk_08,s09,walk,1,399,by hand,0.0001,c1 c2 c3 c4,Sub09_gait_1.5m_trial_501
+s09_walk_09,s09,walk,1,385,by hand,0.0001,c1 c2 c3 c4,Sub09_gait_1.5m_trial_601
+s09_walk_10,s09,walk,1,382,by hand,0.0001,c1 c2 c3 c4,Sub09_gait_1.5m_trial_701
+s09_walk_11,s09,walk,1,388,by hand,0.0,c1 c2 c3 c4,Sub09_gait_1.5m_trial_801
+s09_walk_12,s09,walk,1,390,by hand,0.0003,c1 c2 c3 c4,Sub09_gait_1.5m_trial_901
+s09_walk_13,s09,walk,1,394,by hand,0.0021,c1 c2 c3,Sub09_gait_trial_1001
+s09_walk_14,s09,walk,1,444,by hand,0.0004,c1 c2 c3,Sub09_gait_trial_101
+s09_walk_15,s09,walk,1,408,by hand,0.0003,c1 c2 c3,Sub09_gait_trial_1101
+s09_walk_16,s09,walk,1,412,by hand,0.0001,c1 c2 c3,Sub09_gait_trial_1201
+s09_walk_17,s09,walk,1,408,by hand,0.0005,c1 c2 c3,Sub09_gait_trial_1301
+s09_walk_18,s09,walk,1,389,by hand,0.0019,c1 c2 c3,Sub09_gait_trial_1401
+s09_walk_19,s09,walk,1,351,by hand,0.0042,c1 c2 c3,Sub09_gait_trial_201
+s09_walk_20,s09,walk,1,444,by hand,0.0009,c1 c2 c3,Sub09_gait_trial_301
+s09_walk_21,s09,walk,1,406,by hand,0.0027,c1 c3,Sub09_gait_trial_401
+s09_walk_22,s09,walk,1,416,by hand,0.0006,c1 c2 c3,Sub09_gait_trial_501
+s09_walk_23,s09,walk,1,407,by hand,0.001,c1 c2 c3,Sub09_gait_trial_601
+s09_walk_24,s09,walk,1,396,by hand,0.0016,c1 c2 c3,Sub09_gait_trial_701
+s09_walk_25,s09,walk,1,402,by hand,0.0011,c1 c2 c3,Sub09_gait_trial_801
+s09_walk_26,s09,walk,1,400,by hand,0.0011,c1 c2 c3,Sub09_gait_trial_901
+s10_carry_01,s10,carry,11,4155,by hand,0.0563,c3 c4,Sub10_lifting_lefttoright_large_distant_01
+s10_carry_02,s10,carry,11,4380,by hand,0.1178,c1 c3 c4,Sub10_lifting_righttoleft_large_distant_01
+s10_lift_01,s10,lift,37,9301,by hand,0.0147,c3 c4,Sub10_lifting_lefttoright_large_01
+s10_lift_02,s10,lift,54,13579,by hand,0.0144,c3 c4,Sub10_lifting_lefttoright_medium_01
+s10_lift_03,s10,lift,54,12209,by hand,0.0216,c3 c4,Sub10_lifting_lefttoright_small_01
+s10_lift_04,s10,lift,35,10654,by hand,0.0156,c3 c4,Sub10_lifting_righttoleft_large_01
+s10_lift_05,s10,lift,54,14247,by hand,0.0166,c3 c4,Sub10_lifting_righttoleft_medium_01
+s10_lift_06,s10,lift,55,13481,by hand,0.0153,c3 c4,Sub10_lifting_righttoleft_small_01
+s10_pull_01,s10,pull,1,890,automatic,0.0102,c1 c3 c4,Sub10_pulling_trial_101
+s10_pull_02,s10,pull,1,744,automatic,0.0229,c1 c3 c4,Sub10_pulling_trial_201
+s10_pull_03,s10,pull,1,864,automatic,0.025,c1 c3 c4,Sub10_pulling_trial_301
+s10_pull_04,s10,pull,1,762,automatic,0.0188,c1 c3 c4,Sub10_pulling_trial_401
+s10_pull_05,s10,pull,1,758,automatic,0.0291,c2 c3 c4,Sub10_pulling_trial_501
+s10_pull_06,s10,pull,1,768,automatic,0.1061,c4,Sub10_pulling_trial_601
+s10_pull_07,s10,pull,1,777,automatic,0.0597,c2 c3 c4,Sub10_pulling_trial_801
+s10_push_01,s10,push,1,708,automatic,0.0029,c1 c2 c3 c4,Sub10_pushing_trial_101
+s10_push_02,s10,push,1,706,automatic,0.0185,c1 c2 c3 c4,Sub10_pushing_trial_201
+s10_push_03,s10,push,1,667,automatic,0.0351,c1 c2 c3 c4,Sub10_pushing_trial_301
+s10_push_04,s10,push,1,591,automatic,0.0124,c1 c2 c3 c4,Sub10_pushing_trial_401
+s10_push_05,s10,push,1,577,automatic,0.0962,c3 c4,Sub10_pushing_trial_501
+s10_push_06,s10,push,1,582,automatic,0.0763,c3 c4,Sub10_pushing_trial_701
+s10_push_07,s10,push,1,582,automatic,0.0763,c3 c4,Sub10_pushing_trial_801
+s10_stand_01,s10,stand,1,948,automatic,0.0,c2 c3,Sub10_standing_trial_101
+s10_stand_02,s10,stand,1,951,automatic,0.0,c2 c3,Sub10_standing_trial_201
+s10_stand_03,s10,stand,1,952,automatic,0.0,c2 c4,Sub10_standing_trial_301
+s10_stand_04,s10,stand,1,946,automatic,0.0001,c2 c4,Sub10_standing_trial_401
+s10_walk_01,s10,walk,1,317,by hand,0.0013,c3 c4,Sub10_gait_1.5m_trial_1001
+s10_walk_02,s10,walk,1,359,by hand,0.0052,c2 c3 c4,Sub10_gait_1.5m_trial_101
+s10_walk_03,s10,walk,1,342,by hand,0.0025,c2 c3 c4,Sub10_gait_1.5m_trial_1101
+s10_walk_04,s10,walk,1,313,by hand,0.0016,c2 c3 c4,Sub10_gait_1.5m_trial_1201
+s10_walk_05,s10,walk,1,314,by hand,0.004,c3 c4,Sub10_gait_1.5m_trial_201
+s10_walk_06,s10,walk,1,326,by hand,0.0002,c2 c3 c4,Sub10_gait_1.5m_trial_301
+s10_walk_07,s10,walk,1,336,by hand,0.0034,c2 c3 c4,Sub10_gait_1.5m_trial_401
+s10_walk_08,s10,walk,1,354,by hand,0.0026,c2 c3 c4,Sub10_gait_1.5m_trial_501
+s10_walk_09,s10,walk,1,324,by hand,0.0032,c3 c4,Sub10_gait_1.5m_trial_601
+s10_walk_10,s10,walk,1,314,by hand,0.002,c2 c3 c4,Sub10_gait_1.5m_trial_701
+s10_walk_11,s10,walk,1,313,by hand,0.0022,c2 c3 c4,Sub10_gait_1.5m_trial_801
+s10_walk_12,s10,walk,1,297,by hand,0.0018,c2 c3 c4,Sub10_gait_1.5m_trial_901
+s10_walk_13,s10,walk,1,340,by hand,0.0096,c1 c3 c4,Sub10_gait_trial_1001
+s10_walk_14,s10,walk,1,332,by hand,0.0016,c1 c2 c3 c4,Sub10_gait_trial_101
+s10_walk_15,s10,walk,1,334,by hand,0.0064,c1 c2 c3 c4,Sub10_gait_trial_1101
+s10_walk_16,s10,walk,1,361,by hand,0.0085,c2 c3 c4,Sub10_gait_trial_1201
+s10_walk_17,s10,walk,1,5428,by hand,0.0014,c1,Sub10_gait_trial_1401
+s10_walk_18,s10,walk,1,356,by hand,0.0054,c2 c3 c4,Sub10_gait_trial_201
+s10_walk_19,s10,walk,1,346,by hand,0.0103,c1 c2 c3 c4,Sub10_gait_trial_301
+s10_walk_20,s10,walk,1,350,by hand,0.008,c3 c4,Sub10_gait_trial_401
+s10_walk_21,s10,walk,1,346,by hand,0.0066,c1 c2 c3 c4,Sub10_gait_trial_501
+s10_walk_22,s10,walk,1,356,by hand,0.0095,c2 c3 c4,Sub10_gait_trial_601
+s10_walk_23,s10,walk,1,336,by hand,0.0046,c1 c2 c3 c4,Sub10_gait_trial_701
+s10_walk_24,s10,walk,1,309,by hand,0.007,c2 c3 c4,Sub10_gait_trial_801
+s10_walk_25,s10,walk,1,342,by hand,0.0073,c1 c2 c3 c4,Sub10_gait_trial_901
+s11_carry_01,s11,carry,11,5031,by hand,0.0417,c1 c2 c3 c4,Sub11_lifting_distant_lefttoright_101
+s11_carry_02,s11,carry,9,3953,by hand,0.0309,c1 c2 c3 c4,Sub11_lifting_distant_righttoleft01
+s11_carry_03,s11,carry,2,1002,by hand,0.0158,c1 c2 c3 c4,Sub11_lifting_distant_righttoleft_201
+s11_lift_01,s11,lift,13,4603,by hand,0.0342,c1 c2 c3 c4,Sub11_lifting_lefttoright_large_01
+s11_lift_02,s11,lift,6,1997,by hand,0.0236,c1 c3 c4,Sub11_lifting_lefttoright_large_201
+s11_lift_03,s11,lift,15,5148,by hand,0.0397,c1 c2 c3 c4,Sub11_lifting_lefttoright_large_401
+s11_lift_04,s11,lift,8,2994,by hand,0.0437,c1 c3 c4,Sub11_lifting_lefttoright_large_601
+s11_lift_05,s11,lift,54,16252,by hand,0.0187,c1 c2 c3 c4,Sub11_lifting_lefttoright_medium_01
+s11_lift_06,s11,lift,54,14083,by hand,0.0306,c3 c4,Sub11_lifting_lefttoright_small_01
+s11_lift_07,s11,lift,54,13959,automatic,0.1653,c3 c4,Sub11_lifting_rightotleft_small_01
+s11_lift_08,s11,lift,26,8080,by hand,0.0194,c1 c3 c4,Sub11_lifting_righttoleft_large_01
+s11_lift_09,s11,lift,11,3608,by hand,0.03,c1 c2 c3 c4,Sub11_lifting_righttoleft_large_201
+s11_lift_10,s11,lift,56,15846,by hand,0.018,c1 c2 c3 c4,Sub11_lifting_righttoleft_medium_01
+s11_pull_01,s11,pull,1,1031,automatic,0.14,c1 c4,Sub11_pulling_trial_101
+s11_pull_02,s11,pull,1,993,automatic,0.0831,c3 c4,Sub11_pulling_trial_201
+s11_pull_03,s11,pull,1,938,automatic,0.0176,c1 c2 c3 c4,Sub11_pulling_trial_301
+s11_pull_04,s11,pull,1,871,automatic,0.027,c2 c3,Sub11_pulling_trial_401
+s11_push_01,s11,push,1,754,automatic,0.0596,c2 c3 c4,Sub11_pushing_trial_101
+s11_push_02,s11,push,1,868,automatic,0.0842,c1 c2 c3 c4,Sub11_pushing_trial_201
+s11_push_03,s11,push,1,764,automatic,0.04,c2 c3 c4,Sub11_pushing_trial_301
+s11_push_04,s11,push,1,815,automatic,0.0645,c1 c2 c3 c4,Sub11_pushing_trial_401
+s11_stand_01,s11,stand,1,949,automatic,0.0001,c1 c3,Sub11_standing_trial_201
+s11_stand_02,s11,stand,1,938,automatic,0.0001,c2,Sub11_standing_trial_301
+s11_stand_03,s11,stand,1,973,automatic,0.0001,c1 c2 c3,Sub11_standing_trial_401
+s11_walk_01,s11,walk,1,334,by hand,0.0039,c1 c2 c3 c4,Sub11_gait_1.5m_trial_1001
+s11_walk_02,s11,walk,1,344,by hand,0.0024,c1 c2 c3 c4,Sub11_gait_1.5m_trial_101
+s11_walk_03,s11,walk,1,371,by hand,0.0039,c1 c2 c3 c4,Sub11_gait_1.5m_trial_1101
+s11_walk_04,s11,walk,1,328,by hand,0.0003,c1 c2 c3 c4,Sub11_gait_1.5m_trial_1201
+s11_walk_05,s11,walk,1,344,by hand,0.009,c1 c2 c3 c4,Sub11_gait_1.5m_trial_201
+s11_walk_06,s11,walk,1,375,by hand,0.0009,c1 c2 c3 c4,Sub11_gait_1.5m_trial_301
+s11_walk_07,s11,walk,1,374,by hand,0.0023,c1 c2 c3 c4,Sub11_gait_1.5m_trial_401
+s11_walk_08,s11,walk,1,392,by hand,0.0152,c1 c2 c3 c4,Sub11_gait_1.5m_trial_501
+s11_walk_09,s11,walk,1,331,by hand,0.0023,c1 c2 c3 c4,Sub11_gait_1.5m_trial_601
+s11_walk_10,s11,walk,1,350,by hand,0.0033,c1 c2 c3 c4,Sub11_gait_1.5m_trial_701
+s11_walk_11,s11,walk,1,340,by hand,0.001,c1 c2 c3 c4,Sub11_gait_1.5m_trial_801
+s11_walk_12,s11,walk,1,363,by hand,0.0021,c1 c2 c3 c4,Sub11_gait_1.5m_trial_901
+s11_walk_13,s11,walk,1,364,by hand,0.0198,c1 c2 c3 c4,Sub11_gait_trial_1001
+s11_walk_14,s11,walk,1,466,by hand,0.0042,c1 c2 c3 c4,Sub11_gait_trial_101
+s11_walk_15,s11,walk,1,377,by hand,0.0081,c1 c2 c3 c4,Sub11_gait_trial_1101
+s11_walk_16,s11,walk,1,394,by hand,0.022,c1 c2 c3 c4,Sub11_gait_trial_1201
+s11_walk_17,s11,walk,1,380,by hand,0.0105,c1 c2 c3 c4,Sub11_gait_trial_1301
+s11_walk_18,s11,walk,1,433,by hand,0.0125,c1 c2 c3 c4,Sub11_gait_trial_201
+s11_walk_19,s11,walk,1,444,by hand,0.0141,c1 c2 c3 c4,Sub11_gait_trial_301
+s11_walk_20,s11,walk,1,397,by hand,0.0089,c1 c2 c3 c4,Sub11_gait_trial_401
+s11_walk_21,s11,walk,1,390,by hand,0.0302,c1 c2 c3 c4,Sub11_gait_trial_501
+s11_walk_22,s11,walk,1,395,by hand,0.0086,c1 c2 c3 c4,Sub11_gait_trial_601
+s11_walk_23,s11,walk,1,389,by hand,0.009,c1 c2 c3 c4,Sub11_gait_trial_701
+s11_walk_24,s11,walk,1,391,by hand,0.0216,c1 c2 c3 c4,Sub11_gait_trial_801
+s11_walk_25,s11,walk,1,348,by hand,0.0082,c1 c2 c3 c4,Sub11_gait_trial_901
+s12_carry_01,s12,carry,11,4499,by hand,0.0593,c1 c2 c4,Sub12_lifting_lefttoright_large_distant_01
+s12_carry_02,s12,carry,11,4178,automatic,0.2051,c1 c2 c4,Sub12_lifting_righttoleft_large_distant_01
+s12_lift_01,s12,lift,35,10540,by hand,0.0239,c2,Sub12_lifting_lefttoright_large_01
+s12_lift_02,s12,lift,9,2300,by hand,0.0277,c1,Sub12_lifting_lefttoright_large_02
+s12_lift_03,s12,lift,3,1126,by hand,0.0232,c1 c3,Sub12_lifting_lefttoright_large_03
+s12_lift_04,s12,lift,5,1467,by hand,0.0176,c3,Sub12_lifting_lefttoright_large_04
+s12_lift_05,s12,lift,54,17311,automatic,0.1706,c2 c3 c4,Sub12_lifting_lefttoright_medium_01
+s12_lift_06,s12,lift,10,3339,by hand,0.0244,c1 c2 c3 c4,Sub12_lifting_lettoright_small_01
+s12_lift_07,s12,lift,44,12459,by hand,0.0299,c1 c2 c3 c4,Sub12_lifting_lettoright_small_02
+s12_lift_08,s12,lift,6,2318,automatic,0.0583,c1 c3 c4,Sub12_lifting_righttolef_large_01
+s12_lift_09,s12,lift,29,8018,automatic,0.1309,c1 c3 c4,Sub12_lifting_righttolef_large_02
+s12_lift_10,s12,lift,55,17714,automatic,0.1857,c2 c3 c4,Sub12_lifting_righttoleft_medium_01
+s12_lift_11,s12,lift,56,18598,automatic,0.1569,c1 c2 c3 c4,Sub12_lifting_righttoleft_small_01
+s12_pull_01,s12,pull,1,1031,automatic,0.0444,c3 c4,Sub12_pulling_trial_101
+s12_pull_02,s12,pull,1,950,automatic,0.0108,c3 c4,Sub12_pulling_trial_201
+s12_pull_03,s12,pull,1,909,automatic,0.008,c1 c3 c4,Sub12_pulling_trial_301
+s12_pull_04,s12,pull,1,937,automatic,0.0341,c3 c4,Sub12_pulling_trial_401
+s12_pull_05,s12,pull,1,979,automatic,0.1321,c2 c3,Sub12_pulling_trial_501
+s12_pull_06,s12,pull,1,998,automatic,0.018,c2 c3 c4,Sub12_pulling_trial_601
+s12_pull_07,s12,pull,1,1016,automatic,0.039,c2 c3 c4,Sub12_pulling_trial_701
+s12_pull_08,s12,pull,1,932,automatic,0.0388,c2 c3 c4,Sub12_pushiing_trial_801
+s12_push_01,s12,push,1,698,automatic,0.0375,c2 c3 c4,Sub12_pushiing_trial_701
+s12_push_02,s12,push,1,739,automatic,0.0618,c3 c4,Sub12_pushiing_trial_802
+s12_push_03,s12,push,1,795,automatic,0.0174,c3 c4,Sub12_pushing_trial_101
+s12_push_04,s12,push,1,856,automatic,0.0452,c3 c4,Sub12_pushing_trial_201
+s12_push_05,s12,push,1,795,automatic,0.0161,c3 c4,Sub12_pushing_trial_301
+s12_push_06,s12,push,1,830,automatic,0.0169,c3 c4,Sub12_pushing_trial_401
+s12_push_07,s12,push,1,844,automatic,0.0199,c2 c3 c4,Sub12_pushing_trial_501
+s12_push_08,s12,push,1,776,automatic,0.0589,c3 c4,Sub12_pushing_trial_601
+s12_walk_01,s12,walk,1,423,by hand,0.0001,c1 c2 c3 c4,Sub12_gait_1.5m_trial_101
+s12_walk_02,s12,walk,1,398,by hand,0.0,c1 c2 c3 c4,Sub12_gait_1.5m_trial_1201
+s12_walk_03,s12,walk,1,358,by hand,0.0,c1 c2 c3 c4,Sub12_gait_1.5m_trial_201
+s12_walk_04,s12,walk,1,412,by hand,0.0001,c1 c2 c3 c4,Sub12_gait_1.5m_trial_301
+s12_walk_05,s12,walk,1,389,by hand,0.0,c1 c2 c3 c4,Sub12_gait_1.5m_trial_401
+s12_walk_06,s12,walk,1,362,by hand,0.0,c1 c2 c3 c4,Sub12_gait_1.5m_trial_501
+s12_walk_07,s12,walk,1,368,by hand,0.0,c1 c2 c3 c4,Sub12_gait_1.5m_trial_601
+s12_walk_08,s12,walk,1,371,by hand,0.0023,c1 c2 c3 c4,Sub12_gait_1.5m_trial_701
+s12_walk_09,s12,walk,1,372,by hand,0.0,c1 c2 c3 c4,Sub12_gait_1.5m_trial_801
+s12_walk_10,s12,walk,1,491,by hand,0.0094,c1 c2 c3 c4,Sub12_gait_trial_1001
+s12_walk_11,s12,walk,1,539,by hand,0.0002,c1 c2 c3 c4,Sub12_gait_trial_101
+s12_walk_12,s12,walk,1,498,by hand,0.0098,c2 c3 c4,Sub12_gait_trial_1201
+s12_walk_13,s12,walk,1,502,by hand,0.0062,c1 c2 c3 c4,Sub12_gait_trial_201
+s12_walk_14,s12,walk,1,506,by hand,0.0022,c1 c2 c3 c4,Sub12_gait_trial_301
+s12_walk_15,s12,walk,1,509,by hand,0.0069,c1 c2 c3 c4,Sub12_gait_trial_401
+s12_walk_16,s12,walk,1,498,by hand,0.002,c1 c2 c3 c4,Sub12_gait_trial_501
+s12_walk_17,s12,walk,1,518,by hand,0.0093,c1 c2 c3 c4,Sub12_gait_trial_601
+s12_walk_18,s12,walk,1,504,by hand,0.0023,c1 c2 c3 c4,Sub12_gait_trial_701
+s12_walk_19,s12,walk,1,502,by hand,0.0096,c1 c2 c3 c4,Sub12_gait_trial_801
+s12_walk_20,s12,walk,1,528,by hand,0.0011,c1 c2 c3 c4,Sub12_gait_trial_901
+s13_carry_01,s13,carry,8,3908,automatic,0.1956,c1 c2 c3,Sub13_lifting_lefttoright_large_distant_01
+s13_carry_02,s13,carry,8,3911,automatic,0.223,c1 c2 c3 c4,Sub13_lifting_righttoleft_large_distant_01
+s13_lift_01,s13,lift,23,8925,automatic,0.1426,c1 c2 c3,Sub13_lifting_lefttoright_large_01
+s13_lift_02,s13,lift,13,4254,automatic,0.1511,c1 c2 c3,Sub13_lifting_lefttoright_large_201
+s13_lift_03,s13,lift,34,10635,automatic,0.1369,c1 c2 c3,Sub13_lifting_lefttoright_medium_01
+s13_lift_04,s13,lift,37,9711,automatic,0.144,c1 c2 c3,Sub13_lifting_lefttoright_small_01
+s13_lift_05,s13,lift,20,7038,automatic,0.1322,c1 c2 c3,Sub13_lifting_righttoleft_large_01
+s13_lift_06,s13,lift,35,11370,automatic,0.2085,c1 c2 c3,Sub13_lifting_righttoleft_medium_01
+s13_lift_07,s13,lift,36,10387,automatic,0.1643,c1 c2 c3,Sub13_lifting_righttoleft_small_01
+s13_pull_01,s13,pull,1,733,automatic,0.0386,c1 c2 c3 c4,Sub13_pulling_trial_101
+s13_pull_02,s13,pull,1,835,automatic,0.04,c1 c2 c3 c4,Sub13_pulling_trial_201
+s13_pull_03,s13,pull,1,657,automatic,0.0421,c1 c2 c3 c4,Sub13_pulling_trial_301
+s13_pull_04,s13,pull,1,629,automatic,0.0529,c1 c2 c3 c4,Sub13_pulling_trial_401
+s13_pull_05,s13,pull,1,599,automatic,0.0882,c2 c3 c4,Sub13_pulling_trial_501
+s13_pull_06,s13,pull,1,632,automatic,0.0949,c2 c3 c4,Sub13_pulling_trial_601
+s13_pull_07,s13,pull,1,603,automatic,0.0187,c2 c3 c4,Sub13_pulling_trial_701
+s13_pull_08,s13,pull,1,543,automatic,0.0148,c2 c3 c4,Sub13_pulling_trial_801
+s13_pull_09,s13,pull,1,571,automatic,0.0515,c2 c3 c4,Sub13_pulling_trial_901
+s13_push_01,s13,push,1,685,automatic,0.0406,c1 c2 c3 c4,Sub13_pushing_trial_101
+s13_push_02,s13,push,1,549,automatic,0.0816,c1 c2 c3 c4,Sub13_pushing_trial_201
+s13_push_03,s13,push,1,650,automatic,0.0728,c1 c2 c3 c4,Sub13_pushing_trial_301
+s13_push_04,s13,push,1,541,automatic,0.0685,c2 c3 c4,Sub13_pushing_trial_401
+s13_push_05,s13,push,1,559,automatic,0.0399,c2 c3 c4,Sub13_pushing_trial_501
+s13_push_06,s13,push,1,511,automatic,0.0061,c2 c3 c4,Sub13_pushing_trial_601
+s13_push_07,s13,push,1,503,automatic,0.0106,c2 c3 c4,Sub13_pushing_trial_701
+s13_push_08,s13,push,1,491,automatic,0.0162,c2 c3 c4,Sub13_pushing_trial_801
+s13_push_09,s13,push,1,510,automatic,0.0075,c2 c3 c4,Sub13_pushing_trial_901
+s13_stand_01,s13,stand,1,947,automatic,0.0,c4,Sub13_standing_trial_101
+s13_stand_02,s13,stand,1,944,automatic,0.0,c4,Sub13_standing_trial_301
+s13_walk_01,s13,walk,1,379,by hand,0.007,c1 c2 c3 c4,Sub13_gait_trial_1001
+s13_walk_02,s13,walk,1,414,by hand,0.0007,c1 c2 c3 c4,Sub13_gait_trial_101
+s13_walk_03,s13,walk,1,448,by hand,0.0027,c1 c2 c3 c4,Sub13_gait_trial_1101
+s13_walk_04,s13,walk,1,414,by hand,0.0095,c1 c2 c3 c4,Sub13_gait_trial_1201
+s13_walk_05,s13,walk,1,386,by hand,0.0069,c1 c2 c3 c4,Sub13_gait_trial_201
+s13_walk_06,s13,walk,1,404,by hand,0.0011,c1 c2 c3 c4,Sub13_gait_trial_301
+s13_walk_07,s13,walk,1,409,by hand,0.0083,c1 c2 c3 c4,Sub13_gait_trial_401
+s13_walk_08,s13,walk,1,410,by hand,0.002,c1 c2 c3 c4,Sub13_gait_trial_501
+s13_walk_09,s13,walk,1,433,by hand,0.0214,c1 c2 c3 c4,Sub13_gait_trial_601
+s13_walk_10,s13,walk,1,417,by hand,0.001,c1 c2 c3 c4,Sub13_gait_trial_701
+s13_walk_11,s13,walk,1,425,by hand,0.0103,c1 c2 c3 c4,Sub13_gait_trial_801
+s13_walk_12,s13,walk,1,456,by hand,0.003,c1 c2 c3 c4,Sub13_gait_trial_901
+s14_carry_01,s14,carry,11,4996,automatic,0.1392,c1 c2 c3 c5,Sub14_lifting_lefttoright_distant_large_01
+s14_carry_02,s14,carry,11,5073,automatic,0.1774,c1 c2 c3 c5,Sub14_lifting_righttoleft_distant_large_01
+s14_lift_01,s14,lift,53,18065,automatic,0.2367,c3 c4 c5,Sub14_lifting_lefttoright_medium_01
+s14_lift_02,s14,lift,54,15908,automatic,0.2392,c4 c5,Sub14_lifting_lefttoright_small_01
+s14_lift_03,s14,lift,58,19458,automatic,0.2508,c1 c3 c4 c5,Sub14_lifting_righttoleft_medium_01
+s14_lift_04,s14,lift,57,15774,automatic,0.2436,c3 c4 c5,Sub14_lifting_righttoleft_small_01
+s14_pull_01,s14,pull,1,709,automatic,0.0073,c1,Sub14_pulling_trial_101
+s14_pull_02,s14,pull,1,770,automatic,0.0707,c1 c4 c5,Sub14_pulling_trial_201
+s14_pull_03,s14,pull,1,648,automatic,0.0184,c1 c4 c5,Sub14_pulling_trial_301
+s14_pull_04,s14,pull,1,687,automatic,0.0136,c1 c4 c5,Sub14_pulling_trial_401
+s14_pull_05,s14,pull,1,582,automatic,0.0162,c2 c4 c5,Sub14_pulling_trial_501
+s14_pull_06,s14,pull,1,694,automatic,0.0132,c2 c4 c5,Sub14_pulling_trial_601
+s14_pull_07,s14,pull,1,692,automatic,0.022,c2 c4 c5,Sub14_pulling_trial_701
+s14_pull_08,s14,pull,1,650,automatic,0.0193,c2 c4 c5,Sub14_pulling_trial_801
+s14_push_01,s14,push,1,605,automatic,0.0158,c1 c4,Sub14_pushing_trial_101
+s14_push_02,s14,push,1,605,automatic,0.0121,c4,Sub14_pushing_trial_201
+s14_push_03,s14,push,1,634,automatic,0.0141,c1 c4,Sub14_pushing_trial_301
+s14_push_04,s14,push,1,604,automatic,0.0134,c1 c4 c5,Sub14_pushing_trial_401
+s14_push_05,s14,push,1,566,automatic,0.0421,c2 c4,Sub14_pushing_trial_501
+s14_push_06,s14,push,1,580,automatic,0.0483,c2 c4 c5,Sub14_pushing_trial_601
+s14_push_07,s14,push,1,591,automatic,0.037,c2 c4 c5,Sub14_pushing_trial_701
+s14_push_08,s14,push,1,560,automatic,0.039,c2 c4,Sub14_pushing_trial_801
+s14_stand_01,s14,stand,1,948,automatic,0.0024,c1 c2,Sub14_standing_trial_101
+s14_stand_02,s14,stand,1,931,automatic,0.0047,c1 c2,Sub14_standing_trial_201
+s14_stand_03,s14,stand,1,956,automatic,0.0,c1 c2 c4,Sub14_standing_trial_301
+s14_stand_04,s14,stand,1,952,automatic,0.0269,c1 c2 c5,Sub14_standing_trial_401
+s14_walk_01,s14,walk,1,318,by hand,0.0,c1 c3 c4 c5,Sub14_gait_1.5m_trial_1001
+s14_walk_02,s14,walk,1,347,by hand,0.0,c1 c2 c3 c4 c5,Sub14_gait_1.5m_trial_101
+s14_walk_03,s14,walk,1,320,by hand,0.0041,c1 c2 c3 c4 c5,Sub14_gait_1.5m_trial_1101
+s14_walk_04,s14,walk,1,315,by hand,0.0003,c1 c3 c4 c5,Sub14_gait_1.5m_trial_1201
+s14_walk_05,s14,walk,1,327,by hand,0.0004,c1 c2 c3 c4 c5,Sub14_gait_1.5m_trial_201
+s14_walk_06,s14,walk,1,344,by hand,0.002,c1 c2 c3 c4 c5,Sub14_gait_1.5m_trial_301
+s14_walk_07,s14,walk,1,336,by hand,0.0001,c3 c4,Sub14_gait_1.5m_trial_401
+s14_walk_08,s14,walk,1,311,by hand,0.0019,c1 c2 c3 c4 c5,Sub14_gait_1.5m_trial_501
+s14_walk_09,s14,walk,1,330,by hand,0.0004,c1 c3 c4,Sub14_gait_1.5m_trial_601
+s14_walk_10,s14,walk,1,323,by hand,0.003,c1 c2 c3 c4 c5,Sub14_gait_1.5m_trial_701
+s14_walk_11,s14,walk,1,317,by hand,0.0007,c1 c3 c4,Sub14_gait_1.5m_trial_801
+s14_walk_12,s14,walk,1,318,by hand,0.0036,c1 c2 c3 c4 c5,Sub14_gait_1.5m_trial_901
+s14_walk_13,s14,walk,1,377,by hand,0.0179,c4 c5,Sub14_gait_trial_1001
+s14_walk_14,s14,walk,1,369,by hand,0.0074,c1 c2 c5,Sub14_gait_trial_101
+s14_walk_15,s14,walk,1,379,by hand,0.0046,c1 c2 c4 c5,Sub14_gait_trial_1101
+s14_walk_16,s14,walk,1,383,by hand,0.0143,c1 c4 c5,Sub14_gait_trial_1201
+s14_walk_17,s14,walk,1,350,by hand,0.0014,c1 c5,Sub14_gait_trial_201
+s14_walk_18,s14,walk,1,356,by hand,0.0062,c1 c2 c4 c5,Sub14_gait_trial_301
+s14_walk_19,s14,walk,1,388,by hand,0.0169,c1 c4 c5,Sub14_gait_trial_401
+s14_walk_20,s14,walk,1,387,by hand,0.0056,c1 c2 c4 c5,Sub14_gait_trial_501
+s14_walk_21,s14,walk,1,379,by hand,0.0117,c1 c4 c5,Sub14_gait_trial_601
+s14_walk_22,s14,walk,1,352,by hand,0.0015,c1 c2 c4 c5,Sub14_gait_trial_701
+s14_walk_23,s14,walk,1,385,by hand,0.0167,c1 c4 c5,Sub14_gait_trial_801
+s14_walk_24,s14,walk,1,375,by hand,0.003,c1 c2 c4 c5,Sub14_gait_trial_901
+s15_carry_01,s15,carry,11,5186,automatic,0.2313,c1 c2 c3 c4 c5,Sub15_lifting_lefttoright_distant_large_01
+s15_carry_02,s15,carry,8,3840,automatic,0.2626,c2 c3,Sub15_lifting_righttoleft_distant_large_01
+s15_lift_01,s15,lift,20,7099,automatic,0.2071,c2 c3 c4 c5,Sub15_lifting_lefttoright_large_01
+s15_lift_02,s15,lift,35,12381,automatic,0.2144,c2 c3 c4 c5,Sub15_lifting_lefttoright_medium_01
+s15_lift_03,s15,lift,35,10820,automatic,0.1641,c2 c3 c4 c5,Sub15_lifting_lefttoright_small_01
+s15_lift_04,s15,lift,20,7177,automatic,0.2383,c2 c3 c4 c5,Sub15_lifting_righttoleft_large_01
+s15_lift_05,s15,lift,35,12572,automatic,0.1605,c2 c3 c4 c5,Sub15_lifting_righttoleft_medium_01
+s15_lift_06,s15,lift,35,10442,automatic,0.1645,c2 c3 c4 c5,Sub15_lifting_righttoleft_small_01
+s15_pull_01,s15,pull,1,812,automatic,0.0572,c3 c4 c5,Sub15_pulling_trial_101
+s15_pull_02,s15,pull,1,781,automatic,0.0737,c3 c4 c5,Sub15_pulling_trial_201
+s15_pull_03,s15,pull,1,758,automatic,0.091,c1 c3 c4 c5,Sub15_pulling_trial_301
+s15_pull_04,s15,pull,1,785,automatic,0.0909,c3 c4 c5,Sub15_pulling_trial_401
+s15_pull_05,s15,pull,1,748,automatic,0.0625,c2 c3 c4 c5,Sub15_pulling_trial_501
+s15_pull_06,s15,pull,1,661,automatic,0.0522,c2 c3 c4 c5,Sub15_pulling_trial_601
+s15_pull_07,s15,pull,1,640,automatic,0.0387,c2 c3 c4 c5,Sub15_pulling_trial_701
+s15_pull_08,s15,pull,1,706,automatic,0.0716,c2 c3 c4 c5,Sub15_pulling_trial_801
+s15_push_01,s15,push,1,702,automatic,0.045,c3 c4,Sub15_pushing_trial_101
+s15_push_02,s15,push,1,647,automatic,0.0633,c1 c2 c3 c4 c5,Sub15_pushing_trial_201
+s15_push_03,s15,push,1,633,automatic,0.0683,c1 c2 c3 c4 c5,Sub15_pushing_trial_301
+s15_push_04,s15,push,1,678,automatic,0.1199,c2 c3 c4 c5,Sub15_pushing_trial_401
+s15_push_05,s15,push,1,654,automatic,0.0548,c2 c3 c4 c5,Sub15_pushing_trial_501
+s15_push_06,s15,push,1,600,automatic,0.0514,c2 c3 c4 c5,Sub15_pushing_trial_601
+s15_push_07,s15,push,1,586,automatic,0.0613,c2 c3 c4 c5,Sub15_pushing_trial_701
+s15_push_08,s15,push,1,624,automatic,0.0628,c2 c3 c4 c5,Sub15_pushing_trial_801
+s15_stand_01,s15,stand,1,935,automatic,0.027,c2,Sub15_standing_trial_101
+s15_walk_01,s15,walk,1,343,by hand,0.0007,c1 c2 c3 c4,Sub15_gait_1.5m_trial_1001
+s15_walk_02,s15,walk,1,351,by hand,0.0035,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_101
+s15_walk_03,s15,walk,1,342,by hand,0.0054,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_1101
+s15_walk_04,s15,walk,1,358,by hand,0.0014,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_1201
+s15_walk_05,s15,walk,1,321,by hand,0.0008,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_201
+s15_walk_06,s15,walk,1,327,by hand,0.0045,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_301
+s15_walk_07,s15,walk,1,312,by hand,0.0013,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_401
+s15_walk_08,s15,walk,1,365,by hand,0.0029,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_501
+s15_walk_09,s15,walk,1,311,by hand,0.0006,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_601
+s15_walk_10,s15,walk,1,343,by hand,0.0065,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_701
+s15_walk_11,s15,walk,1,357,by hand,0.0019,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_801
+s15_walk_12,s15,walk,1,344,by hand,0.0079,c1 c2 c3 c4 c5,Sub15_gait_1.5m_trial_901
+s15_walk_13,s15,walk,1,430,by hand,0.0045,c1 c2 c3 c4 c5,Sub15_gait_trial_1001
+s15_walk_14,s15,walk,1,473,by hand,0.0035,c2 c3 c4 c5,Sub15_gait_trial_101
+s15_walk_15,s15,walk,1,435,by hand,0.0043,c1 c2 c3 c4 c5,Sub15_gait_trial_1101
+s15_walk_16,s15,walk,1,445,by hand,0.0058,c1 c2 c3 c4 c5,Sub15_gait_trial_122222201
+s15_walk_17,s15,walk,1,467,by hand,0.0059,c1 c2 c3 c4 c5,Sub15_gait_trial_201
+s15_walk_18,s15,walk,1,463,by hand,0.0023,c1 c2 c3 c4 c5,Sub15_gait_trial_301
+s15_walk_19,s15,walk,1,442,by hand,0.0073,c1 c2 c3 c4 c5,Sub15_gait_trial_401
+s15_walk_20,s15,walk,1,536,by hand,0.0019,c2 c3 c4 c5,Sub15_gait_trial_501
+s15_walk_21,s15,walk,1,469,by hand,0.0046,c1 c2 c3 c4 c5,Sub15_gait_trial_601
+s15_walk_22,s15,walk,1,462,by hand,0.0055,c1 c2 c3 c4 c5,Sub15_gait_trial_701
+s15_walk_23,s15,walk,1,480,by hand,0.0041,c2 c3 c4 c5,Sub15_gait_trial_801
+s15_walk_24,s15,walk,1,442,by hand,0.0031,c1 c2 c3 c4 c5,Sub15_gait_trial_901
+s16_carry_01,s16,carry,11,4698,automatic,0.2059,c1 c2 c3 c5,Sub16_lifting_lefttoright_distant_large_01
+s16_carry_02,s16,carry,11,4678,automatic,0.197,c1 c2 c3 c5,Sub16_lifting_righttoleft_distant_large_01
+s16_lift_01,s16,lift,35,10969,automatic,0.1978,c1 c2 c3 c4 c5,Sub16_lifting_lefttoright_large_01
+s16_lift_02,s16,lift,55,15015,automatic,0.2469,c1 c2 c3 c4 c5,Sub16_lifting_lefttoright_medium_01
+s16_lift_03,s16,lift,54,14060,automatic,0.2535,c1 c2 c3 c4 c5,Sub16_lifting_lefttoright_small_01
+s16_lift_04,s16,lift,35,10675,automatic,0.2182,c1 c2 c3 c4 c5,Sub16_lifting_righttoleft_large_01
+s16_lift_05,s16,lift,9,3021,automatic,0.1688,c1 c2 c3 c4 c5,Sub16_lifting_righttoleft_medium_01
+s16_lift_06,s16,lift,49,13720,automatic,0.2573,c1 c2 c3 c4 c5,Sub16_lifting_righttoleft_medium_201
+s16_lift_07,s16,lift,56,16111,automatic,0.1942,c1 c2 c3 c4 c5,Sub16_lifting_righttoleft_small_01
+s16_pull_01,s16,pull,1,681,automatic,0.0385,c3 c4 c5,Sub16_pulling_trial_101
+s16_pull_02,s16,pull,1,683,automatic,0.0138,c3 c4 c5,Sub16_pulling_trial_201
+s16_pull_03,s16,pull,1,605,automatic,0.0161,c1 c3 c4 c5,Sub16_pulling_trial_301
+s16_pull_04,s16,pull,1,551,automatic,0.0394,c3 c4 c5,Sub16_pulling_trial_401
+s16_pull_05,s16,pull,1,582,automatic,0.0448,c2 c3 c4 c5,Sub16_pulling_trial_501
+s16_pull_06,s16,pull,1,560,automatic,0.0203,c2 c3 c4 c5,Sub16_pulling_trial_601
+s16_pull_07,s16,pull,1,595,automatic,0.0234,c2 c3 c4 c5,Sub16_pulling_trial_701
+s16_pull_08,s16,pull,1,543,automatic,0.0175,c2 c3 c4 c5,Sub16_pulling_trial_801
+s16_push_01,s16,push,1,681,automatic,0.0446,c1 c3 c4,Sub16_pushing_trial_101
+s16_push_02,s16,push,1,685,automatic,0.0372,c3 c4,Sub16_pushing_trial_201
+s16_push_03,s16,push,1,603,automatic,0.0469,c1 c3 c4 c5,Sub16_pushing_trial_301
+s16_push_04,s16,push,1,528,automatic,0.0399,c1 c3 c4 c5,Sub16_pushing_trial_401
+s16_push_05,s16,push,1,536,automatic,0.0725,c2 c3 c4 c5,Sub16_pushing_trial_501
+s16_push_06,s16,push,1,555,automatic,0.0748,c2 c3 c4 c5,Sub16_pushing_trial_601
+s16_push_07,s16,push,1,523,automatic,0.0682,c2 c3 c4 c5,Sub16_pushing_trial_701
+s16_push_08,s16,push,1,481,automatic,0.0984,c2 c3 c4 c5,Sub16_pushing_trial_801
+s16_stand_01,s16,stand,1,950,automatic,0.0036,c1,Sub16_standing_trial_201
+s16_stand_02,s16,stand,1,946,automatic,0.0002,c1,Sub16_standing_trial_301
+s16_stand_03,s16,stand,1,942,automatic,0.0002,c1,Sub16_standing_trial_401
+s16_walk_01,s16,walk,1,353,by hand,0.0184,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_1001
+s16_walk_02,s16,walk,1,355,by hand,0.0031,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_101
+s16_walk_03,s16,walk,1,352,by hand,0.006,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_1101
+s16_walk_04,s16,walk,1,313,by hand,0.0108,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_1201
+s16_walk_05,s16,walk,1,297,by hand,0.0119,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_201
+s16_walk_06,s16,walk,1,307,by hand,0.0039,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_301
+s16_walk_07,s16,walk,1,330,by hand,0.0138,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_401
+s16_walk_08,s16,walk,1,326,by hand,0.0036,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_501
+s16_walk_09,s16,walk,1,275,by hand,0.0169,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_601
+s16_walk_10,s16,walk,1,303,by hand,0.0013,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_701
+s16_walk_11,s16,walk,1,363,by hand,0.0152,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_801
+s16_walk_12,s16,walk,1,326,by hand,0.0039,c1 c2 c3 c4 c5,Sub16_gait_1.5m_trial_901
+s16_walk_13,s16,walk,1,344,by hand,0.0167,c1 c3 c4 c5,Sub16_gait_trial_1001
+s16_walk_14,s16,walk,1,396,by hand,0.0111,c1 c2 c3 c4 c5,Sub16_gait_trial_101
+s16_walk_15,s16,walk,1,334,by hand,0.0095,c1 c2 c3 c4 c5,Sub16_gait_trial_1101
+s16_walk_16,s16,walk,1,317,by hand,0.0149,c1 c2 c3 c4 c5,Sub16_gait_trial_1201
+s16_walk_17,s16,walk,1,382,by hand,0.0181,c1 c2 c3 c4 c5,Sub16_gait_trial_201
+s16_walk_18,s16,walk,1,419,by hand,0.0121,c1 c2 c3 c4 c5,Sub16_gait_trial_301
+s16_walk_19,s16,walk,1,361,by hand,0.0137,c1 c2 c3 c4 c5,Sub16_gait_trial_401
+s16_walk_20,s16,walk,1,382,by hand,0.0093,c1 c2 c3 c4 c5,Sub16_gait_trial_501
+s16_walk_21,s16,walk,1,345,by hand,0.0176,c1 c2 c3 c4 c5,Sub16_gait_trial_601
+s16_walk_22,s16,walk,1,349,by hand,0.0111,c1 c2 c3 c4 c5,Sub16_gait_trial_701
+s16_walk_23,s16,walk,1,340,by hand,0.0157,c1 c2 c3 c4 c5,Sub16_gait_trial_801
+s16_walk_24,s16,walk,1,344,by hand,0.01,c1 c2 c3 c4 c5,Sub16_gait_trial_901
+s17_carry_01,s17,carry,11,4040,automatic,0.205,c1 c3,sub17_lifting_lefttoright_distant_large_01
+s17_carry_02,s17,carry,10,3313,automatic,0.2423,c1 c2 c3,sub17_lifting_righttoleft_distant_large_01
+s17_carry_03,s17,carry,1,604,automatic,0.1118,c1,sub17_lifting_righttoleft_distant_large_02
+s17_lift_01,s17,lift,37,13833,automatic,0.1736,c1 c2 c3 c4 c5,sub17_lifting_lefttoright_large_01
+s17_lift_02,s17,lift,57,20305,automatic,0.213,c1 c2 c3 c4 c5,sub17_lifting_lefttoright_medium_01
+s17_lift_03,s17,lift,54,15200,automatic,0.1497,c1 c2 c3 c4 c5,sub17_lifting_lefttoright_small_01
+s17_lift_04,s17,lift,40,16083,automatic,0.1879,c1 c2 c3 c4 c5,sub17_lifting_righttoleft_large_01
+s17_lift_05,s17,lift,56,22242,automatic,0.2516,c1 c2 c3 c4 c5,sub17_lifting_righttoleft_medium_01
+s17_lift_06,s17,lift,54,21001,automatic,0.2164,c1 c2 c3 c4 c5,sub17_lifting_righttoleft_small_01
+s17_pull_01,s17,pull,1,1095,automatic,0.0938,c1 c3 c4,sub17_pulling_trial_101
+s17_pull_02,s17,pull,1,979,automatic,0.0192,c1 c3 c4,sub17_pulling_trial_201
+s17_pull_03,s17,pull,1,1176,automatic,0.0116,c1 c3 c4,sub17_pulling_trial_301
+s17_pull_04,s17,pull,1,1394,automatic,0.071,c1 c4,sub17_pulling_trial_401
+s17_pull_05,s17,pull,1,1299,automatic,0.041,c2,sub17_pulling_trial_501
+s17_pull_06,s17,pull,1,1283,automatic,0.0224,c3 c4 c5,sub17_pulling_trial_801
+s17_push_01,s17,push,1,815,automatic,0.0429,c1 c3 c4 c5,sub17_pushing_trial_101
+s17_push_02,s17,push,1,851,automatic,0.0357,c1 c3 c4 c5,sub17_pushing_trial_201
+s17_push_03,s17,push,1,945,automatic,0.0159,c1 c3 c4,sub17_pushing_trial_301
+s17_push_04,s17,push,1,953,automatic,0.066,c3 c4 c5,sub17_pushing_trial_501
+s17_push_05,s17,push,1,924,automatic,0.0459,c2 c3 c4 c5,sub17_pushing_trial_601
+s17_push_06,s17,push,1,908,automatic,0.066,c3 c4 c5,sub17_pushing_trial_701
+s17_push_07,s17,push,1,879,automatic,0.0406,c3 c4 c5,sub17_pushing_trial_801
+s17_stand_01,s17,stand,1,945,automatic,0.0001,c2 c4,sub17_standing_trial_201
+s17_stand_02,s17,stand,1,940,automatic,0.0,c1 c3,sub17_standing_trial_301
+s17_walk_01,s17,walk,1,671,by hand,0.0003,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_1001
+s17_walk_02,s17,walk,1,704,by hand,0.0013,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_101
+s17_walk_03,s17,walk,1,662,by hand,0.0002,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_1101
+s17_walk_04,s17,walk,1,612,by hand,0.0002,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_1201
+s17_walk_05,s17,walk,1,566,by hand,0.0002,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_201
+s17_walk_06,s17,walk,1,602,by hand,0.0035,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_301
+s17_walk_07,s17,walk,1,584,by hand,0.0009,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_401
+s17_walk_08,s17,walk,1,654,by hand,0.0007,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_501
+s17_walk_09,s17,walk,1,607,by hand,0.0007,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_701
+s17_walk_10,s17,walk,1,596,by hand,0.0014,c1 c2 c4 c5,sub17_gait_1.5m_trial_801
+s17_walk_11,s17,walk,1,622,by hand,0.0001,c1 c2 c3 c4 c5,sub17_gait_1.5m_trial_901
+s18_carry_01,s18,carry,8,3534,automatic,0.1673,c1 c2 c3 c5,Sub18_lifting_lefttoright_distant_large_01
+s18_lift_01,s18,lift,20,6254,automatic,0.1914,c1 c2 c3 c4 c5,Sub18_lifting_lefttoright_large_01
+s18_lift_02,s18,lift,46,13812,automatic,0.217,c1 c2 c3 c4 c5,Sub18_lifting_lefttoright_medium_01
+s18_lift_03,s18,lift,35,11049,automatic,0.2314,c1 c2 c3 c4 c5,Sub18_lifting_lefttoright_small_01
+s18_lift_04,s18,lift,20,6322,automatic,0.2396,c1 c2 c3 c4 c5,Sub18_lifting_righttoleft_large_01
+s18_lift_05,s18,lift,44,14106,automatic,0.2074,c1 c2 c3 c4 c5,Sub18_lifting_righttoleft_medium_01
+s18_lift_06,s18,lift,35,10753,automatic,0.215,c1 c2 c3 c5,Sub18_lifting_righttoleft_small_01
+s18_pull_01,s18,pull,1,897,automatic,0.0024,c1 c2 c3 c4 c5,Sub18_pulling_trial_101
+s18_pull_02,s18,pull,1,845,automatic,0.0005,c1 c2 c3 c4 c5,Sub18_pulling_trial_201
+s18_pull_03,s18,pull,1,768,automatic,0.0004,c1 c2 c3 c4 c5,Sub18_pulling_trial_301
+s18_pull_04,s18,pull,1,686,automatic,0.0011,c1 c2 c3 c4 c5,Sub18_pulling_trial_401
+s18_pull_05,s18,pull,1,721,automatic,0.0041,c2 c3 c4 c5,Sub18_pulling_trial_501
+s18_pull_06,s18,pull,1,696,automatic,0.0041,c2 c3 c4 c5,Sub18_pulling_trial_601
+s18_pull_07,s18,pull,1,742,automatic,0.0038,c2 c3 c4 c5,Sub18_pulling_trial_701
+s18_pull_08,s18,pull,1,708,automatic,0.0086,c2 c3 c4 c5,Sub18_pulling_trial_801
+s18_push_01,s18,push,1,742,automatic,0.01,c1 c2 c3 c4 c5,Sub18_pushing_trial_101
+s18_push_02,s18,push,1,599,automatic,0.001,c1 c2 c3 c4 c5,Sub18_pushing_trial_201
+s18_push_03,s18,push,1,675,automatic,0.0026,c1 c2 c3 c4 c5,Sub18_pushing_trial_301
+s18_push_04,s18,push,1,553,automatic,0.002,c1 c2 c3 c4 c5,Sub18_pushing_trial_401
+s18_push_05,s18,push,1,567,automatic,0.0056,c2 c3 c4 c5,Sub18_pushing_trial_501
+s18_push_06,s18,push,1,539,automatic,0.0075,c2 c3 c4 c5,Sub18_pushing_trial_601
+s18_push_07,s18,push,1,551,automatic,0.0097,c2 c3 c4 c5,Sub18_pushing_trial_701
+s18_push_08,s18,push,1,558,automatic,0.0077,c2 c3 c4 c5,Sub18_pushing_trial_801
+s18_stand_01,s18,stand,1,933,automatic,0.0041,c5,Sub18_standing_trial_201
+s18_walk_01,s18,walk,1,411,by hand,0.0164,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_1001
+s18_walk_02,s18,walk,1,454,by hand,0.01,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_101
+s18_walk_03,s18,walk,1,427,by hand,0.0141,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_1101
+s18_walk_04,s18,walk,1,446,by hand,0.0084,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_1201
+s18_walk_05,s18,walk,1,491,by hand,0.016,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_201
+s18_walk_06,s18,walk,1,489,by hand,0.019,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_301
+s18_walk_07,s18,walk,1,390,by hand,0.0182,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_401
+s18_walk_08,s18,walk,1,382,by hand,0.0162,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_501
+s18_walk_09,s18,walk,1,382,by hand,0.0108,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_601
+s18_walk_10,s18,walk,1,375,by hand,0.0138,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_701
+s18_walk_11,s18,walk,1,367,by hand,0.013,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_801
+s18_walk_12,s18,walk,1,404,by hand,0.014,c1 c2 c3 c4 c5,Sub18_gait_1.5m_trial_901
+s18_walk_13,s18,walk,1,472,by hand,0.0174,c1 c2 c3 c4 c5,Sub18_gait_tria201
+s18_walk_14,s18,walk,1,438,by hand,0.0085,c2 c3 c4 c5,Sub18_gait_trial_1001
+s18_walk_15,s18,walk,1,514,by hand,0.018,c1 c2 c3 c4 c5,Sub18_gait_trial_101
+s18_walk_16,s18,walk,1,557,by hand,0.0289,c1 c2 c3 c4 c5,Sub18_gait_trial_1101
+s18_walk_17,s18,walk,1,436,by hand,0.0072,c2 c3 c4 c5,Sub18_gait_trial_201
+s18_walk_18,s18,walk,1,522,by hand,0.0178,c1 c2 c3 c4 c5,Sub18_gait_trial_301
+s18_walk_19,s18,walk,1,438,by hand,0.0108,c2 c3 c4 c5,Sub18_gait_trial_401
+s18_walk_20,s18,walk,1,500,by hand,0.0624,c1 c2 c3 c4 c5,Sub18_gait_trial_501
+s18_walk_21,s18,walk,1,480,by hand,0.0169,c2 c3 c4 c5,Sub18_gait_trial_601
+s18_walk_22,s18,walk,1,481,by hand,0.0202,c1 c2 c3 c4 c5,Sub18_gait_trial_701
+s18_walk_23,s18,walk,1,481,by hand,0.0174,c2 c3 c4 c5,Sub18_gait_trial_801
+s18_walk_24,s18,walk,1,499,by hand,0.0252,c1 c2 c3 c4 c5,Sub18_gait_trial_901
+s19_carry_01,s19,carry,8,4378,automatic,0.2273,c1 c2 c3 c4,Sub19_lifting_lefttoright_distant_large_201
+s19_carry_02,s19,carry,6,3935,automatic,0.2231,c1 c2 c3 c4,Sub19_lifting_righttoleft_distant_large_01
+s19_lift_01,s19,lift,20,9752,automatic,0.1658,c1 c3 c4,Sub19_lifting_lefttoright_large_01
+s19_lift_02,s19,lift,35,12183,automatic,0.2295,c1 c2 c3 c4,Sub19_lifting_lefttoright_medium_01
+s19_lift_03,s19,lift,37,12197,automatic,0.2012,c1 c2 c3 c4,Sub19_lifting_lefttoright_small_01
+s19_lift_04,s19,lift,20,9682,automatic,0.1767,c1 c4,Sub19_lifting_righttoleft_large_01
+s19_lift_05,s19,lift,35,13114,automatic,0.2448,c1 c2 c3 c4,Sub19_lifting_righttoleft_medium_01
+s19_lift_06,s19,lift,35,11731,automatic,0.2195,c1 c2 c3 c4,Sub19_lifting_righttoleft_small_01
+s19_pull_01,s19,pull,1,586,automatic,0.0513,c2 c3 c4,Sub19_pulling_trial_1001
+s19_pull_02,s19,pull,1,865,automatic,0.1721,c1 c3 c4,Sub19_pulling_trial_101
+s19_pull_03,s19,pull,1,541,automatic,0.0721,c2 c3 c4,Sub19_pulling_trial_1101
+s19_pull_04,s19,pull,1,677,automatic,0.1791,c1 c2 c3 c4,Sub19_pulling_trial_201
+s19_pull_05,s19,pull,1,677,automatic,0.1833,c1 c2 c3 c4,Sub19_pulling_trial_301
+s19_pull_06,s19,pull,1,688,automatic,0.1056,c1 c2 c3 c4,Sub19_pulling_trial_401
+s19_pull_07,s19,pull,1,659,automatic,0.1104,c1 c2 c3 c4,Sub19_pulling_trial_501
+s19_pull_08,s19,pull,1,609,automatic,0.0524,c1 c3 c4,Sub19_pulling_trial_601
+s19_pull_09,s19,pull,1,597,automatic,0.1024,c2 c3 c4,Sub19_pulling_trial_801
+s19_pull_10,s19,pull,1,586,automatic,0.0976,c2 c3 c4,Sub19_pulling_trial_901
+s19_push_01,s19,push,1,475,automatic,0.1012,c2 c3 c4,Sub19_pushing_trial_1001
+s19_push_02,s19,push,1,1004,automatic,0.1394,c1 c2 c3 c4,Sub19_pushing_trial_101
+s19_push_03,s19,push,1,522,automatic,0.0855,c3 c4,Sub19_pushing_trial_1101
+s19_push_04,s19,push,1,609,automatic,0.181,c1 c2 c3 c4,Sub19_pushing_trial_201
+s19_push_05,s19,push,1,555,automatic,0.1834,c1 c2 c3 c4,Sub19_pushing_trial_301
+s19_push_06,s19,push,1,540,automatic,0.1841,c1 c2 c3 c4,Sub19_pushing_trial_401
+s19_push_07,s19,push,1,520,automatic,0.0695,c1 c2 c3 c4,Sub19_pushing_trial_501
+s19_push_08,s19,push,1,543,automatic,0.0502,c1 c2 c3 c4,Sub19_pushing_trial_601
+s19_push_09,s19,push,1,532,automatic,0.0521,c1 c2 c3 c4,Sub19_pushing_trial_701
+s19_push_10,s19,push,1,503,automatic,0.1031,c3 c4,Sub19_pushing_trial_801
+s19_push_11,s19,push,1,493,automatic,0.0475,c2 c3 c4,Sub19_pushing_trial_901
+s19_stand_01,s19,stand,1,947,automatic,0.0,c1,Sub19_standing_trial_101
+s19_stand_02,s19,stand,1,936,automatic,0.081,c2,Sub19_standing_trial_201
+s19_walk_01,s19,walk,1,350,by hand,0.0056,c1 c2 c3 c4,Sub19_gait_1.5m_trial_1001
+s19_walk_02,s19,walk,1,352,by hand,0.0032,c1 c2 c3 c4,Sub19_gait_1.5m_trial_101
+s19_walk_03,s19,walk,1,369,by hand,0.0092,c1 c2 c3 c4,Sub19_gait_1.5m_trial_1101
+s19_walk_04,s19,walk,1,394,by hand,0.0128,c1 c2 c3 c4,Sub19_gait_1.5m_trial_1201
+s19_walk_05,s19,walk,1,359,by hand,0.0076,c1 c2 c3 c4,Sub19_gait_1.5m_trial_1301
+s19_walk_06,s19,walk,1,361,by hand,0.0061,c1 c2 c3 c4,Sub19_gait_1.5m_trial_201
+s19_walk_07,s19,walk,1,327,by hand,0.0015,c1 c2 c3 c4,Sub19_gait_1.5m_trial_301
+s19_walk_08,s19,walk,1,299,by hand,0.0051,c1 c2 c3 c4,Sub19_gait_1.5m_trial_401
+s19_walk_09,s19,walk,1,367,by hand,0.0189,c1 c2 c3 c4,Sub19_gait_1.5m_trial_501
+s19_walk_10,s19,walk,1,370,by hand,0.0105,c1 c2 c3 c4,Sub19_gait_1.5m_trial_601
+s19_walk_11,s19,walk,1,377,by hand,0.0084,c1 c2 c3 c4,Sub19_gait_1.5m_trial_701
+s19_walk_12,s19,walk,1,384,by hand,0.0056,c1 c2 c3 c4,Sub19_gait_1.5m_trial_901
+s19_walk_13,s19,walk,1,334,by hand,0.0047,c1 c3 c4,Sub19_gait_trial_1001
+s19_walk_14,s19,walk,1,431,by hand,0.0006,c1 c2 c3 c4,Sub19_gait_trial_101
+s19_walk_15,s19,walk,1,373,by hand,0.0007,c1 c2 c3 c4,Sub19_gait_trial_1101
+s19_walk_16,s19,walk,1,385,by hand,0.0103,c1 c2 c3 c4,Sub19_gait_trial_1201
+s19_walk_17,s19,walk,1,374,by hand,0.0051,c1 c3 c4,Sub19_gait_trial_201
+s19_walk_18,s19,walk,1,355,by hand,0.0017,c1 c2 c3 c4,Sub19_gait_trial_301
+s19_walk_19,s19,walk,1,330,by hand,0.0064,c1 c3 c4,Sub19_gait_trial_401
+s19_walk_20,s19,walk,1,367,by hand,0.0026,c1 c2 c3 c4,Sub19_gait_trial_501
+s19_walk_21,s19,walk,1,334,by hand,0.0029,c1 c2 c3 c4,Sub19_gait_trial_601
+s19_walk_22,s19,walk,1,365,by hand,0.0026,c1 c2 c3 c4,Sub19_gait_trial_701
+s19_walk_23,s19,walk,1,361,by hand,0.0061,c1 c3 c4,Sub19_gait_trial_801
+s19_walk_24,s19,walk,1,363,by hand,0.0017,c1 c2 c3 c4,Sub19_gait_trial_901
+s20_carry_01,s20,carry,8,3886,automatic,0.2528,c1 c2 c3 c5,Sub20_lifting_lefttoright_distant_large_01
+s20_carry_02,s20,carry,10,5652,automatic,0.2433,c1 c2 c3 c5,Sub20_lifting_righttoleft_distant_large_01
+s20_lift_01,s20,lift,20,7489,automatic,0.1989,c1 c2 c3 c4 c5,Sub20_lifting_lefttoright_large_01
+s20_lift_02,s20,lift,35,12437,automatic,0.2331,c1 c2 c3 c5,Sub20_lifting_lefttoright_medium_01
+s20_lift_03,s20,lift,35,9301,automatic,0.204,c1 c5,Sub20_lifting_lefttoright_small_01
+s20_lift_04,s20,lift,20,7971,automatic,0.2276,c1 c2 c3 c4 c5,Sub20_lifting_righttoleft_large_01
+s20_lift_05,s20,lift,35,11771,automatic,0.2282,c1 c2 c3 c4 c5,Sub20_lifting_righttoleft_medium_01
+s20_lift_06,s20,lift,35,9715,automatic,0.1974,c1 c3 c5,Sub20_lifting_righttoleft_small_01
+s20_pull_01,s20,pull,1,650,automatic,0.0657,c4 c5,Sub20_pulling_trial_101
+s20_pull_02,s20,pull,1,564,automatic,0.0581,c1 c2 c3 c4 c5,Sub20_pulling_trial_201
+s20_pull_03,s20,pull,1,485,automatic,0.045,c1 c2 c4 c5,Sub20_pulling_trial_301
+s20_pull_04,s20,pull,1,514,automatic,0.051,c2 c3 c4,Sub20_pulling_trial_401
+s20_pull_05,s20,pull,1,510,automatic,0.0706,c2 c3 c4 c5,Sub20_pulling_trial_501
+s20_pull_06,s20,pull,1,479,automatic,0.0465,c2 c3 c4 c5,Sub20_pulling_trial_601
+s20_pull_07,s20,pull,1,458,automatic,0.068,c2 c3 c4 c5,Sub20_pulling_trial_701
+s20_pull_08,s20,pull,1,495,automatic,0.0488,c2 c3 c4 c5,Sub20_pulling_trial_801
+s20_push_01,s20,push,1,1301,automatic,0.0722,c1 c2 c3 c4 c5,Sub20_pushing_trial_101
+s20_push_02,s20,push,1,526,automatic,0.0371,c1 c2 c3 c4 c5,Sub20_pushing_trial_201
+s20_push_03,s20,push,1,466,automatic,0.0578,c1 c2 c3 c4 c5,Sub20_pushing_trial_301
+s20_push_04,s20,push,1,460,automatic,0.0284,c1 c2 c4 c5,Sub20_pushing_trial_401
+s20_push_05,s20,push,1,435,automatic,0.0597,c2 c3 c4 c5,Sub20_pushing_trial_501
+s20_push_06,s20,push,1,442,automatic,0.0824,c2 c3 c4 c5,Sub20_pushing_trial_601
+s20_push_07,s20,push,1,440,automatic,0.048,c2 c3 c4 c5,Sub20_pushing_trial_701
+s20_push_08,s20,push,1,416,automatic,0.0568,c2 c3 c4 c5,Sub20_pushing_trial_801
+s20_stand_01,s20,stand,1,938,automatic,0.0205,c1 c3,Sub20_standing_trial_101
+s20_stand_02,s20,stand,1,931,automatic,0.0229,c1,Sub20_standing_trial_301
+s20_walk_01,s20,walk,1,286,by hand,0.0193,c1 c2 c3 c4 c5,Sub20_gait_1.5m_trial_1001
+s20_walk_02,s20,walk,1,303,by hand,0.0107,c1 c2 c3 c4 c5,Sub20_gait_1.5m_trial_101
+s20_walk_03,s20,walk,1,251,by hand,0.0107,c1 c2 c4 c5,Sub20_gait_1.5m_trial_1101
+s20_walk_04,s20,walk,1,280,by hand,0.0122,c1 c2 c3 c4 c5,Sub20_gait_1.5m_trial_1201
+s20_walk_05,s20,walk,1,284,by hand,0.0084,c1 c2 c3 c4 c5,Sub20_gait_1.5m_trial_201
+s20_walk_06,s20,walk,1,276,by hand,0.0174,c1 c2 c4 c5,Sub20_gait_1.5m_trial_301
+s20_walk_07,s20,walk,1,249,by hand,0.0104,c1 c2 c3 c4 c5,Sub20_gait_1.5m_trial_401
+s20_walk_08,s20,walk,1,245,by hand,0.0082,c1 c2 c4 c5,Sub20_gait_1.5m_trial_501
+s20_walk_09,s20,walk,1,248,by hand,0.0136,c1 c2 c3 c4 c5,Sub20_gait_1.5m_trial_601
+s20_walk_10,s20,walk,1,276,by hand,0.011,c1 c2 c3 c4 c5,Sub20_gait_1.5m_trial_701
+s20_walk_11,s20,walk,1,257,by hand,0.0084,c1 c2 c3 c4 c5,Sub20_gait_1.5m_trial_801
+s20_walk_12,s20,walk,1,267,by hand,0.0138,c1 c2 c3 c4 c5,Sub20_gait_1.5m_trial_901
+s20_walk_13,s20,walk,1,287,by hand,0.028,c1 c2 c3 c4 c5,Sub20_gait_trial_1001
+s20_walk_14,s20,walk,1,355,by hand,0.0442,c1 c2 c3 c4 c5,Sub20_gait_trial_101
+s20_walk_15,s20,walk,1,282,by hand,0.0188,c1 c2 c3 c4 c5,Sub20_gait_trial_1101
+s20_walk_16,s20,walk,1,307,by hand,0.0144,c1 c2 c3 c4 c5,Sub20_gait_trial_1102
+s20_walk_17,s20,walk,1,291,by hand,0.0173,c1 c2 c3 c4 c5,Sub20_gait_trial_1201
+s20_walk_18,s20,walk,1,298,by hand,0.0168,c1 c2 c3 c4 c5,Sub20_gait_trial_1301
+s20_walk_19,s20,walk,1,337,by hand,0.0545,c1 c2 c3 c4 c5,Sub20_gait_trial_201
+s20_walk_20,s20,walk,1,305,by hand,0.0158,c1 c2 c3 c4 c5,Sub20_gait_trial_301
+s20_walk_21,s20,walk,1,303,by hand,0.0227,c1 c2 c3 c4 c5,Sub20_gait_trial_401
+s20_walk_22,s20,walk,1,311,by hand,0.0169,c1 c2 c3 c4 c5,Sub20_gait_trial_501
+s20_walk_23,s20,walk,1,286,by hand,0.0194,c1 c2 c3 c4 c5,Sub20_gait_trial_601
+s20_walk_24,s20,walk,1,294,by hand,0.0272,c1 c2 c3 c4 c5,Sub20_gait_trial_701
+s20_walk_25,s20,walk,1,282,by hand,0.0173,c1 c2 c3 c4 c5,Sub20_gait_trial_801
+s20_walk_26,s20,walk,1,265,by hand,0.0177,c1 c2 c3 c4 c5,Sub20_gait_trial_901
+s21_carry_01,s21,carry,8,3899,automatic,0.2643,c1 c2 c3 c5,Sub21_lifting_lefttoright_distant_trial_large_101
+s21_carry_02,s21,carry,8,4049,automatic,0.2301,c1 c2 c3 c5,Sub21_lifting_righttoleft_distant_trial_large_101
+s21_lift_01,s21,lift,20,7759,automatic,0.1889,c1 c2 c3 c5,Sub21_lifting_lefttoright_trial_large_101
+s21_lift_02,s21,lift,36,11935,automatic,0.2023,c1 c2 c3 c5,Sub21_lifting_lefttoright_trial_medium_101
+s21_lift_03,s21,lift,35,9547,automatic,0.1795,c1 c3 c5,Sub21_lifting_lefttoright_trial_small_101
+s21_lift_04,s21,lift,20,8365,automatic,0.1846,c1 c2 c3 c4 c5,Sub21_lifting_righttoleft_trial_large_101
+s21_lift_05,s21,lift,40,14124,automatic,0.1913,c1 c2 c3 c5,Sub21_lifting_righttoleft_trial_medium_101
+s21_lift_06,s21,lift,35,10192,automatic,0.1352,c1 c2 c3 c5,Sub21_lifting_righttoleft_trial_small_101
+s21_walk_01,s21,walk,1,336,by hand,0.0163,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_1(2)01
+s21_walk_02,s21,walk,1,342,by hand,0.014,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_1001
+s21_walk_03,s21,walk,1,352,by hand,0.0227,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_101
+s21_walk_04,s21,walk,1,330,by hand,0.0075,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_1101
+s21_walk_05,s21,walk,1,318,by hand,0.021,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_1201
+s21_walk_06,s21,walk,1,335,by hand,0.0129,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_201
+s21_walk_07,s21,walk,1,339,by hand,0.0064,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_301
+s21_walk_08,s21,walk,1,274,by hand,0.0101,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_401
+s21_walk_09,s21,walk,1,324,by hand,0.0046,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_501
+s21_walk_10,s21,walk,1,317,by hand,0.0111,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_601
+s21_walk_11,s21,walk,1,333,by hand,0.0116,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_701
+s21_walk_12,s21,walk,1,312,by hand,0.0132,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_801
+s21_walk_13,s21,walk,1,321,by hand,0.0067,c1 c2 c3 c4 c5,Sub21_gait_1.5m_trial_901
+s21_walk_14,s21,walk,1,363,by hand,0.042,c1 c2 c3 c4 c5,Sub21_gait_trial_1001
+s21_walk_15,s21,walk,1,365,by hand,0.0221,c1 c2 c3 c4 c5,Sub21_gait_trial_101
+s21_walk_16,s21,walk,1,365,by hand,0.0241,c1 c2 c3 c4 c5,Sub21_gait_trial_1101
+s21_walk_17,s21,walk,1,341,by hand,0.033,c1 c2 c3 c4 c5,Sub21_gait_trial_1201
+s21_walk_18,s21,walk,1,352,by hand,0.0263,c1 c2 c3 c4 c5,Sub21_gait_trial_1301
+s21_walk_19,s21,walk,1,339,by hand,0.0411,c1 c2 c3 c4 c5,Sub21_gait_trial_1401
+s21_walk_20,s21,walk,1,345,by hand,0.0585,c1 c2 c3 c4 c5,Sub21_gait_trial_201
+s21_walk_21,s21,walk,1,339,by hand,0.0326,c1 c2 c3 c4 c5,Sub21_gait_trial_301
+s21_walk_22,s21,walk,1,339,by hand,0.043,c1 c2 c3 c4 c5,Sub21_gait_trial_401
+s21_walk_23,s21,walk,1,342,by hand,0.0236,c1 c2 c3 c4 c5,Sub21_gait_trial_501
+s21_walk_24,s21,walk,1,361,by hand,0.0159,c1 c2 c3 c4 c5,Sub21_gait_trial_701
+s21_walk_25,s21,walk,1,342,by hand,0.0392,c1 c2 c3 c4 c5,Sub21_gait_trial_801
+s21_walk_26,s21,walk,1,355,by hand,0.0299,c1 c2 c3 c4 c5,Sub21_gait_trial_901
+s22_carry_01,s22,carry,8,3750,automatic,0.2812,c1 c2 c3 c4 c5,Sub22_lifting_lefttoright_distant_large_trial_101
+s22_carry_02,s22,carry,8,3854,automatic,0.2929,c1 c2 c3 c4 c5,Sub22_lifting_righttoleft_distant_large_trial_101
+s22_lift_01,s22,lift,18,6556,automatic,0.2557,c1 c2 c3 c4 c5,Sub22_lifting_lefttoright_large_trial_101
+s22_lift_02,s22,lift,36,12779,automatic,0.2628,c1 c2 c3 c4 c5,Sub22_lifting_lefttoright_medium_trial_101
+s22_lift_03,s22,lift,35,9834,automatic,0.2526,c1 c3 c4 c5,Sub22_lifting_lefttoright_small_trial_101
+s22_lift_04,s22,lift,20,7904,automatic,0.2669,c1 c2 c3 c4 c5,Sub22_lifting_righttoleft_large_trial_101
+s22_lift_05,s22,lift,35,12384,automatic,0.2568,c1 c3 c4 c5,Sub22_lifting_righttoleft_medium_trial_101
+s22_lift_06,s22,lift,37,10634,automatic,0.2543,c1 c3 c5,Sub22_lifting_righttoleft_small_trial_101
+s22_pull_01,s22,pull,1,727,automatic,0.1261,c1 c4 c5,Sub22_pulling_trial_101
+s22_pull_02,s22,pull,1,630,automatic,0.0775,c1 c3 c4,Sub22_pulling_trial_201
+s22_pull_03,s22,pull,1,604,automatic,0.1035,c1 c3 c4,Sub22_pulling_trial_301
+s22_pull_04,s22,pull,1,646,automatic,0.1111,c1 c3,Sub22_pulling_trial_401
+s22_pull_05,s22,pull,1,665,automatic,0.1183,c2 c3 c4 c5,Sub22_pulling_trial_501
+s22_pull_06,s22,pull,1,629,automatic,0.0837,c2 c3 c4 c5,Sub22_pulling_trial_601
+s22_pull_07,s22,pull,1,619,automatic,0.0713,c2 c3 c4 c5,Sub22_pulling_trial_701
+s22_pull_08,s22,pull,1,569,automatic,0.0784,c2 c3 c4 c5,Sub22_pulling_trial_9(5)01
+s22_push_01,s22,push,1,510,automatic,0.1452,c1 c4 c5,Sub22_pushing_trial_301
+s22_push_02,s22,push,1,526,automatic,0.1407,c3 c4,Sub22_pushing_trial_401
+s22_push_03,s22,push,1,543,automatic,0.1084,c2 c3 c4,Sub22_pushing_trial_501
+s22_push_04,s22,push,1,487,automatic,0.077,c3 c4,Sub22_pushing_trial_601
+s22_push_05,s22,push,1,503,automatic,0.1416,c4,Sub22_pushing_trial_701
+s22_push_06,s22,push,1,524,automatic,0.0838,c3 c4,Sub22_pushing_trial_801
+s22_stand_01,s22,stand,1,940,automatic,0.1034,c1 c5,Sub22_standing_trial_101
+s22_stand_02,s22,stand,1,937,automatic,0.1036,c1 c2 c3 c5,Sub22_standing_trial_201
+s22_stand_03,s22,stand,1,947,automatic,0.1232,c1 c2,Sub22_standing_trial_301
+s22_stand_04,s22,stand,1,971,automatic,0.1179,c2,Sub22_standing_trial_401
+s22_walk_01,s22,walk,1,399,by hand,0.1015,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_1001
+s22_walk_02,s22,walk,1,384,by hand,0.0738,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_101
+s22_walk_03,s22,walk,1,400,by hand,0.0637,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_1101
+s22_walk_04,s22,walk,1,372,by hand,0.0942,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_1201
+s22_walk_05,s22,walk,1,332,by hand,0.0903,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_201
+s22_walk_06,s22,walk,1,369,by hand,0.064,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_301
+s22_walk_07,s22,walk,1,373,by hand,0.0909,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_401
+s22_walk_08,s22,walk,1,353,by hand,0.0651,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_501
+s22_walk_09,s22,walk,1,357,by hand,0.0986,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_601
+s22_walk_10,s22,walk,1,361,by hand,0.0639,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_701
+s22_walk_11,s22,walk,1,382,by hand,0.1039,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_801
+s22_walk_12,s22,walk,1,390,by hand,0.0632,c1 c2 c3 c4 c5,Sub22_gait_1.5m_trial_901
+s22_walk_13,s22,walk,1,385,by hand,0.103,c1 c2 c3 c4 c5,Sub22_gait_trial_1001
+s22_walk_14,s22,walk,1,504,by hand,0.2496,c1 c2 c3 c4 c5,Sub22_gait_trial_101
+s22_walk_15,s22,walk,1,430,by hand,0.0898,c1 c2 c3 c4 c5,Sub22_gait_trial_1101
+s22_walk_16,s22,walk,1,394,by hand,0.1126,c1 c2 c3 c4 c5,Sub22_gait_trial_1201
+s22_walk_17,s22,walk,1,516,by hand,0.1822,c1 c2 c3 c4 c5,Sub22_gait_trial_1301
+s22_walk_18,s22,walk,1,390,by hand,0.1123,c1 c2 c3 c4 c5,Sub22_gait_trial_1401
+s22_walk_19,s22,walk,1,378,by hand,0.1544,c1 c2 c3 c4 c5,Sub22_gait_trial_201
+s22_walk_20,s22,walk,1,452,by hand,0.1419,c1 c2 c3 c4 c5,Sub22_gait_trial_301
+s22_walk_21,s22,walk,1,387,by hand,0.1013,c1 c2 c3 c4 c5,Sub22_gait_trial_401
+s22_walk_22,s22,walk,1,447,by hand,0.0918,c1 c2 c3 c4 c5,Sub22_gait_trial_501
+s22_walk_23,s22,walk,1,467,by hand,0.1108,c1 c2 c3 c4 c5,Sub22_gait_trial_601
+s22_walk_24,s22,walk,1,428,by hand,0.0924,c1 c2 c3 c4 c5,Sub22_gait_trial_701
+s22_walk_25,s22,walk,1,413,by hand,0.0982,c1 c2 c3 c4 c5,Sub22_gait_trial_801
+s22_walk_26,s22,walk,1,453,by hand,0.0795,c1 c2 c3 c4 c5,Sub22_gait_trial_901
+s23_carry_01,s23,carry,8,3406,automatic,0.306,c1 c2 c3 c5,Sub23_lifting_lefttoright_distant_large_trial_101
+s23_carry_02,s23,carry,8,3491,automatic,0.291,c1 c2 c3 c5,Sub23_lifting_righttoleft_distant_large_trial_101
+s23_lift_01,s23,lift,6,1927,automatic,0.2351,c1 c2 c3 c4,Sub23_lifting_lefttoright_large_trial_1(2)01
+s23_lift_02,s23,lift,16,5022,automatic,0.2488,c1 c2 c3 c4 c5,Sub23_lifting_lefttoright_large_trial_101
+s23_lift_03,s23,lift,15,4112,automatic,0.2464,c3 c5,Sub23_lifting_lefttoright_medium_trial_1(2)01
+s23_lift_04,s23,lift,13,3472,automatic,0.2007,c3 c4 c5,Sub23_lifting_lefttoright_medium_trial_1(3)01
+s23_lift_05,s23,lift,15,4382,automatic,0.2459,c2 c3 c4 c5,Sub23_lifting_lefttoright_medium_trial_101
+s23_lift_06,s23,lift,17,4178,automatic,0.2413,c3 c4 c5,Sub23_lifting_lefttoright_small_trial_1(2)01
+s23_lift_07,s23,lift,21,4808,automatic,0.2135,c3 c4 c5,Sub23_lifting_lefttoright_small_trial_101
+s23_lift_08,s23,lift,22,7955,automatic,0.2291,c1 c2 c3 c4 c5,Sub23_lifting_righttoleft_large_trial_101
+s23_lift_09,s23,lift,35,9812,automatic,0.2445,c3 c4 c5,Sub23_lifting_righttoleft_medium_trial_101
+s23_lift_10,s23,lift,35,8312,automatic,0.2491,c3 c4 c5,Sub23_lifting_righttoleft_small_trial_101
+s23_pull_01,s23,pull,1,563,automatic,0.0394,c1 c3 c4 c5,Sub23_pulling_trial_1(5)01
+s23_pull_02,s23,pull,1,596,automatic,0.0644,c2 c3 c4 c5,Sub23_pulling_trial_101
+s23_pull_03,s23,pull,1,632,automatic,0.0535,c1 c2 c3 c4 c5,Sub23_pulling_trial_201
+s23_pull_04,s23,pull,1,637,automatic,0.0724,c3 c4 c5,Sub23_pulling_trial_301
+s23_pull_05,s23,pull,1,617,automatic,0.0593,c1 c3 c4 c5,Sub23_pulling_trial_401
+s23_pull_06,s23,pull,1,576,automatic,0.0671,c2 c3 c4 c5,Sub23_pulling_trial_501
+s23_pull_07,s23,pull,1,575,automatic,0.0902,c2 c3 c4 c5,Sub23_pulling_trial_601
+s23_pull_08,s23,pull,1,581,automatic,0.0701,c2 c3 c4 c5,Sub23_pulling_trial_701
+s23_pull_09,s23,pull,1,618,automatic,0.1214,c2 c3 c4 c5,Sub23_pulling_trial_801
+s23_push_01,s23,push,1,547,automatic,0.0956,c1 c2 c3 c4 c5,Sub23_pushing_trial_1(5)01
+s23_push_02,s23,push,1,592,automatic,0.1255,c2 c3 c5,Sub23_pushing_trial_101
+s23_push_03,s23,push,1,551,automatic,0.0656,c2 c3 c4 c5,Sub23_pushing_trial_201
+s23_push_04,s23,push,1,527,automatic,0.0944,c1 c2 c3 c4 c5,Sub23_pushing_trial_3(6)01
+s23_push_05,s23,push,1,498,automatic,0.0785,c1 c2 c3 c4 c5,Sub23_pushing_trial_301
+s23_push_06,s23,push,1,513,automatic,0.1039,c1 c2 c3 c4 c5,Sub23_pushing_trial_401
+s23_push_07,s23,push,1,492,automatic,0.1114,c2 c3 c4 c5,Sub23_pushing_trial_501
+s23_push_08,s23,push,1,485,automatic,0.1374,c2 c3 c4 c5,Sub23_pushing_trial_601
+s23_push_09,s23,push,1,512,automatic,0.1018,c3 c4 c5,Sub23_pushing_trial_701
+s23_push_10,s23,push,1,512,automatic,0.1271,c2 c3 c5,Sub23_pushing_trial_801
+s23_stand_01,s23,stand,1,976,automatic,0.0057,c5,Sub23_standing_trial_301
+s23_stand_02,s23,stand,1,965,automatic,0.0049,c5,Sub23_standing_trial_401
+s23_walk_01,s23,walk,1,346,by hand,0.058,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_1001
+s23_walk_02,s23,walk,1,365,by hand,0.0446,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_101
+s23_walk_03,s23,walk,1,338,by hand,0.0449,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_1101
+s23_walk_04,s23,walk,1,348,by hand,0.061,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_1201
+s23_walk_05,s23,walk,1,304,by hand,0.0557,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_201
+s23_walk_06,s23,walk,1,319,by hand,0.0396,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_301
+s23_walk_07,s23,walk,1,302,by hand,0.048,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_401
+s23_walk_08,s23,walk,1,298,by hand,0.0446,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_501
+s23_walk_09,s23,walk,1,335,by hand,0.047,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_601
+s23_walk_10,s23,walk,1,319,by hand,0.0541,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_701
+s23_walk_11,s23,walk,1,347,by hand,0.0625,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_801
+s23_walk_12,s23,walk,1,336,by hand,0.0483,c1 c2 c3 c4 c5,Sub23_gait_1.5m_trial_901
+s23_walk_13,s23,walk,1,374,by hand,0.0935,c1 c2 c3 c4 c5,Sub23_gait_trial_1001
+s23_walk_14,s23,walk,1,424,by hand,0.0643,c1 c2 c3 c4 c5,Sub23_gait_trial_101
+s23_walk_15,s23,walk,1,368,by hand,0.0721,c1 c2 c3 c4 c5,Sub23_gait_trial_1101
+s23_walk_16,s23,walk,1,370,by hand,0.0708,c3 c4 c5,Sub23_gait_trial_1201
+s23_walk_17,s23,walk,1,399,by hand,0.0701,c1 c2 c3 c4 c5,Sub23_gait_trial_201
+s23_walk_18,s23,walk,1,385,by hand,0.0691,c1 c2 c3 c4 c5,Sub23_gait_trial_301
+s23_walk_19,s23,walk,1,384,by hand,0.0793,c1 c2 c3 c4 c5,Sub23_gait_trial_401
+s23_walk_20,s23,walk,1,399,by hand,0.0726,c1 c2 c3 c4 c5,Sub23_gait_trial_501
+s23_walk_21,s23,walk,1,400,by hand,0.0815,c2 c3 c4 c5,Sub23_gait_trial_601
+s23_walk_22,s23,walk,1,409,by hand,0.0879,c1 c2 c3 c4 c5,Sub23_gait_trial_701
+s23_walk_23,s23,walk,1,390,by hand,0.0664,c1 c3 c4 c5,Sub23_gait_trial_801
+s23_walk_24,s23,walk,1,392,by hand,0.0705,c1 c2 c3 c4 c5,Sub23_gait_trial_901
+s24_carry_01,s24,carry,8,3431,automatic,0.2886,c1 c2 c3 c5,Sub24_lifting_lefttoright_large_distant_trial_101
+s24_carry_02,s24,carry,1,639,automatic,0.2344,c1 c2 c3 c5,Sub24_lifting_righttoleft_large_distant_trial_1(2)01
+s24_carry_03,s24,carry,7,3414,automatic,0.2768,c1 c2 c3 c5,Sub24_lifting_righttoleft_large_distant_trial_101
+s24_lift_01,s24,lift,20,7478,automatic,0.2238,c1 c2 c3 c4 c5,Sub24_lifting_lefttoright_large_trial_101
+s24_lift_02,s24,lift,35,11945,automatic,0.2688,c1 c2 c3 c5,Sub24_lifting_lefttoright_medium_trial_101
+s24_lift_03,s24,lift,35,9500,automatic,0.2569,c1 c2 c4,Sub24_lifting_lefttoright_small_trial_101
+s24_lift_04,s24,lift,5,2350,automatic,0.1963,c1 c2 c3 c5,Sub24_lifting_righttoleft_large_trial_1(2)01
+s24_lift_05,s24,lift,14,5042,automatic,0.2154,c1 c2 c3 c5,Sub24_lifting_righttoleft_large_trial_101
+s24_lift_06,s24,lift,35,12162,automatic,0.2773,c1 c2 c3 c5,Sub24_lifting_righttoleft_medium_trial_101
+s24_lift_07,s24,lift,35,10718,automatic,0.2429,c1 c2 c3 c4 c5,Sub24_lifting_righttoleft_small_trial_101
+s24_pull_01,s24,pull,1,977,automatic,0.0484,c2 c3 c4 c5,Sub24_pulling_trial_101
+s24_pull_02,s24,pull,1,853,automatic,0.0364,c1 c2 c3 c4 c5,Sub24_pulling_trial_201
+s24_pull_03,s24,pull,1,767,automatic,0.0573,c1 c2 c3 c4 c5,Sub24_pulling_trial_301
+s24_pull_04,s24,pull,1,807,automatic,0.0554,c1 c2 c3 c4 c5,Sub24_pulling_trial_401
+s24_pull_05,s24,pull,1,685,automatic,0.0306,c2 c3 c4 c5,Sub24_pulling_trial_501
+s24_pull_06,s24,pull,1,661,automatic,0.0299,c2 c3 c4 c5,Sub24_pulling_trial_601
+s24_pull_07,s24,pull,1,606,automatic,0.033,c2 c3 c4 c5,Sub24_pulling_trial_701
+s24_pull_08,s24,pull,1,617,automatic,0.0287,c2 c3 c4 c5,Sub24_pulling_trial_801
+s24_push_01,s24,push,1,587,automatic,0.0623,c2 c3 c4 c5,Sub24_pushing_trial_1(5)01
+s24_push_02,s24,push,1,584,automatic,0.0562,c2 c3 c4 c5,Sub24_pushing_trial_201
+s24_push_03,s24,push,1,652,automatic,0.0268,c2 c3 c4 c5,Sub24_pushing_trial_301
+s24_push_04,s24,push,1,725,automatic,0.0551,c2 c3 c4 c5,Sub24_pushing_trial_401
+s24_push_05,s24,push,1,619,automatic,0.061,c2 c3 c4 c5,Sub24_pushing_trial_5(2)01
+s24_push_06,s24,push,1,567,automatic,0.1311,c2 c3 c4 c5,Sub24_pushing_trial_501
+s24_push_07,s24,push,1,516,automatic,0.0616,c2 c3 c4 c5,Sub24_pushing_trial_601
+s24_push_08,s24,push,1,504,automatic,0.0556,c2 c3 c4 c5,Sub24_pushing_trial_701
+s24_push_09,s24,push,1,543,automatic,0.039,c3 c4 c5,Sub24_pushing_trial_801
+s24_walk_01,s24,walk,1,372,by hand,0.0278,c1 c2 c4 c5,Sub24_gait_1.5m_trial_1001
+s24_walk_02,s24,walk,1,456,by hand,0.0273,c1 c2 c3 c4 c5,Sub24_gait_1.5m_trial_101
+s24_walk_03,s24,walk,1,351,by hand,0.0294,c2 c3 c4 c5,Sub24_gait_1.5m_trial_201
+s24_walk_04,s24,walk,1,368,by hand,0.0308,c1 c2 c3 c4 c5,Sub24_gait_1.5m_trial_301
+s24_walk_05,s24,walk,1,384,by hand,0.0492,c2 c3 c4 c5,Sub24_gait_1.5m_trial_401
+s24_walk_06,s24,walk,1,364,by hand,0.0241,c1 c2 c3 c4 c5,Sub24_gait_1.5m_trial_501
+s24_walk_07,s24,walk,1,350,by hand,0.0315,c1 c2 c3 c4 c5,Sub24_gait_1.5m_trial_601
+s24_walk_08,s24,walk,1,372,by hand,0.0197,c1 c2 c3 c4 c5,Sub24_gait_1.5m_trial_701
+s24_walk_09,s24,walk,1,358,by hand,0.0383,c1 c2 c3 c4 c5,Sub24_gait_1.5m_trial_801
+s24_walk_10,s24,walk,1,379,by hand,0.0237,c1 c2 c3 c4 c5,Sub24_gait_1.5m_trial_901
+s24_walk_11,s24,walk,1,393,by hand,0.0346,c2 c3 c4 c5,Sub24_gait_trial_1001
+s24_walk_12,s24,walk,1,499,by hand,0.0419,c1 c2 c3 c4 c5,Sub24_gait_trial_101
+s24_walk_13,s24,walk,1,389,by hand,0.0429,c1 c2 c3 c4 c5,Sub24_gait_trial_1101
+s24_walk_14,s24,walk,1,425,by hand,0.0425,c2 c3 c4 c5,Sub24_gait_trial_1201
+s24_walk_15,s24,walk,1,418,by hand,0.0449,c2 c3 c4 c5,Sub24_gait_trial_201
+s24_walk_16,s24,walk,1,408,by hand,0.0257,c1 c2 c3 c4 c5,Sub24_gait_trial_301
+s24_walk_17,s24,walk,1,390,by hand,0.0398,c2 c3 c4 c5,Sub24_gait_trial_401
+s24_walk_18,s24,walk,1,417,by hand,0.0275,c1 c2 c3 c4 c5,Sub24_gait_trial_501
+s24_walk_19,s24,walk,1,400,by hand,0.0519,c2 c3 c4 c5,Sub24_gait_trial_601
+s24_walk_20,s24,walk,1,383,by hand,0.0338,c1 c2 c3 c4 c5,Sub24_gait_trial_701
+s24_walk_21,s24,walk,1,387,by hand,0.0372,c2 c3 c4 c5,Sub24_gait_trial_801
+s24_walk_22,s24,walk,1,398,by hand,0.0285,c1 c2 c3 c4 c5,Sub24_gait_trial_901
+s25_carry_01,s25,carry,11,4893,automatic,0.2388,c1 c2 c3,Sub25_lifting_lefttoright_large_distant_trial_101
+s25_carry_02,s25,carry,11,5077,automatic,0.2591,c1 c2 c3 c5,Sub25_lifting_righttoleft_large_distant_trial_101
+s25_lift_01,s25,lift,35,11039,automatic,0.2122,c1 c2 c3 c5,Sub25_lifting_lefttoright_large_trial_101
+s25_lift_02,s25,lift,54,16185,automatic,0.2174,c1 c2 c3 c4 c5,Sub25_lifting_lefttoright_medium_trial_101
+s25_lift_03,s25,lift,54,15374,automatic,0.2069,c1 c3 c5,Sub25_lifting_lefttoright_small_trial_101
+s25_lift_04,s25,lift,35,11636,automatic,0.2285,c1 c2 c3 c4 c5,Sub25_lifting_righttoleft_large_trial_101
+s25_lift_05,s25,lift,54,17727,automatic,0.2082,c1 c2 c3 c5,Sub25_lifting_righttoleft_medium_trial_101
+s25_lift_06,s25,lift,54,16119,automatic,0.2204,c1 c3 c4 c5,Sub25_lifting_righttoleft_small_trial_101
+s25_pull_01,s25,pull,1,784,automatic,0.0256,c1 c3 c4,Sub25_pulling_trial_101
+s25_pull_02,s25,pull,1,674,automatic,0.0242,c1 c3 c4 c5,Sub25_pulling_trial_201
+s25_pull_03,s25,pull,1,577,automatic,0.0308,c1 c3 c4 c5,Sub25_pulling_trial_301
+s25_pull_04,s25,pull,1,612,automatic,0.0286,c3 c4 c5,Sub25_pulling_trial_401
+s25_pull_05,s25,pull,1,673,automatic,0.026,c2 c3 c5,Sub25_pulling_trial_501
+s25_pull_06,s25,pull,1,594,automatic,0.0362,c2 c3 c4 c5,Sub25_pulling_trial_601
+s25_pull_07,s25,pull,1,633,automatic,0.0404,c2 c3 c4 c5,Sub25_pulling_trial_701
+s25_pull_08,s25,pull,1,579,automatic,0.04,c2 c3 c4 c5,Sub25_pulling_trial_801
+s25_pull_09,s25,pull,1,639,automatic,0.0386,c2 c3 c4 c5,Sub25_pulling_trial_9(8)01
+s25_push_01,s25,push,1,561,automatic,0.0458,c1 c3 c4,Sub25_pushing_trial_201
+s25_push_02,s25,push,1,557,automatic,0.0716,c3 c4 c5,Sub25_pushing_trial_301
+s25_push_03,s25,push,1,556,automatic,0.0553,c1 c3 c4 c5,Sub25_pushing_trial_401
+s25_push_04,s25,push,1,574,automatic,0.0388,c2 c3 c5,Sub25_pushing_trial_501
+s25_push_05,s25,push,1,540,automatic,0.0679,c2 c3 c4 c5,Sub25_pushing_trial_601
+s25_push_06,s25,push,1,507,automatic,0.0871,c2 c3 c4 c5,Sub25_pushing_trial_701
+s25_push_07,s25,push,1,543,automatic,0.0618,c2 c3 c4 c5,Sub25_pushing_trial_801
+s25_push_08,s25,push,1,772,automatic,0.0361,c1 c3 c4,Sub25_pushng_trial_101
+s25_stand_01,s25,stand,1,943,automatic,0.0072,c1 c2 c3 c4 c5,Sub25_standing_trial_101
+s25_stand_02,s25,stand,1,934,automatic,0.0073,c1 c2 c3 c4 c5,Sub25_standing_trial_201
+s25_stand_03,s25,stand,1,938,automatic,0.0066,c1 c2 c3 c4 c5,Sub25_standing_trial_301
+s25_stand_04,s25,stand,1,936,automatic,0.0073,c1 c2 c3 c4 c5,Sub25_standing_trial_401
+s25_walk_01,s25,walk,1,327,by hand,0.027,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_1001
+s25_walk_02,s25,walk,1,347,by hand,0.0274,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_101
+s25_walk_03,s25,walk,1,328,by hand,0.0253,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_1101
+s25_walk_04,s25,walk,1,341,by hand,0.0189,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_1201
+s25_walk_05,s25,walk,1,326,by hand,0.0303,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_201
+s25_walk_06,s25,walk,1,332,by hand,0.0266,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_301
+s25_walk_07,s25,walk,1,323,by hand,0.0263,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_401
+s25_walk_08,s25,walk,1,344,by hand,0.0321,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_501
+s25_walk_09,s25,walk,1,316,by hand,0.0239,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_601
+s25_walk_10,s25,walk,1,335,by hand,0.0245,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_701
+s25_walk_11,s25,walk,1,315,by hand,0.0283,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_801
+s25_walk_12,s25,walk,1,341,by hand,0.0277,c1 c2 c3 c4 c5,Sub25_gait_1.5m_trial_901
+s25_walk_13,s25,walk,1,363,by hand,0.0301,c1 c2 c3 c4 c5,Sub25_gait_trial_1001
+s25_walk_14,s25,walk,1,391,by hand,0.0208,c1 c2 c3 c4 c5,Sub25_gait_trial_101
+s25_walk_15,s25,walk,1,376,by hand,0.0265,c1 c2 c3 c4 c5,Sub25_gait_trial_1101
+s25_walk_16,s25,walk,1,413,by hand,0.0421,c1 c2 c3 c4 c5,Sub25_gait_trial_1201
+s25_walk_17,s25,walk,1,371,by hand,0.0261,c1 c2 c3 c4 c5,Sub25_gait_trial_201
+s25_walk_18,s25,walk,1,379,by hand,0.0299,c1 c2 c3 c5,Sub25_gait_trial_301
+s25_walk_19,s25,walk,1,367,by hand,0.0313,c1 c2 c3 c4 c5,Sub25_gait_trial_401
+s25_walk_20,s25,walk,1,379,by hand,0.0312,c1 c2 c3 c4 c5,Sub25_gait_trial_501
+s25_walk_21,s25,walk,1,376,by hand,0.0286,c1 c2 c3 c4 c5,Sub25_gait_trial_601
+s25_walk_22,s25,walk,1,386,by hand,0.0244,c1 c2 c3 c4 c5,Sub25_gait_trial_701
+s25_walk_23,s25,walk,1,370,by hand,0.0224,c1 c2 c3 c4 c5,Sub25_gait_trial_801
+s25_walk_24,s25,walk,1,347,by hand,0.0275,c1 c2 c3 c4 c5,Sub25_gait_trial_901

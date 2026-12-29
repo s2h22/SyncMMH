@@ -344,7 +344,7 @@ def timing():
     a[1].set(xlim=(0, 31), ylim=(0, 48), xlabel="Simulated delay (frames)", ylabel="95th percentile of error (°)")
     tag(f, a[0], "a", -0.075)
     tag(f, a[1], "b", -0.075)
-    save(f, "fig3_timing")
+    save(f, "fig4_timing")
 
 
 def agreement():
@@ -384,7 +384,7 @@ def agreement():
         a[i, 0].set_ylabel(f"{LABEL[v]},\nvideo ({UNIT[v]})", fontsize=8)
         b = a[i, 0].get_position()
         f.text(0.51, b.y0 - 0.083, f"{LABEL[v]}, motion capture ({UNIT[v]})", ha="center", va="center")
-    save(f, "fig4_agreement")
+    save(f, "fig5_agreement")
 
 
 def errors():
@@ -412,7 +412,7 @@ def errors():
         Line2D([], [], marker="o", ls="", ms=5.5, mfc="white", mec=INK2, mew=1.2, label="Several cameras"),
     ]
     f.legend(handles=h, ncol=2, loc="upper center", bbox_to_anchor=(0.5, 1.0), handletextpad=0.1, columnspacing=1.3)
-    save(f, "fig5_errors")
+    save(f, "fig6_errors")
 
 
 def conditions():
@@ -463,7 +463,7 @@ def conditions():
         loc="upper center",
         bbox_to_anchor=(0.5, 1.04),
     )
-    save(f, "fig6_conditions")
+    save(f, "fig7_conditions")
 
 
 def decisions():
@@ -511,7 +511,7 @@ def decisions():
     x.legend(loc="upper right", fontsize=7.8, handlelength=1.6, borderaxespad=0.1)
     tag(f, a[0], "a", -0.19)
     tag(f, a[1], "b", -0.085)
-    save(f, "fig7_decisions")
+    save(f, "fig8_decisions")
 
 
 if __name__ == "__main__":

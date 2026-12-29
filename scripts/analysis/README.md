@@ -31,7 +31,7 @@ Run the scripts from this folder.
 | 7 | `15_decisions.py`, `SAME=1 14_rnle.py`, `25_model_compare.py`, `27_joint_error.py`, `22_numbers.py`, `20_figures.py` | Case study with the revised NIOSH lifting equation, and the numbers on synchronization |
 | 8 | `28_kinematics.py`, `29_kinematic_figures.py` | Trunk, shoulder, elbow, and knee angles, hand height, and reach of six pose models against motion capture, each with one camera and triangulated over several cameras, with figures. These are the main results of the paper. |
 | 9 | `30_anova.py` | Repeated-measures ANOVA with post hoc tests: effects of model, number of cameras, hand height, and viewing direction on the kinematic error, and of model, number of cameras, and stature on lifting-equation decisions. Needs `pingouin`. |
-| 10 | `16_gap_test.py`, `18_render.py`, `26_export_pose.py` | Gap-filling test, animations, released pose files |
+| 10 | `16_gap_test.py`, `18_render.py`, `26_export_pose.py`, `39_export_dataset.py` | Gap-filling test, animations, released pose files and recordings |
 
 To skip the pose models, turn the released pose files back into the working format and continue with the last `14_rnle.py` of step 6:
 
