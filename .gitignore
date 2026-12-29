@@ -13,6 +13,7 @@ __pycache__/
 
 # Data (large/local files, downloaded separately -- see README)
 data/*
+!data/README.md
 !data/metadata.txt
 !data/motions.csv
 !data/views.csv
