@@ -110,6 +110,13 @@ def against_fixed(q, pool):
     return out
 
 
+def stature_tests(S):
+    """effect of stature within every model, Holm corrected over the six models"""
+    P = {m: posthoc(S[S.method == m], "stature") for m in ONE}
+    p = pg.multicomp([next(iter(P[m].values()))["p"] for m in ONE], method="holm")[1]
+    return {m: {k: dict(x, p=float(q)) for k, x in P[m].items()} for m, q in zip(ONE, p)}
+
+
 def decision_tests():
     D = table(verbose=False)
     _, q = common(D)
@@ -140,7 +147,7 @@ def decision_tests():
         cameras=cross(T),
         stature=dict(
             anova=anova(S, ["method", "stature"]),
-            posthoc={m: posthoc(S[S.method == m], "stature") for m in ONE},
+            posthoc=stature_tests(S),
             models_with_stature=posthoc(S[S.stature == "yes"], "method"),
         ),
     )
