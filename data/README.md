@@ -78,7 +78,7 @@ Video, start and end frame, tier, `offset_frames`, and `rate` for every motion a
 
 ### `recordings.csv`
 
-`marker_names` tells whether the markers were named by hand or automatically, and `missing_markers` is the share of hidden markers.
+`marker_names` tells whether the markers were named by hand or automatically, and `missing_markers` is the share of hidden markers. `original_name` is the name of the original motion capture file; it equals `mocap_recording` in `sync/sync_offsets.csv`, which links the two tables.
 
 ### `lift_kinematics.csv.gz`
 
