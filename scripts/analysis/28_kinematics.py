@@ -21,7 +21,6 @@ DIST = ("height", "reach")
 VARS = ANGLES + DIST
 SHIFTS = (1, 3, 6, 15, 30)
 HEIGHTS = {"low": (-np.inf, 75), "middle": (75, 125), "high": (125, np.inf)}  # hand height by mocap, cm
-VIEW3 = {"c1": "end", "c2": "diag", "c3": "diag", "c4": "side", "c5": "side"}
 
 
 def angle(a, b):
@@ -122,7 +121,7 @@ def summary(D):
                 h: float(np.median(c[(Q.ref_height >= x) & (Q.ref_height < y)])) for h, (x, y) in HEIGHTS.items()
             },
             height={h: float(np.median(a[(Q.ref_height >= x) & (Q.ref_height < y)])) for h, (x, y) in HEIGHTS.items()},
-            view={w: float(np.median(a[Q.cam.map(VIEW3) == w])) for w in ("end", "diag", "side")},
+            view={w: float(np.median(a[Q.cam.map(VIEW) == w])) for w in ("end", "diag", "side")},
             human=float(np.median(a[Q.src == "human"])),
         )
     N["height_n"] = {h: int(((Q.ref_height >= x) & (Q.ref_height < y)).sum()) for h, (x, y) in HEIGHTS.items()}
