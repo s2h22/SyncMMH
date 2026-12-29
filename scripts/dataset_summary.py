@@ -1,8 +1,9 @@
 """Counts of camera views and frames by activity, camera, and participant.
 
-python dataset_summary.py                 all annotated views and those with verified timing (tier A or B)
+python dataset_summary.py                 all annotated views and those with verified timing
 python dataset_summary.py --figure x.png  also draw the overview of the views with verified timing
 python dataset_summary.py --lifting x.png also draw the lifts and carries by box, camera, and hand height
+python dataset_summary.py --tiers AB      count only these tiers (default: A, B, and S)
 """
 
 import argparse
@@ -11,6 +12,7 @@ import pandas as pd
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 FPS = 59.94
+TIERS = "ABS"
 ORDER = ["lift", "carry", "walk", "push", "pull", "stand"]
 
 
@@ -29,6 +31,7 @@ def load():
     d["participant"] = "s" + d.participant.str[1:].str.zfill(2)
     d = d[d.participant != "s01"]  # pilot participant
     v = pd.read_csv(DATA / "views.csv").merge(pd.read_csv(DATA / "motions.csv")[["motion", "activity", "participant"]])
+    v = v[v.tier.isin(list(TIERS))]
     v["frames"] = v.end_frame - v.start_frame + 1
     return d, v
 
@@ -59,14 +62,14 @@ def figure(v, path):
             ax = fig.add_axes([0.05 + 0.5 * c, 0.475 - 0.465 * r, 0.205, 0.44])
             ax.pie(n, colors=list(col.values()), startangle=90, counterclock=False,
                    wedgeprops=dict(edgecolor="white", linewidth=0.8))
-            tx = fig.add_axes([0.275 + 0.5 * c, 0.475 - 0.465 * r, 0.22, 0.44])
+            tx = fig.add_axes([0.27 + 0.5 * c, 0.475 - 0.465 * r, 0.225, 0.44])
             tx.set(xlim=(0, 1), ylim=(0, 1))
             tx.axis("off")
             for i, k in enumerate(n.index):
                 y = 0.5 + ((len(n) - 1) / 2 - i) * 0.145
                 tx.add_patch(plt.Rectangle((0.0, y - 0.035), 0.055, 0.07, color=col[k], lw=0))
                 tx.text(0.09, y, nm(k), va="center", fontsize=8)
-                tx.text(0.70, y, f"{n[k]:,}", va="center", ha="right", fontsize=8)
+                tx.text(0.735, y, f"{n[k]:,}", va="center", ha="right", fontsize=8)
                 tx.text(0.98, y, f"{100 * n[k] / n.sum():.1f}%", va="center", ha="right", fontsize=8, color="#52514e")
             if r == 0:
                 fig.text(0.05 + 0.5 * c, 0.96, by.capitalize(), fontsize=10, weight="bold", va="center")
@@ -86,7 +89,8 @@ def lifting(path):
     m = pd.read_csv(DATA / "motions.csv")
     m = m[m.activity.isin(["lift", "carry"])]
     v = pd.read_csv(DATA / "views.csv")
-    v = v[v.motion.isin(m.motion)]
+    v = v[v.motion.isin(m.motion) & v.tier.isin(list(TIERS))]
+    m = m[m.motion.isin(v.motion)]
     kind = np.where(m.activity == "carry", "Large, carried", m.box.str.capitalize())
     A = pd.Series(kind).value_counts().reindex(["Small", "Medium", "Large", "Large, carried"])
     B = v.camera.map(lambda c: "Camera " + c[1]).value_counts().sort_index()
@@ -122,7 +126,9 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--figure")
     p.add_argument("--lifting")
+    p.add_argument("--tiers", default=TIERS)
     a = p.parse_args()
+    TIERS = a.tiers
     d, v = load()
     print(f"All views: {len(d):,}, {d.frames.sum():,} frames, {d.frames.sum() / FPS / 3600:.1f} h")
     print(f"Verified timing: {v.motion.nunique():,} motions in {v.recording.nunique():,} recordings, {len(v):,} views, {v.frames.sum():,} frames, {v.frames.sum() / FPS / 3600:.1f} h")

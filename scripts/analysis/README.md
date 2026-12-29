@@ -26,6 +26,7 @@ Run the scripts from this folder.
 | 3 | `04_calibrate.py 2 3 ... 25`, `08_lens.py`, `11_superview.py`, `12_cameras.py` | Lens model and camera positions from walking. `superview.npy` must not exist before `11`. |
 | 4 | `10_sync_group.py`, then `SPLIT=1 10_sync_group.py` | Time offsets; the second run gives lifts one camera position per box size and shelf layout |
 | 5 | `21_audio_lift.py` (V), `21b_audio_by_camera.py` (V) | Independent check from sound |
+| 5b | `43_sync_rescue.py`, `44_audio_pairs.py` (V), `45_sync_extend.py`, `46_sync_extend_check.py`, `47_sync_table.py ../../data/sync/sync_offsets.csv` | Tier S: views that failed the checks of step 4, refitted alone and confirmed by sound |
 | 6 | `14_rnle.py`, `17_nlf_od.py` (V), `19_sam3d.py` (V), `14_rnle.py` again | Joint positions at the origin and destination of every lift. The first run lists the lifts that the pose models process. |
 | 6b | `36_kp_models.py` (V), `37_lift3d.py`, `14_rnle.py` again | Image positions from OpenPose, HRNet, and ViTPose, and their 3D version from VideoPose3D. `36` reads `kinematics.parquet` of an earlier run of step 8 to choose the lifts that need 243 frames of context. |
 | 7 | `15_decisions.py`, `SAME=1 14_rnle.py`, `25_model_compare.py`, `27_joint_error.py`, `22_numbers.py`, `20_figures.py` | Case study with the revised NIOSH lifting equation, and the numbers on synchronization |

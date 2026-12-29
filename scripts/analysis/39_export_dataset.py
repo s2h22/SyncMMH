@@ -48,7 +48,8 @@ def describe(p):
 
 def group(v):
     """number the motions of one recording: views of different cameras that overlap in time are the same motion"""
-    v = v.sort_values("start_sample").reset_index(drop=True)
+    # tiers A and B first, so that their motion numbers do not depend on the views added later as tier S
+    v = v.assign(late=v.tier == "S").sort_values(["late", "start_sample"]).drop(columns="late").reset_index(drop=True)
     ids, spans = [], []
     for a, b, cam in zip(v.start_sample, v.end_sample, v.camera):
         best, share = None, 0.5
@@ -105,7 +106,7 @@ def job(a):
 if __name__ == "__main__":
     out = sys.argv[1]
     S = pd.read_csv(os.environ["SYNC"])
-    S = S[S.tier.isin(["A", "B"])]
+    S = S[S.tier.isin(["A", "B", "S"])]
     G = pd.read_parquet(W + "segments.parquet")
     G = G[G.subject != 1].rename(columns=dict(params="file_params", file="video", cam="camera"))
     S = S.rename(columns=dict(cam="camera", offset_frames="offset"))
@@ -132,6 +133,10 @@ if __name__ == "__main__":
     assert not V.duplicated(["motion", "camera"]).any()
     T = pd.concat([pd.read_pickle(W + "sync_group_all.pkl").query("act != 'lift'"), pd.read_pickle(W + "sync_group_all_split.pkl")])
     C = {m: dict(zip(q.cam, q.th)) for m, q in T.groupby("mocap")}
+    for r in pd.read_pickle(W + "sync_extended.pkl").query("tier == 'S'").itertuples():  # tier S has its own camera fit
+        C.setdefault(r.mocap, {}).pop(r.cam, None)
+        if isinstance(r.th, list):
+            C[r.mocap][r.cam] = r.th
     A = [(out, r, v.mocap_recording.iloc[0], v, C.get(v.mocap_recording.iloc[0], {})) for r, v in V.groupby("recording")]
     with ProcessPoolExecutor(int(os.environ.get("NP", 10))) as p:
         R = list(p.map(job, A, chunksize=4))
@@ -140,8 +145,9 @@ if __name__ == "__main__":
     one = V.drop_duplicates("motion")
     D = pd.DataFrame([describe(p) for p in one.described], index=one.motion, columns=["box", "direction", "shelves", "layout"])
     g = V.groupby("motion")
+    core = V[V.tier != "S"].groupby("motion")  # times of a motion come from tiers A and B where it has such views
     M = pd.DataFrame(dict(recording=g.recording.first(), participant="s" + g.subject.first().map("{:02d}".format), activity=g.kind.first()))
-    M = M.join(D).assign(start_sample=g.start_sample.median().round(1), end_sample=g.end_sample.median().round(1))
+    M = M.join(D).assign(start_sample=core.start_sample.median().combine_first(g.start_sample.median()).round(1), end_sample=core.end_sample.median().combine_first(g.end_sample.median()).round(1))
     M["duration_s"] = ((M.end_sample - M.start_sample) / 60).round(2)
     lift = M.activity.isin(["lift", "carry"])
     M = M.join(H[H.index.isin(M.index[lift])])

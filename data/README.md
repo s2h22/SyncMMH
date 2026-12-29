@@ -95,10 +95,10 @@ Each method has `trunk_deg`, `shoulder_deg`, `elbow_deg`, `knee_deg`, `height_cm
 
 | Column | Meaning |
 |---|---|
-| `tier` | `A`, `B`, or `not verified` ([criteria](../README.md#synchronization)) |
+| `tier` | `A`, `B`, `S`, or `not verified` ([criteria](../README.md#synchronization)) |
 | `reprojection_error_px` | Median distance between projected motion capture joints and video keypoints |
-| `held_out_difference_frames` | Offset difference between the segments used for alignment and the segments left out (empty for walking) |
-| `arm_leg_difference_frames` | Offset difference when only the arms or only the legs are used |
+| `held_out_difference_frames` | Offset difference between the segments used for alignment and the segments left out (empty for walking and tier S) |
+| `arm_leg_difference_frames` | Offset difference when only the arms or only the legs are used (empty for tier S) |
 
 ## Pose of five further models (`pose_3d/`)
 
