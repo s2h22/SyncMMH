@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+
+# Data (large/local files, downloaded separately -- see README)
+data/*
+!data/metadata.txt
+!data/sync/
+!data/pose_3d/
+
+# Scripts (only the released ones)
+scripts/*
+!scripts/dataset_summary.py
+!scripts/analysis/
+
+# Full-quality multiview mp4s (GIFs in visualization/ are the tracked previews)
+visualization/*.mp4
+
+# Per-activity mocap-only and multiview-only previews -- combined.gif is the only preview
+# tracked per activity going forward
+visualization/*_mocap.gif
+visualization/*_multiview.gif
+
+# Paper draft (not part of the public code/data release)
+*.pdf
