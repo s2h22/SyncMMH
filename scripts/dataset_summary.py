@@ -14,43 +14,38 @@ ORDER = ["lift", "carry", "walk", "push", "pull", "stand"]
 
 
 def load():
+    """all annotated views from metadata.txt, and the views with verified timing from views.csv (corrected labels)"""
     rows, head = [], None
     for line in open(DATA / "metadata.txt"):
         line = line.strip()
         if "_" in line:
             activity, rest = line.split("_")
-            head = [activity, *rest.split("-")]
+            head = [activity, *rest.split("-")[:2]]
         elif line:
             start, end = map(int, line.split("/"))
             rows.append([*head, end - start + 1])
-    d = pd.DataFrame(rows, columns=["activity", "camera", "subject", "task_parameters", "video", "frames"])
-    d["subject"] = d.subject.str[1:].astype(int)
-    d = d[d.subject != 1].reset_index(drop=True)  # pilot participant
-    s = pd.read_csv(DATA / "sync" / "sync_offsets.csv").rename(columns={"cam": "camera"})
-    key = ["activity", "camera", "subject", "task_parameters", "video"]
-    carry = d.activity == "carry"
-    d.loc[carry, "activity"] = "lift"  # one recording type in sync_offsets.csv
-    d = d.merge(s[key + ["tier"]], on=key, how="left", validate="many_to_one")
-    d["verified"] = d.tier.isin(["A", "B"])
-    d.loc[carry.to_numpy(), "activity"] = "carry"
-    return d
+    d = pd.DataFrame(rows, columns=["activity", "camera", "participant", "frames"])
+    d["participant"] = "s" + d.participant.str[1:].str.zfill(2)
+    d = d[d.participant != "s01"]  # pilot participant
+    v = pd.read_csv(DATA / "views.csv").merge(pd.read_csv(DATA / "motions.csv")[["motion", "activity", "participant"]])
+    v["frames"] = v.end_frame - v.start_frame + 1
+    return d, v
 
 
-def table(d, by):
+def table(d, v, by):
     t = pd.DataFrame({"views": d.groupby(by).size(), "frames": d.groupby(by).frames.sum()})
-    v = d[d.verified].groupby(by)
-    t["verified_views"], t["verified_frames"] = v.size(), v.frames.sum()
+    g = v.groupby(by)
+    t["verified_motions"], t["verified_views"], t["verified_frames"] = g.motion.nunique(), g.size(), g.frames.sum()
     return t.fillna(0).astype(int)
 
 
-def figure(d, path):
+def figure(v, path):
     import matplotlib
 
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
     plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"]})
-    v = d[d.verified]
     act = dict(zip(ORDER, ["#2a78d6", "#1baf7a", "#eda100", "#4a3aa7", "#e34948", "#7a7974"]))
     cam = dict(zip(["c1", "c2", "c3", "c4", "c5"], ["#0d366b", "#1c5cab", "#3987e5", "#86b6ef", "#cde2fb"]))
     fig = plt.figure(figsize=(7.2, 3.35))
@@ -82,10 +77,9 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--figure")
     a = p.parse_args()
-    d = load()
-    v = d[d.verified]
+    d, v = load()
     print(f"All views: {len(d):,}, {d.frames.sum():,} frames, {d.frames.sum() / FPS / 3600:.1f} h")
-    print(f"Verified timing: {len(v):,}, {v.frames.sum():,} frames, {v.frames.sum() / FPS / 3600:.1f} h")
-    print("\n", table(d, "activity").reindex(ORDER), "\n\n", table(d, "camera"), "\n\n", table(d, "subject"))
+    print(f"Verified timing: {v.motion.nunique():,} motions in {v.recording.nunique():,} recordings, {len(v):,} views, {v.frames.sum():,} frames, {v.frames.sum() / FPS / 3600:.1f} h")
+    print("\n", table(d, v, "activity").reindex(ORDER), "\n\n", table(d, v, "camera"), "\n\n", table(d, v, "participant"))
     if a.figure:
-        figure(d, a.figure)
+        figure(v, a.figure)

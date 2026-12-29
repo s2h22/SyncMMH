@@ -44,7 +44,18 @@ Views with verified timing (tiers A and B). Every camera that recorded a motion 
 
 ## Get the dataset
 
-The recordings are attached to the [latest release](https://github.com/s2h22/SyncMMH/releases/latest), one zip file per participant (1.5 GB in total). Unzip them in `data/`. One recording is included as a sample, so the code below runs right after cloning.
+The files are attached to the [latest release](https://github.com/s2h22/SyncMMH/releases/latest). Every file pairs the pose of one model with the synchronized motion capture.
+
+| File | Pose model | Covers | Size |
+|---|---|---|---|
+| `s02.zip` to `s25.zip` | BlazePose | All 7,014 motions, whole recordings, with all 37 markers | 1.6 GB in total |
+| [`pose_nlf.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_nlf.zip) | Neural Localizer Fields | Start and end of lifts and carries | 47 MB |
+| [`pose_sam3d_body.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_sam3d_body.zip) | SAM 3D Body | Start and end of lifts and carries | 70 MB |
+| [`pose_openpose.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_openpose.zip) | OpenPose | Start and end of lifts and carries | 50 MB |
+| [`pose_hrnet.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_hrnet.zip) | HRNet | Start and end of lifts and carries | 50 MB |
+| [`pose_vitpose.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_vitpose.zip) | ViTPose | Start and end of lifts and carries | 50 MB |
+
+Unzip them in `data/`. Each model can be used on its own. One recording is included as a sample, so the code below runs right after cloning.
 
 ```
 data/
@@ -52,7 +63,8 @@ data/
 ├── views.csv              one row per motion and camera: video frames, time offset, tier
 ├── recordings.csv         one row per motion capture recording
 ├── sample/s03_push_01.npz
-└── recordings/s02/s02_lift_01.npz, ...   (from the release)
+├── recordings/s02/s02_lift_01.npz, ...       BlazePose and motion capture (from the release)
+└── recordings/s02/s02_lift_01_nlf.npz, ...   the same for one further model (from the release)
 ```
 
 ```python
@@ -82,6 +94,38 @@ m = low_lifts.iloc[0]               # joints of this lift: joints[int(m.start_sa
 | `marker_names`, `joint_names`, `keypoint_names` | Names of the 37 markers, 16 joints, and 22 BlazePose keypoints |
 
 Video frames without a pose are left out, so check `c1_frame` for gaps.
+
+### Files of the further models (`_nlf.npz`, `_sam3d_body.npz`, `_openpose.npz`, `_hrnet.npz`, `_vitpose.npz`)
+
+| Array | Meaning |
+|---|---|
+| `c1_joints` | `(n_frames, n_joints, 3)`: pose of the model in meters, in camera axes |
+| `c1_mocap` | `(n_frames, 16, 3)`: motion capture joints at the same instants, in meters, in the axes of the laboratory |
+| `c1_frame`, `c1_mocap_sample` | Video frame index and motion capture sample of every row |
+| `c1_up` | Vertical direction in camera axes |
+| `c1_keypoints`, `c1_keypoints_mocap`, `c1_keypoints_frame`, `c1_keypoints_mocap_sample` | OpenPose, HRNet, and ViTPose only: image positions and score of the model, with their own motion capture and time |
+| `joint_names`, `mocap_joint_names`, `keypoint_names` | Names of the joints |
+
+```python
+import numpy as np
+z = np.load("data/recordings/s02/s02_lift_01_nlf.npz")
+pose, mocap = z["c1_joints"], z["c1_mocap"]      # row i of both is the same instant
+```
+
+### Completeness of the motion capture
+
+Boxes and shelves hide markers, mostly in lifting. Hidden joints are `NaN` and are not filled, so select the joints you need. Share of the samples within the motions in which a joint is present:
+
+| Joint | Lift and carry | Walk | Push | Pull | Stand |
+|---|---|---|---|---|---|
+| Wrists | 81% | 99% | 91% | 89% | 98% |
+| Elbows | 79% | 98% | 96% | 95% | 98% |
+| Left shoulder | 52% | 100% | 97% | 99% | 100% |
+| Right shoulder | 97% | 100% | 100% | 99% | 100% |
+| Hips | 28% | 97% | 67% | 80% | 85% |
+| Knees, ankles, heels, toes | 95% | 100% | 98% | 99% | 98% |
+
+For pairs, the lower of the two sides is given.
 
 **Motion table (`motions.csv`)**
 
@@ -137,6 +181,7 @@ As a check that does not use pose at all, the time between cameras was also meas
 - Cameras were moved between some box sizes and shelf layouts. Use a separate camera position for each combination.
 - Fourteen videos have a wrong label in `data/metadata.txt` and in the pose files: twelve close-up walking trials of `s25`, camera 1, are labeled as regular view (`rv`), and one push and one pull of `s15`, camera 2, are swapped. `data/sync/label_corrections.csv` lists the correct labels, which `motions.csv` and `views.csv` already use. The original identifiers are unchanged so that the files still match each other.
 - The released BlazePose output covers about 79% of the annotated frames.
+- For eight lifts of camera 1, the start or end frame in `metadata.txt` and in the BlazePose text files differs from `views.csv` by 1 to 8 frames. The analysis used the frames in `views.csv`.
 
 ## Data Download
 
@@ -144,11 +189,12 @@ Most users only need the [recordings with verified timing](#get-the-dataset). Th
 
 | Component | Size | Format | Host | Remark |
 |---|---|---|---|---|
-| Recordings with verified timing | 1.5 GB | `.npz` | [Latest release](https://github.com/s2h22/SyncMMH/releases/latest) | Motion capture and BlazePose on one time axis |
+| Recordings with verified timing | 1.6 GB | `.npz` | [Latest release](https://github.com/s2h22/SyncMMH/releases/latest) | BlazePose and motion capture on one time axis, one file per participant |
+| Further pose models with motion capture | 267 MB | `.npz` | [Latest release](https://github.com/s2h22/SyncMMH/releases/latest) | One file per model |
 | Original motion capture | 304 GB | `.trc` + Cortex-associated files | Available upon request — contact the author ([apps.ehee@gmail.com](mailto:apps.ehee@gmail.com)) | `.trc` (coordinate data) plus Cortex auxiliary files (`.add`, `.cap`, `.trb`) and mocap camera video (`.avi`) |
-| Pose (all cameras) | 1.80 GB (zipped) | `.txt` | [Google Drive](https://drive.google.com/file/d/1kFead_cqOQhWXmUuxC7emiEo0Fn1GDDw/view?usp=sharing) | 4 files after unzipping: `raw_poses_3d_normalized.txt` (1.76 GB), `raw_poses_3d_world.txt` (1.85 GB), `pre_processed_poses_3d_normalized.txt` (1.82 GB), `pre_processed_poses_3d_world.txt` (1.91 GB) |
-| Pose at lift start and end from five further models | 151 MB | `.npz` | Included in this repo (`data/pose_3d/`) | Lifts with verified timing only; see [below](#further-pose-models-npz) |
-| Metadata | 498 KB | `.txt` | Included in this repo (`data/metadata.txt`) | |
+| Pose (all cameras) | 1.85 GB (zipped) | `.txt` | [`pose_data.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_data.zip) | 4 files after unzipping: `raw_poses_3d_normalized.txt` (1.83 GB), `raw_poses_3d_world.txt` (1.92 GB), `pre_processed_poses_3d_normalized.txt` (1.77 GB), `pre_processed_poses_3d_world.txt` (1.86 GB) |
+| Pose at lift start and end from five further models | 158 MB | `.npz` | Included in this repo (`data/pose_3d/`) | Lifts with verified timing only; see [below](#further-pose-models-npz) |
+| Metadata | 510 KB | `.txt` | Included in this repo (`data/metadata.txt`) | |
 
 ## Experimental Setup
 
@@ -252,7 +298,7 @@ Motion capture was recorded at 60 Hz. Use `data/sync/sync_offsets.csv` to align 
 
 ### 2. Vision-Based 3D Pose (`.txt`)
 
-BlazePose 3D keypoint data, covering all 5 camera views (1.80 GB zipped). Download from [Google Drive](https://drive.google.com/file/d/1kFead_cqOQhWXmUuxC7emiEo0Fn1GDDw/view?usp=sharing).
+BlazePose 3D keypoint data of all annotated views, covering all 5 cameras (1.85 GB zipped). Download [`pose_data.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_data.zip).
 
 After downloading, unzip directly into `data/` so the structure looks like:
 
@@ -270,7 +316,7 @@ data/
 - **Shape after loading**: `(n_frames, 22, 3)`
 - **Coordinate system**: Origin at hip midpoint; X = mediolateral, Y = vertical, Z = anterior-posterior (m for `_world`, image-space for `_normalized` — see below)
 - **`raw_` vs `pre_processed_`**: `raw_` is the direct BlazePose output; `pre_processed_` has a zero-phase 5th-order Butterworth low-pass filter applied at 3 Hz
-- **File structure**: each file is a sequence of blocks — a header line `<camera>-<subject>-<task parameters>-<filename>.MP4;<activity class>` (`activity class`: `0`=push, `1`=pull, `3`=stand, `4`=walk, `5`=lift, `6`=carry; blocks of class `2` are not part of the dataset and can be skipped — note this header line omits the `push_`/`lift_`/etc. activity prefix that `data/metadata.txt` identifiers have; the numeric class is the only activity marker here) followed by one line per tracked frame, `<frame_index>;<66 comma-separated values>` (66 = 22 keypoints × 3 X/Y/Z coordinates, see below). A blank line separates blocks; lifting/carrying recordings contain multiple blocks per file (one per trial), matching the multi-trial identifiers described in [File Naming Convention](#file-naming-convention)
+- **File structure**: each file is a sequence of blocks — a header line `<camera>-<subject>-<task parameters>-<filename>.MP4;<activity class>` (`activity class`: `0`=push, `1`=pull, `3`=stand, `4`=walk, `5`=lift, `6`=carry — note this header line omits the `push_`/`lift_`/etc. activity prefix that `data/metadata.txt` identifiers have; the numeric class is the only activity marker here) followed by one line per tracked frame, `<frame_index>;<66 comma-separated values>` (66 = 22 keypoints × 3 X/Y/Z coordinates, see below). A blank line separates blocks; lifting/carrying recordings contain multiple blocks per file (one per trial), matching the multi-trial identifiers described in [File Naming Convention](#file-naming-convention)
 
 <p align="center">
   <img src="figures/blazepose_keypoints.png" width="240" alt="The 22 BlazePose keypoints">
@@ -372,7 +418,7 @@ A paper describing the dataset and how far video-based pose can be trusted in li
 
 ## License
 
-This dataset is released under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) license, except for the pose in `data/pose_3d/`:
+This dataset is released under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) license, except for the pose in `data/pose_3d/` and in the `pose_*.zip` files of the same models in the release:
 
 - `data/pose_3d/sam3d_body/` was made with SAM Materials and is shared under the [SAM License](data/pose_3d/sam3d_body/LICENSE).
 - `data/pose_3d/openpose/`, `hrnet/`, and `vitpose/`: OpenPose is licensed for noncommercial research use, and VideoPose3D, which produced `joints` in all three folders, under CC BY-NC 4.0. Use these files for noncommercial purposes only.
