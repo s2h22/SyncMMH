@@ -27,6 +27,7 @@ Frame and sample numbers start at 0, except in `metadata.txt` (from 1).
 | `c1_mocap_sample` | The motion capture sample (fractional, from 0) at the instant of that frame |
 | `c1_world`, `c1_image` | `(n_frames, 22, 3)`: unfiltered BlazePose result, in meters with the origin at the hips, and in image coordinates from 0 to 1 |
 | `c1_camera` | Camera parameters for `project` in `scripts/analysis/synclib.py` (not available for walking) |
+| `c1_vitpose_frame`, `c1_vitpose_mocap_sample`, `c1_vitpose_image` | Only for views aligned with ViTPose: frame, motion capture sample, and `(n_frames, 17, 3)` image coordinates from 0 to 1 with the score, on every second frame (every sixth in lifts). Names are in `vitpose_keypoint_names` |
 | `marker_names`, `joint_names`, `keypoint_names` | Names of the 37 markers, 16 joints, and 22 BlazePose keypoints |
 
 Video frames without a pose are left out, so check `c1_frame` for gaps.
@@ -73,7 +74,7 @@ Share of the samples within the motions in which a joint is present (the lower o
 
 ### `views.csv`
 
-Video, start and end frame, tier, `offset_frames`, and `rate` for every motion and camera.
+Video, start and end frame, tier, `offset_frames`, and `rate` for every motion and camera. `aligned_with` names the image keypoints used for the alignment: `BlazePose`, or `ViTPose` for part of tier S, where BlazePose is often poor.
 
 ### `recordings.csv`
 
@@ -96,6 +97,7 @@ Each method has `trunk_deg`, `shoulder_deg`, `elbow_deg`, `knee_deg`, `height_cm
 | Column | Meaning |
 |---|---|
 | `tier` | `A`, `B`, `S`, or `not verified` ([criteria](../README.md#synchronization)) |
+| `aligned_with` | Image keypoints used for the alignment: `BlazePose`, or `ViTPose` for part of tier S |
 | `reprojection_error_px` | Median distance between projected motion capture joints and video keypoints |
 | `held_out_difference_frames` | Offset difference between the segments used for alignment and the segments left out (empty for walking and tier S) |
 | `arm_leg_difference_frames` | Offset difference when only the arms or only the legs are used (empty for tier S) |

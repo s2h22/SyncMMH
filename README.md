@@ -7,7 +7,7 @@ Synchronized motion capture and video-based pose for manual material handling.
 | | |
 |---|---|
 | Motions | 7,014 (6,059 lifts and carries) in 1,157 recordings |
-| Camera views | 26,015 (19.0 hours) |
+| Camera views | 28,330 (20.4 hours) |
 | Pose models | BlazePose, OpenPose, HRNet, ViTPose, Neural Localizer Fields (NLF), SAM 3D Body |
 | Timing difference on held-out lift segments | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
@@ -117,15 +117,17 @@ Each offset was estimated from the movement of the participant: the motion captu
 
 Walking uses the reprojection error and an arm and leg difference of 1 frame (A) or 3 frames (B).
 
-Tier S (added in v1.1) holds views that failed these checks but were confirmed by a second method. Sound gives the time between the cameras of a recording, so a verified camera predicts the offset of every other camera. A view is in tier S when a camera position fitted to that recording alone gives a reprojection error below 10 px and an offset within 3 frames of this prediction. With the prediction shifted by 8 frames on purpose, 4% as many views passed. The paper analyzes tiers A and B; `tier` in `views.csv` selects them.
+Tier S (added after v1.0) holds views that failed these checks but were confirmed by a second method. Sound gives the time between the cameras of a recording, so a verified camera predicts the offset of every other camera. A view is in tier S when a camera position fitted to that recording alone gives a reprojection error below 10 px and an offset within 3 frames of this prediction. Where BlazePose was too poor for this fit (a small or partly hidden person), ViTPose keypoints were used, and the checks of tier B had to pass as well. With the prediction shifted by 8 frames on purpose, 2 to 4% as many views passed.
+
+In about half of the views aligned with ViTPose (`aligned_with` in `views.csv`), BlazePose is more than 20 px from the motion capture, so their files also hold the ViTPose keypoints. The paper analyzes tiers A and B; `tier` in `views.csv` selects them.
 
 | Activity | Tier A | Tier B | Tier S | Share of all videos accepted |
 |---|---|---|---|---|
-| Lift and carry | 646 | 78 | 25 | 84% |
-| Push | 450 | 119 | 77 | 77% |
-| Pull | 431 | 122 | 80 | 78% |
+| Lift and carry | 646 | 78 | 87 | 91% |
+| Push | 450 | 119 | 115 | 82% |
+| Pull | 431 | 122 | 111 | 82% |
 | Walk | 1,754 | 494 | 17 | 85% |
-| Stand | 47 | 65 | 65 | 46% |
+| Stand | 47 | 65 | 73 | 48% |
 
 For lifts in tiers A and B, the time between cameras measured from sound differed from the offsets by a median of 1.1 frames (872 camera pairs).
 

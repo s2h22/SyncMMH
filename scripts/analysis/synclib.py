@@ -224,7 +224,7 @@ def fit(clips, off, th=None, intr=None, js=None, free_intr=True, iters=1):
         r = []
         for P, u in zip(data(o), U):
             e = project(np.nan_to_num(P), t) - u
-            e[~np.isfinite(P).all(1)] = 0
+            e[~np.isfinite(P).all(1) | ~np.isfinite(u).all(1)] = 0  # joint hidden in the motion capture or not found in the image
             r.append(e.ravel())
         return np.concatenate(r) / 8
 

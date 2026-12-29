@@ -32,6 +32,10 @@ KEYPOINTS = [
     )
     for s in ("left", "right")
 ]
+COCO = (
+    "nose left_eye right_eye left_ear right_ear left_shoulder right_shoulder left_elbow right_elbow left_wrist right_wrist "
+    "left_hip right_hip left_knee right_knee left_ankle right_ankle"
+).split()
 SIZE = dict(s="small", m="medium", l="large")
 DIRECTION = dict(r2l="right to left", l2r="left to right")
 
@@ -94,6 +98,20 @@ def job(a):
         d[cam + "_image"] = np.round(u, 5).astype(np.float32)
         if cam in cams:
             d[cam + "_camera"] = np.array(cams[cam])
+        if (q.aligned_with == "ViTPose").any():  # BlazePose was too poor to align this view: add the keypoints that were used
+            P = []
+            for r in q.drop_duplicates("video").itertuples():
+                with np.load(f"{W}kp_sync/{cam}_s{r.subject}_{r.video}.npz") as z:
+                    f, u = z["frame"], z["kp"] / [1920, 1080, 1]
+                k = np.zeros(len(f), bool)
+                for x in q[q.video == r.video].itertuples():
+                    k |= (f >= x.start - 1) & (f <= x.end - 1)
+                P.append((f[k], r.offset + r.rate * f[k], u[k]))
+            f, t, u = (np.concatenate(x) for x in zip(*P))
+            d[cam + "_vitpose_frame"] = f.astype(np.int32)
+            d[cam + "_vitpose_mocap_sample"] = np.round(t, 3)
+            d[cam + "_vitpose_image"] = np.round(u, 5).astype(np.float32)
+            d["vitpose_keypoint_names"] = np.array(COCO)
     os.makedirs(f"{out}/recordings/{rec[:3]}", exist_ok=True)
     np.savez_compressed(f"{out}/recordings/{rec[:3]}/{rec}.npz", **d)
     h = []
@@ -114,6 +132,7 @@ if __name__ == "__main__":
     assert (V.file_params.str[:2] == V.task_parameters.str[:2])[V.activity != "stand"].all()
     fix = pd.read_csv(os.path.join(os.path.dirname(os.environ["SYNC"]), "label_corrections.csv"))
     fix = {k: (a, p) for k, a, p in zip(fix.identifier, fix.corrected_activity, fix.corrected_task_parameters)}
+    V.loc[V.activity == "stand", "task_parameters"] = "na"  # standing has no parameters; one video carries a walking label
     carry = (V.activity == "lift") & (V.task_parameters.str[4] == "d")
     V["kind"] = np.where(carry, "carry", V.activity)
     key = V.kind + "_" + V.camera + "-s" + V.subject.astype(str) + "-" + V.task_parameters + "-" + V.video
@@ -156,7 +175,7 @@ if __name__ == "__main__":
     e = V.drop(columns="task_parameters").rename(columns=dict(described="task_parameters", start="start_frame", end="end_frame", offset="offset_frames"))
     e[["start_frame", "end_frame"]] -= 1
     e.sort_values(["motion", "camera"])[
-        ["motion", "recording", "camera", "tier", "video", "task_parameters", "start_frame", "end_frame", "offset_frames", "rate"]
+        ["motion", "recording", "camera", "tier", "video", "task_parameters", "start_frame", "end_frame", "offset_frames", "rate", "aligned_with"]
     ].to_csv(out + "/views.csv", index=False)
     g = V.groupby("recording")
     pd.DataFrame(dict(
