@@ -8,6 +8,7 @@ import json
 import numpy as np
 import pandas as pd
 import pingouin as pg
+from scipy.stats import ttest_rel
 from decisions import table, common, flips, RW
 from synclib import W
 
@@ -96,9 +97,29 @@ def kinematic_tests():
     return out
 
 
+def against_fixed(q, pool):
+    """every method against one weight limit for all lifts (median of the other participants), paired over participants"""
+    y = lambda e: np.arcsin(np.sqrt(pd.Series(flips(q, e)[0], index=q.index).groupby(q.s).mean()))
+    base = y(q.s.map({s: pool.rw[pool.s != s].median() for s in q.s.unique()}).values)
+    M = [m + x for m in ONE for x in ("", "S")] + list(MULTI.values())
+    T = {m: ttest_rel(y(RW(q, m)), base) for m in M}
+    out = {}
+    for G in (list(ONE), [m + "S" for m in ONE], list(MULTI.values())):
+        for m, p in zip(G, pg.multicomp([T[m].pvalue for m in G], method="holm")[1]):
+            out[m] = dict(t=float(T[m].statistic), p=float(p))
+    return out
+
+
 def decision_tests():
     D = table(verbose=False)
     _, q = common(D)
+    ref = D[D.valid]
+    extra = dict(fixed=against_fixed(q, ref), fixed_within=against_fixed(q[q.rw > 0], ref[ref.rw > 0]))
+    w = q[q.rw > 0]
+    W_ = [pd.Series(flips(w, RW(w, m))[0], index=w.index).groupby(w.s).mean().rename("e").reset_index().assign(method=m) for m in ONE + tuple(MULTI.values())]
+    W_ = pd.concat(W_, ignore_index=True)
+    W_["y"] = np.arcsin(np.sqrt(W_.e))
+    extra["within"] = cross(W_)
     rate = lambda m: pd.Series(flips(q, RW(q, m))[0], index=q.index).groupby(q.s).mean()
     f = lambda x: np.arcsin(np.sqrt(x))
     T = pd.concat(
@@ -113,6 +134,7 @@ def decision_tests():
     S = pd.concat(S, ignore_index=True)
     S["y"] = f(S.e)
     return dict(
+        **extra,
         n=int(T.s.nunique()),
         mean=T.groupby("method").e.mean().to_dict(),
         cameras=cross(T),
@@ -145,4 +167,7 @@ if __name__ == "__main__":
             for m, P in R["posthoc"].items():
                 print("    ", m, short(P))
     d = N["dec"]
+    print("\nagainst one fixed limit: all", {m: (round(x["t"], 1), f"{x['p']:.2g}") for m, x in d["fixed"].items()})
+    print("within the limits", {m: (round(x["t"], 1), f"{x['p']:.2g}") for m, x in d["fixed_within"].items()})
+    print("within the limits", show(d["within"]["anova"]), short(d["within"]["cameras"]), short(d["within"]["models"]["one"]))
     print("\nstature", show(d["stature"]["anova"]), {m: short(P) for m, P in d["stature"]["posthoc"].items()})

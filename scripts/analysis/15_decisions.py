@@ -151,4 +151,32 @@ OUT["rob_n"] = dict(
     view=g.value_counts().to_dict(),
 )
 print(OUT["rob_n"])
+# ---- reference points and subsets for judging the changed decisions
+Q0 = D[D.valid]
+
+
+def fixed(q, pool):
+    """one weight limit for every lift, without any video: median of the reference in the other participants"""
+    return q.s.map({s: pool.rw[pool.s != s].median() for s in q.s.unique()}).values
+
+
+inside = q[q.rw > 0]  # lifts within the limits of the equation
+for name, x, pool in (("common", q, Q0), ("within", inside, Q0[Q0.rw > 0])):
+    OUT[name + "_n"] = len(x)
+    OUT[name + "_p"] = int(x.s.nunique())
+    for m in ("fixed", *av):
+        if name == "common" and m != "fixed":
+            continue
+        f, mi, fa = flips(x, fixed(x, pool) if m == "fixed" else RW(x, m))
+        OUT[f"{name}_{m}"] = dict(
+            flip=f.mean(), ci=boot(f, x.s.values).tolist(), missed=mi.mean(), false_alarm=fa.mean()
+        )
+        print(f"{name} {m:6s} n {len(x)} changed {f.mean():.3f} missed {mi.mean():.3f} false {fa.mean():.3f}")
+OUT["common_out"] = float((q.rw == 0).mean())
+OUT["common_risk"] = float((q.rw.values[:, None] < LOADS).mean())
+V = D[D.valid & np.logical_and.reduce([ok(D, m) for m in av if not m.startswith("bp") and m != "mv"])]
+OUT["no_bp"] = dict(n=len(V), p=int(V.s.nunique()), **{m: flips(V, RW(V, m))[0].mean() for m in av if not m.startswith("bp") and m != "mv"})
+OUT["ref_asym"] = {m: flips(q, RW(q, m, "HV"))[0].mean() for m in av}  # asymmetry angle from motion capture
+OUT["cams"] = q.mvn_o.describe().to_dict() if "mvn_o" in q else {}
+print({k: OUT[k] for k in ("common_out", "common_risk", "no_bp", "ref_asym", "cams")})
 json.dump(OUT, open(W + "decisions.json", "w"), indent=1, default=float)

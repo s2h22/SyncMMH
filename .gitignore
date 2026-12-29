@@ -17,6 +17,7 @@ data/*
 !data/motions.csv
 !data/views.csv
 !data/recordings.csv
+!data/lift_kinematics.csv.gz
 !data/sample/
 !data/sync/
 !data/pose_3d/

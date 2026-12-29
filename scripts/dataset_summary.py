@@ -2,6 +2,7 @@
 
 python dataset_summary.py                 all annotated views and those with verified timing (tier A or B)
 python dataset_summary.py --figure x.png  also draw the overview of the views with verified timing
+python dataset_summary.py --lifting x.png also draw the lifts and carries by box, camera, and hand height
 """
 
 import argparse
@@ -73,9 +74,54 @@ def figure(v, path):
     fig.savefig(path, dpi=400, facecolor="white")
 
 
+def lifting(path):
+    """lifts and carries with verified timing: by box, by camera, and by height of the hands at start and end"""
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import numpy as np
+
+    plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"], "font.size": 8})
+    m = pd.read_csv(DATA / "motions.csv")
+    m = m[m.activity.isin(["lift", "carry"])]
+    v = pd.read_csv(DATA / "views.csv")
+    v = v[v.motion.isin(m.motion)]
+    kind = np.where(m.activity == "carry", "Large, carried", m.box.str.capitalize())
+    A = pd.Series(kind).value_counts().reindex(["Small", "Medium", "Large", "Large, carried"])
+    B = v.camera.map(lambda c: "Camera " + c[1]).value_counts().sort_index()
+    fig = plt.figure(figsize=(7.2, 2.0))
+    for x0, n, col, name in (
+        (0.012, A, ["#9ec5f4", "#3987e5", "#0d366b", "#1baf7a"], f"Lifts by box (n = {A.sum():,})"),
+        (0.345, B, ["#0d366b", "#1c5cab", "#3987e5", "#86b6ef", "#cde2fb"], f"Camera views (n = {B.sum():,})"),
+    ):
+        ax = fig.add_axes([x0, 0.1, 0.135, 0.68])
+        ax.pie(n, colors=col, startangle=90, counterclock=False, radius=1.2, wedgeprops=dict(edgecolor="white", linewidth=0.8))
+        tx = fig.add_axes([x0 + 0.155, 0.04, 0.16, 0.8])
+        tx.set(xlim=(0, 1), ylim=(0, 1))
+        tx.axis("off")
+        for i, k in enumerate(n.index):
+            y = 0.5 + ((len(n) - 1) / 2 - i) * 0.17
+            tx.add_patch(plt.Rectangle((0, y - 0.045), 0.07, 0.09, color=col[i], lw=0))
+            tx.text(0.11, y, f"{k}\n{n.iloc[i]:,} ({100 * n.iloc[i] / n.sum():.0f}%)", va="center", fontsize=7.2, linespacing=1.05)
+        fig.text(x0 + 0.02, 0.94, name, fontsize=8.5, va="center")
+        fig.text(x0 - 0.007, 0.94, "a" if x0 < 0.1 else "b", fontsize=10, weight="bold", va="center")
+    ax = fig.add_axes([0.735, 0.2, 0.245, 0.63])
+    e = np.arange(20, 221, 20)
+    ax.hist([m.start_hand_height_cm.dropna(), m.end_hand_height_cm.dropna()], bins=e, color=["#1c5cab", "#f0a04b"], label=["Start", "End"], rwidth=0.86)
+    ax.set(xlabel="Hand height (cm)", ylabel="Lifts", xticks=range(20, 221, 40), xlim=(20, 220))
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(frameon=False, fontsize=7.5, loc="upper left", bbox_to_anchor=(0.0, 1.03), ncol=2, handlelength=1, columnspacing=1)
+    ax.set_ylim(0, ax.get_ylim()[1] * 1.15)
+    fig.text(0.705, 0.94, "Hand height from motion capture", fontsize=8.5, va="center")
+    fig.text(0.678, 0.94, "c", fontsize=10, weight="bold", va="center")
+    fig.savefig(path, dpi=600, facecolor="white")
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--figure")
+    p.add_argument("--lifting")
     a = p.parse_args()
     d, v = load()
     print(f"All views: {len(d):,}, {d.frames.sum():,} frames, {d.frames.sum() / FPS / 3600:.1f} h")
@@ -83,3 +129,5 @@ if __name__ == "__main__":
     print("\n", table(d, v, "activity").reindex(ORDER), "\n\n", table(d, v, "camera"), "\n\n", table(d, v, "participant"))
     if a.figure:
         figure(v, a.figure)
+    if a.lifting:
+        lifting(a.lifting)

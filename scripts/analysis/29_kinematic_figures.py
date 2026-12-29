@@ -102,12 +102,15 @@ def bones(a, P, **k):
         a.plot(*zip(P[i], P[j]), solid_capstyle="round", **k)
 
 
-def posture(a, G, near, color, lw=1.3, ms=3.6):
+def posture(a, G, near, color, lw=1.3, ms=3.6, far_joints=False):
     """one skeleton: the side of the body near the viewer (0 = even joints, 1 = odd) with joints, the far side in a light tint"""
     light = tuple(1 - 0.38 * (1 - v) for v in mpl.colors.to_rgb(color))
     for i, j in BONES:
         far = i % 2 != near or j % 2 != near
         a.plot(*G[[i, j]].T, color=light if far else color, lw=lw, solid_capstyle="round", zorder=3 if far else 4)
+    if far_joints:
+        J = sorted({v for b in BONES for v in b if v % 2 != near})
+        a.plot(*G[J].T, "o", color="white", mec=light, mew=0.8 * lw, ms=0.85 * ms, zorder=3.5)
     J = sorted({v for b in BONES for v in b if v % 2 == near})
     a.plot(*G[J].T, "o", color="white", mec=color, mew=0.8 * lw, ms=ms, zorder=5)
 
@@ -478,11 +481,14 @@ def decisions():
             x.barh(y, A, 0.72, color=COLOR[m], lw=0)
             x.barh(y, B, 0.72, left=A, color="white", edgecolor=COLOR[m], hatch="//////", lw=0.8)
             x.plot([100 * c for c in q["ci"]], [y, y], color=INK, lw=1)
-            x.text(max(100 * q["ci"][1], A + B) + 0.6, y, f"{100 * q['flip']:.1f}", va="center")
+            x.text(max(100 * q["ci"][1], A + B) + 0.6, y, f"{100 * q['flip']:.1f}", va="center", bbox=dict(fc="white", ec="none", pad=0.8))
             ticks.append((y, n))
             y += 1
         x.text(29.8, y - 2, NAME[m], ha="right", va="center", color=INK, fontweight="bold")
         y += 0.6
+    z = 100 * J["common_fixed"]["flip"]
+    x.axvline(z, color=INK, lw=1, ls=(0, (4, 3)), zorder=0.5)
+    x.text(z + 0.4, 17.9 + 5 * 0.6 + 0.1, "No video", ha="left", va="center", fontsize=8)
     x.set_yticks(*zip(*ticks))
     x.tick_params(axis="y", length=0)
     x.invert_yaxis()

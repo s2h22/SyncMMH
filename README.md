@@ -62,6 +62,7 @@ data/
 ├── motions.csv            one row per motion: activity, box, direction, start and end, hand heights, cameras
 ├── views.csv              one row per motion and camera: video frames, time offset, tier
 ├── recordings.csv         one row per motion capture recording
+├── lift_kinematics.csv.gz joint angles, hand height, and reach at the start and end of every lift, from motion capture and six pose models
 ├── sample/s03_push_01.npz
 ├── recordings/s02/s02_lift_01.npz, ...       BlazePose and motion capture (from the release)
 └── recordings/s02/s02_lift_01_nlf.npz, ...   the same for one further model (from the release)
@@ -140,6 +141,27 @@ For pairs, the lower of the two sides is given.
 | `cameras` | Cameras with verified timing |
 
 In `recordings.csv`, `marker_names` tells whether the markers were named by hand or automatically, and `missing_markers` is the share of hidden markers. The pose of the five further models in `data/pose_3d/` uses the same video frames: match `camera`, `task_parameters`, and `video` with `views.csv`, then use `offset_frames + rate * frame`.
+
+**Lifting kinematics (`lift_kinematics.csv.gz`)**
+
+One row per lift or carry, camera, and event (`start` or `end`). These are the values behind the comparison of pose models, so the errors can be recomputed without running any model.
+
+| Column | Meaning |
+|---|---|
+| `motion`, `camera`, `event` | Match `motions.csv` and `views.csv` |
+| `seen_from` | Side of the body that the camera saw (`front`, `side`, or `back`), from motion capture |
+| `mocap_*` | Motion capture |
+| `<model>_one_*` | Pose model with this camera only: `blazepose`, `openpose`, `hrnet`, `vitpose`, `nlf`, or `sam3d_body` |
+| `<model>_several_*` | The same model triangulated from all cameras with verified timing |
+
+Each method has `trunk_deg`, `shoulder_deg`, `elbow_deg`, `knee_deg`, `height_cm`, and `reach_cm`. Values are empty where markers were hidden or the model gave no result.
+
+```python
+k = pd.read_csv("data/lift_kinematics.csv.gz")
+values = [c for c in k if c.endswith(("_deg", "_cm"))]
+k = k.dropna(subset=values)         # the 4,224 postures available from every method
+print((k.nlf_one_height_cm - k.mocap_height_cm).abs().median())     # 5.3 cm
+```
 
 ## Synchronization
 
@@ -423,3 +445,4 @@ This dataset is released under the [Creative Commons Attribution 4.0 Internation
 - `data/pose_3d/sam3d_body/` was made with SAM Materials and is shared under the [SAM License](data/pose_3d/sam3d_body/LICENSE).
 - `data/pose_3d/openpose/`, `hrnet/`, and `vitpose/`: OpenPose is licensed for noncommercial research use, and VideoPose3D, which produced `joints` in all three folders, under CC BY-NC 4.0. Use these files for noncommercial purposes only.
 - `data/pose_3d/nlf/` was made with NLF models that their authors provide for noncommercial research use. Use it for the same purpose only.
+- The columns of these five models in `data/lift_kinematics.csv.gz` follow the terms of the model that produced them.

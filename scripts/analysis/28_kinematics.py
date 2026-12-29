@@ -145,6 +145,22 @@ def summary(D):
             N["pairs"][f"{x}_{v}"] = [float(np.median(a) - np.median(b)), *map(float, np.percentile(d, [2.5, 97.5]))]
     ref = D[[f"ref_{v}" for v in VARS]].notna().all(axis=1)
     N["ref_n"] = int(ref.sum())
+    # share of the hand heights among all postures with a height, and the errors after weighting the compared postures to it
+    edges = [-np.inf, 75, 100, 125, 150, 175, np.inf]
+    bins = lambda x: pd.cut(x, edges, labels=False, right=False)
+    full = bins(D.ref_height.dropna()).value_counts(normalize=True).sort_index()
+    used = bins(Q.ref_height).value_counts(normalize=True).sort_index()
+    weight = bins(Q.ref_height).map(full / used).to_numpy()
+
+    def weighted(e):
+        i = np.argsort(e)
+        c = np.cumsum(weight[i])
+        return float(e[i][np.searchsorted(c, c[-1] / 2)])
+
+    N["all_postures"] = len(D)
+    N["share_height"] = dict(all=full.tolist(), used=used.tolist())
+    N["median_height"] = [float(D.ref_height.median()), float(Q.ref_height.median())]
+    N["weighted"] = {m: {v: weighted(np.abs(E[m, v])) for v in VARS} for m in METHODS}
     N["avail"] = {m: float(D[ref][[f"{m}_{v}" for v in VARS]].notna().all(axis=1).mean()) for m in METHODS}
     return N
 
@@ -167,5 +183,7 @@ if __name__ == "__main__":
                 f" | offset removed {x['cor']:.1f} within 10: {x['cor_in10']:.0%} by height {[round(y, 1) for y in x['cor_height'].values()]}"
             )
     print({k: [round(y, 1) for y in v] for k, v in N["diff"].items()})
+    print("hand heights", N["all_postures"], N["share_height"], N["median_height"])
+    print("weighted to all hand heights", {m: {v: round(y, 1) for v, y in x.items()} for m, x in N["weighted"].items()})
     for sh, x in N["shift"].items():
         print("late by", sh, {v: [round(z, 1) for z in y] for v, y in x.items()})
