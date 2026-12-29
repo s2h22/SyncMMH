@@ -20,7 +20,7 @@ class Recording:
         self.marker_names, self.joint_names, self.keypoint_names = (
             [str(n) for n in self.data[k]] for k in ("marker_names", "joint_names", "keypoint_names")
         )
-        self.cameras = sorted(k[:2] for k in self.data if k.endswith("_mocap_sample"))
+        self.cameras = sorted(k[:2] for k in self.data if k[2:] == "_mocap_sample")
 
     def at(self, sample, what="joints"):
         """motion capture at fractional sample numbers, interpolated linearly; NaN where a neighbor is missing"""
