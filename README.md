@@ -12,7 +12,7 @@ Synchronized motion capture and video-based pose for manual lifting and carrying
 | Pose frames | Whole trials at 10 Hz (every sixth video frame), the same for every model |
 | Timing difference on held-out lift segments | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
-[Gallery](#gallery) · [Download](#download) · [To do](#to-do) · [Use](#use) · [Recordings](#recordings) · [Synchronization](#synchronization) · [Data format](data/README.md) · [Code](scripts/analysis/README.md) · [Citation](#citation) · [License](#license)
+[Gallery](#gallery) · [Download](#download) · [Use](#use) · [Recordings](#recordings) · [Synchronization](#synchronization) · [To do](#to-do) · [Data format](data/README.md) · [Code](scripts/analysis/README.md) · [Citation](#citation) · [License](#license)
 
 ## Gallery
 
@@ -38,18 +38,6 @@ Motion capture (orange) and each pose model (blue) in the image of one camera, a
 Use every pose zip with `mocap.zip`: files of one recording share their name. Every 2D keypoint has a confidence score.
 
 Videos and the original recording files are not distributed because participants can be identified in them. The earlier version 1.3 stays under [Releases](https://github.com/s2h22/SyncMMH/releases) until version 2.0 is uploaded.
-
-## To do
-
-Version 2.0 is being prepared; files marked in the table above follow with the upload. Frame rate of the pose files:
-
-- [x] 10 Hz (version 2.0, being computed)
-- [ ] 20 Hz
-- [ ] 30 Hz
-- [ ] 60 Hz, every frame of the 59.94 Hz videos
-- [ ] Other activities of the same sessions (pushing, pulling, walking, standing), synchronized in the same way
-
-Motion capture is at 60 Hz already.
 
 ## Use
 
@@ -90,6 +78,18 @@ mocap_sample = offset_frames + rate * video_frame      # both indices start at 0
 ```
 
 Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video. Every video was then checked and graded: 646 videos are tier A, 78 tier B, and 116 tier S, together 94% of all. The [criteria of the tiers](data/README.md#synchronization) are in the data description.
+
+## To do
+
+Version 2.0 is being prepared; files marked in the [download table](#download) follow with the upload. Frame rate of the pose files:
+
+- [x] 10 Hz (version 2.0, being computed)
+- [ ] 20 Hz
+- [ ] 30 Hz
+- [ ] 60 Hz, every frame of the 59.94 Hz videos
+- [ ] Other activities of the same sessions (pushing, pulling, walking, standing), synchronized in the same way
+
+Motion capture is at 60 Hz already.
 
 ## Citation
 
