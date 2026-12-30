@@ -9,7 +9,7 @@ Synchronized motion capture and video-based pose for manual lifting and carrying
 | Trials | 6,247 (5,812 lifts, 435 carries) in 209 recordings |
 | Camera views | 25,350 (15.0 hours) |
 | Pose models | BlazePose, OpenPose, HRNet, ViTPose (2D and 3D), Neural Localizer Fields (NLF), SAM 3D Body (3D); [versions](data/README.md#model-versions) |
-| Frames | Whole trials at 10 Hz, the same frames for every model |
+| Pose frames | Whole trials at 10 Hz (every sixth video frame), the same for every model; [more to come](#to-do) |
 | Timing difference on held-out lift segments | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
 > **Status, 30 December 2026.** Version 2.0 is being prepared: the files marked below follow with the upload, and counts may change slightly.
@@ -39,9 +39,20 @@ Orange is motion capture and blue is BlazePose. Videos would identify the partic
 | `pose_nlf_3d.zip` | NLF: 24 joints with uncertainty | being computed |
 | `pose_sam3d_body_3d.zip` | SAM 3D Body: 70 joints | being computed |
 
-Every pose zip is used together with `mocap.zip`: files of one recording share their name, and all models hold the same frames. NLF and SAM 3D Body return 3D joints only. Every 2D keypoint has a confidence score.
+Use every pose zip with `mocap.zip`: files of one recording share their name. Every 2D keypoint has a confidence score.
 
 Videos and the original recording files are not distributed because participants can be identified in them. The earlier version 1.3 stays under [Releases](https://github.com/s2h22/SyncMMH/releases) until version 2.0 is uploaded.
+
+## To do
+
+Frame rate of the pose files:
+
+- [x] 10 Hz (version 2.0, being computed)
+- [ ] 20 Hz
+- [ ] 30 Hz
+- [ ] 60 Hz, every frame of the 59.94 Hz videos
+
+Motion capture is at 60 Hz already.
 
 ## Use
 
@@ -89,7 +100,7 @@ For every trial the workbook gives the variables of the revised NIOSH lifting eq
 mocap_sample = offset_frames + rate * video_frame      # both indices start at 0
 ```
 
-Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video. Every video was then graded.
+Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video.
 
 | Tier | Videos | Reprojection error | Held-out difference | Arm and leg difference |
 |---|---|---|---|---|
@@ -97,16 +108,16 @@ Each offset was estimated from the movement of the participant: motion capture j
 | B | 78 | < 10 px | ≤ 3 frames | ≤ 6 frames |
 | S | 116 | failed a check above, confirmed by a second method within 3 frames | | |
 
-Together these are 94% of the lift and carry videos. The second method of tier S is one of two:
+Together these are 94% of the videos. The second method of tier S:
 
 - **Sound** gives the time between cameras, so a verified camera predicts the offset of the others.
-- **3D pose**, where no sound estimate exists. Matching distances between arm and leg joints of NLF and motion capture gives an offset without a camera model.
+- **3D pose**, where no sound estimate exists: joint distances of NLF matched to motion capture give an offset without a camera model.
 
-For lifts in tiers A and B, the time between cameras measured from sound differed from the offsets by a median of 1.1 frames (872 camera pairs). The paper analyzes tiers A and B; 188 trials have tier S views only. The tier of every view is in the sheet `trials`.
+For lifts in tiers A and B, the time between cameras measured from sound differed from the offsets by a median of 1.1 frames (872 camera pairs). The paper analyzes tiers A and B; 188 trials have tier S views only.
 
 ## Citation
 
-A paper on the reliability of video-based pose in lifting is in preparation. Until then, please cite this repository:
+A paper is in preparation. Until then, please cite this repository:
 
 ```bibtex
 @misc{jung2026syncmmh,
