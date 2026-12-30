@@ -8,7 +8,7 @@ Synchronized motion capture and video-based pose for manual lifting and carrying
 |---|---|
 | Trials | 6,247 (5,812 lifts, 435 carries) in 209 recordings |
 | Camera views | 25,350 (15.0 hours) |
-| Pose models | BlazePose, OpenPose, HRNet, ViTPose (2D and 3D), Neural Localizer Fields (NLF), SAM 3D Body (3D) |
+| Pose models | BlazePose, OpenPose, HRNet, ViTPose (2D and 3D), Neural Localizer Fields (NLF), SAM 3D Body (3D); [versions](data/README.md#model-versions) |
 | Frames | Whole trials at 10 Hz, the same frames for every model |
 | Timing difference on held-out lift segments | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
@@ -32,7 +32,7 @@ Orange is motion capture and blue is BlazePose. Videos would identify the partic
 |---|---|---|
 | [`data/metadata.xlsx`](data/metadata.xlsx) | One workbook: trials, participants, boxes, shelves | participants, boxes, and shelves available; trials with the release |
 | `mocap.zip` | Motion capture of every recording: 37 markers, 16 joint centers, camera parameters | with the release |
-| `pose_blazepose_2d.zip`, `pose_blazepose_3d.zip` | BlazePose (heavy): 33 landmarks; 3D from VideoPose3D | being computed |
+| `pose_blazepose_2d.zip`, `pose_blazepose_3d.zip` | BlazePose: 33 landmarks; 3D from VideoPose3D | being computed |
 | `pose_openpose_2d.zip`, `pose_openpose_3d.zip` | OpenPose: 17 keypoints; 3D from VideoPose3D | being computed |
 | `pose_hrnet_2d.zip`, `pose_hrnet_3d.zip` | HRNet: 17 keypoints; 3D from VideoPose3D | being computed |
 | `pose_vitpose_2d.zip`, `pose_vitpose_3d.zip` | ViTPose: 17 keypoints; 3D from VideoPose3D | being computed |

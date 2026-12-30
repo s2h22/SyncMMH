@@ -99,9 +99,23 @@ NaN marks frames without a result of that model. Scores are on the scale of each
 
 | Model | 2d | 3d |
 |---|---|---|
-| BlazePose (heavy) | 33 landmarks; the score is the visibility | 17 joints from VideoPose3D, relative to the pelvis. `c1_joints_blazepose` holds the model's own 33 world landmarks |
+| BlazePose | 33 landmarks; the score is the visibility | 17 joints from VideoPose3D, relative to the pelvis. `c1_joints_blazepose` holds the model's own 33 world landmarks |
 | OpenPose, HRNet, ViTPose | 17 COCO keypoints | 17 joints from VideoPose3D, relative to the pelvis |
 | NLF | none | 24 SMPL joints, absolute position; `c1_uncertainty` per joint |
 | SAM 3D Body | none | 70 joints (body, feet, hands), absolute position |
 
 VideoPose3D turns a sequence of image positions into three-dimensional joints. For BlazePose its result is closer to the motion capture than the model's own three-dimensional output (95 against 116 mm in 5,624 postures), so it is the default.
+
+### Model versions
+
+Most models come in several sizes. The versions used here:
+
+| Model | Version |
+|---|---|
+| BlazePose | MediaPipe Pose Landmarker, the largest of its three sizes (`pose_landmarker_heavy`) |
+| OpenPose | Body model trained on COCO |
+| HRNet | HRNet-W48, input of 384 × 288 pixels |
+| ViTPose | ViTPose+ huge (`usyd-community/vitpose-plus-huge`) |
+| VideoPose3D | Model trained on Human3.6M for COCO keypoints, 243 frames |
+| NLF | Large model (`nlf_l_multi_0.3.2`) |
+| SAM 3D Body | DINOv3 ViT-H+ backbone |
