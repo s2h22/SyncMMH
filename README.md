@@ -15,14 +15,10 @@ Synchronized motion capture and video-based pose for manual lifting and carrying
 [Download](#download) · [Use](#use) · [Recordings](#recordings) · [Synchronization](#synchronization) · [Data format](data/README.md) · [Code](scripts/analysis/README.md) · [Citation](#citation) · [License](#license)
 
 <p align="center">
-  <img src="visualization/lift.gif" width="820" alt="Lifting a box between shelves, seen in 3D and from four cameras">
+  <img src="visualization/lift_models.gif" width="760" alt="Three lifts seen from one camera: motion capture and each of the six pose models">
 </p>
 
-Orange is motion capture and blue is BlazePose. Videos would identify the participants, so only skeletons are shown.
-
-<p align="center">
-  <img src="visualization/carry.gif" width="560" alt="Carrying a large box between distant shelves">
-</p>
+Motion capture (orange) and each pose model (blue) in the image of one camera, at the 10 Hz of the pose files. Videos would identify the participants, so only skeletons are shown.
 
 ## Download
 
