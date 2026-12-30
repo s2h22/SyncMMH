@@ -49,6 +49,7 @@ Version 2.0 is being prepared; files marked in the table above follow with the u
 - [ ] 20 Hz
 - [ ] 30 Hz
 - [ ] 60 Hz, every frame of the 59.94 Hz videos
+- [ ] Other activities of the same sessions (pushing, pulling, walking, standing), synchronized in the same way
 
 Motion capture is at 60 Hz already.
 
