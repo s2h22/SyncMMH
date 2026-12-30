@@ -17,26 +17,20 @@ Synchronized motion capture and video-based pose for manual material handling.
   <img src="visualization/lift.gif" width="820" alt="Lifting a box between shelves, seen in 3D and from four cameras">
 </p>
 
-Orange is motion capture and blue is BlazePose. Only skeletons are shown because participants can be identified in the videos.
+Orange is motion capture and blue is BlazePose. Videos would identify the participants, so only skeletons are shown.
 
-<details>
-<summary>Carry, push, pull, walk, and stand</summary>
+## Version 2.0 (in preparation)
 
-<table>
-  <tr>
-    <td width="50%"><img src="visualization/carry.gif" width="100%" alt="Carrying a large box"></td>
-    <td width="50%"><img src="visualization/push.gif" width="100%" alt="Pushing a cart"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="visualization/pull.gif" width="100%" alt="Pulling a cart"></td>
-    <td width="50%"><img src="visualization/walk.gif" width="100%" alt="Walking"></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="visualization/stand.gif" width="50%" alt="Standing"></td>
-  </tr>
-</table>
+Version 2.0 keeps lifts and carries only and gives every pose model the same frames: whole trials at 10 Hz (later versions up to 60 Hz). One workbook describes every trial, participant, box, and shelf. Format: [data/v2/README.md](data/v2/README.md).
 
-</details>
+| Part | Status |
+|---|---|
+| `metadata.xlsx`: participants, boxes, shelves | [available](data/v2/metadata.xlsx) |
+| `metadata.xlsx`: trials (timing, synchronization, lifting equation variables) | with the release |
+| Motion capture, one file per recording | with the release |
+| Pose of BlazePose (heavy), OpenPose, HRNet, ViTPose (2D, 3D), NLF, SAM 3D Body (3D) | being computed |
+
+Everything below describes the current version 1.3.
 
 ## Download
 
@@ -69,7 +63,7 @@ motions = pd.read_csv("data/motions.csv")
 low_lifts = motions[(motions.activity == "lift") & (motions.start_hand_height_cm < 75)]
 ```
 
-Compare the pose models without running them:
+Compare the models without running them:
 
 ```python
 k = pd.read_csv("data/lift_kinematics.csv.gz")
@@ -86,8 +80,6 @@ print((k.nlf_one_height_cm - k.mocap_height_cm).abs().median())     # 5.3 cm
 | `data/lift_kinematics.csv.gz` | Lift, camera, and event: joint angles, hand height, and reach from motion capture and six pose models |
 | `data/sync/sync_offsets.csv` | Video: time offset and quality of the synchronization |
 
-All columns and arrays are explained in [data/README.md](data/README.md).
-
 > **Missing values.** Boxes and shelves hide markers during lifting, and hidden joints are `NaN`. The hips are present in 28% of the lifting samples. See the [table of completeness](data/README.md#completeness-of-the-motion-capture).
 
 ## Recordings
@@ -96,7 +88,7 @@ All columns and arrays are explained in [data/README.md](data/README.md).
   <img src="figures/dataset_overview.png" width="640" alt="Camera views and frames with verified timing, by activity and camera">
 </p>
 
-Five GoPro Hero8 Black cameras (1920×1080, 59.94 Hz) and 14 infrared cameras (Cortex, Motion Analysis Corp., 60 Hz) recorded the tasks. Camera 5 is available for participants 14 to 25.
+Five GoPro Hero8 Black cameras (1920×1080, 59.94 Hz) and 14 infrared cameras (Cortex, Motion Analysis Corp., 60 Hz) recorded the tasks. Camera 5 is available for participants 14 to 25. The Institutional Review Board of North Carolina State University approved the protocol (no. 24910, 19 August 2022), and all participants gave written informed consent, including consent for data release.
 
 <p align="center">
   <img src="figures/experimental_layout.png" width="420" alt="Camera and shelf layout seen from above">
@@ -108,7 +100,7 @@ Five GoPro Hero8 Black cameras (1920×1080, 59.94 Hz) and 14 infrared cameras (C
 mocap_sample = offset_frames + rate * video_frame      # both indices start at 0
 ```
 
-Each offset was estimated from the movement of the participant: the motion capture joints were projected into the image and matched to the joints seen in the video. Recordings were then checked and graded.
+Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video. Recordings were then graded.
 
 | Tier | Reprojection error | Held-out difference | Arm and leg difference |
 |---|---|---|---|
@@ -117,12 +109,12 @@ Each offset was estimated from the movement of the participant: the motion captu
 
 Walking uses the reprojection error and an arm and leg difference of 1 frame (A) or 3 frames (B).
 
-Tier S holds views that failed these checks but were confirmed by a second method: a camera fitted to that recording alone gives an error below 10 px, and its offset lies within 3 frames of an independent estimate (`confirmed_by` in `sync_offsets.csv`):
+Tier S holds views that failed these checks but were confirmed by a second method within 3 frames (`confirmed_by` in `sync_offsets.csv`):
 
-- **Sound** gives the time between cameras, so a verified camera predicts the offset of the others. Shifted by 8 frames, 2 to 4% as many views passed.
-- **3D pose** (v1.3, where no sound estimate exists). Distances between arm and leg joints do not depend on the camera; matching them between NLF and motion capture gives an offset without a camera model. On all 60 verified views tested it was within 3 frames.
+- **Sound** gives the time between cameras, so a verified camera predicts the offset of the others.
+- **3D pose** (where no sound estimate exists). Matching distances between arm and leg joints of NLF and motion capture gives an offset without a camera model. On all 60 verified views tested it was within 3 frames.
 
-Where BlazePose was too poor for the fit, ViTPose keypoints were used (`aligned_with` in `views.csv`). In about half of these views BlazePose is over 20 px off, so their files also hold the ViTPose keypoints. The paper analyzes tiers A and B; 188 lifts and carries have tier S views only.
+The paper analyzes tiers A and B; 188 lifts and carries have tier S views only.
 
 | Activity | Tier A | Tier B | Tier S | Share of all videos accepted |
 |---|---|---|---|---|
