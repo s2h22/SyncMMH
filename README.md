@@ -80,15 +80,7 @@ Five GoPro Hero8 Black cameras (1920×1080, 59.94 Hz) and 14 infrared cameras (C
   <img src="figures/experimental_layout.png" width="420" alt="Camera and shelf layout seen from above">
 </p>
 
-| Box | Length × width × height (cm) | Shelf unit, surface heights (cm) |
-|---|---|---|
-| Small | 40.6 × 26.3 × 26.5 | Five levels: 14.1, 59.8, 103.1, 143.8, 182.1 |
-| Medium | 45.6 × 36.5 × 31.5 | Five levels |
-| Large | 51.2 × 51.0 × 38.9 | Four levels: 19.7, 73.0, 126.4, 182.3 |
-
-The boxes were empty (below 1 kg, not weighed) and had cut-out handholds. A carry moves the large box between shelves a few steps apart.
-
-For every trial the workbook gives the variables of the revised NIOSH lifting equation from motion capture and the recommended weight limit.
+A carry moves the large box between shelves a few steps apart. Box sizes and shelf heights are in [`data/metadata.xlsx`](data/metadata.xlsx).
 
 > **Limits.** Boxes and shelves hide markers, and hidden joints are `NaN`: the hips are present in 28% of the lifting samples, and the lifting equation variables are empty where wrists or feet were hidden. The box was not tracked. Ground reaction forces and muscle activity were not recorded.
 
