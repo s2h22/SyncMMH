@@ -98,6 +98,7 @@ Each method has `trunk_deg`, `shoulder_deg`, `elbow_deg`, `knee_deg`, `height_cm
 |---|---|
 | `tier` | `A`, `B`, `S`, or `not verified` ([criteria](../README.md#synchronization)) |
 | `aligned_with` | Image keypoints used for the alignment: `BlazePose`, or `ViTPose` for part of tier S |
+| `confirmed_by` | Second method of tier S: `sound`, or `3D pose` (joint distances from NLF, no camera model; not used for standing, which moves too little). Views aligned with ViTPose and confirmed by sound also pass the checks of tier B |
 | `reprojection_error_px` | Median distance between projected motion capture joints and video keypoints |
 | `held_out_difference_frames` | Offset difference between the segments used for alignment and the segments left out (empty for walking and tier S) |
 | `arm_leg_difference_frames` | Offset difference when only the arms or only the legs are used (empty for tier S) |

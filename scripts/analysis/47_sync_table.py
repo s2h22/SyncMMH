@@ -7,7 +7,7 @@ from synclib import *
 
 f = sys.argv[1]
 T = pd.read_csv(f)
-T = T.drop(columns="aligned_with", errors="ignore")
+T = T.drop(columns=["aligned_with", "confirmed_by"], errors="ignore")
 old = T.copy()
 T.loc[T.tier == "S", "tier"] = "not verified"  # rerun: start from the movement-only table
 X = pd.read_pickle(W + "sync_extended.pkl")
@@ -15,9 +15,10 @@ X = X[X.tier == "S"]
 M = pd.read_parquet(W + "match.parquet").drop_duplicates(["act", "mocap", "cam"]).set_index(["mocap", "cam"])
 i = {k: n for n, k in enumerate(zip(T.mocap_recording, T.cam))}
 T["aligned_with"] = "BlazePose"  # image keypoints used for the alignment
+T["confirmed_by"] = pd.Series(np.nan, index=T.index, dtype=object)  # second method of tier S
 new = []
 for r in X.itertuples():
-    v = dict(aligned_with="ViTPose" if r.how.startswith("ViTPose") else "BlazePose", offset_frames=round(r.off, 3), tier="S", reprojection_error_px=round(r.e, 2), held_out_difference_frames=np.nan, arm_leg_difference_frames=np.nan)
+    v = dict(aligned_with="ViTPose" if r.how.startswith("ViTPose") else "BlazePose", confirmed_by="3D pose" if r.how.endswith("3D pose") else "sound", offset_frames=round(r.off, 3), tier="S", reprojection_error_px=round(r.e, 2), held_out_difference_frames=np.nan, arm_leg_difference_frames=np.nan)
     if (r.mocap, r.cam) in i:
         n = i[r.mocap, r.cam]
         assert T.tier[n] == "not verified"

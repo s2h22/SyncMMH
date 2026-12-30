@@ -1,7 +1,8 @@
 """Pack the recordings with verified timing for release: one file per motion capture recording with the markers, the joint
 centers used in the analysis, and the BlazePose result of every accepted camera on the same time axis.
 -> OUT/recordings/sNN/<recording>.npz, OUT/recordings.csv, OUT/motions.csv, OUT/views.csv
-Usage: 39_export_dataset.py OUT  (needs data/sync/sync_offsets.csv of the repository in SYNC)"""
+Usage: 39_export_dataset.py OUT  (needs data/sync/sync_offsets.csv of the repository in SYNC; PREV = recordings.csv of the
+earlier release, so that its recording names are kept)"""
 
 import importlib
 import os
@@ -141,10 +142,15 @@ if __name__ == "__main__":
     V["start_sample"] = V.offset + V.rate * (V.start - 1)
     V["end_sample"] = V.offset + V.rate * (V.end - 1)
     rows = []
+    # names of an earlier release stay as they are (PREV = its recordings.csv); new recordings get the next free number
+    prev = dict(pd.read_csv(os.environ["PREV"])[["original_name", "recording"]].values) if os.environ.get("PREV") else {}
     for (s, act), q in V.groupby(["subject", "kind"]):
+        last = max([int(r[-2:]) for r in prev.values() if r.startswith(f"s{s:02d}_{act}_")], default=0) if prev else 0
         for i, (mo, v) in enumerate(q.groupby("mocap_recording"), 1):
             v = group(v)
-            rec = f"s{s:02d}_{act}_{i:02d}"
+            if prev and mo not in prev:
+                last += 1
+            rec = prev.get(mo, f"s{s:02d}_{act}_{last:02d}") if prev else f"s{s:02d}_{act}_{i:02d}"
             v["recording"] = rec
             v["motion"] = [f"{rec}_{m + 1:03d}" for m in v.m]
             rows.append(v)

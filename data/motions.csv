@@ -690,6 +690,22 @@ s03_lift_05_051,s03_lift_05,s03,lift,small,left to right,adjacent,,7062.4,7155.2
 s03_lift_05_052,s03_lift_05,s03,lift,small,left to right,adjacent,,7202.1,7284.1,1.37,91.1,46.5,c1 c2 c3 c4
 s03_lift_05_053,s03_lift_05,s03,lift,small,left to right,adjacent,,7322.7,7405.9,1.39,48.8,51.7,c1 c2 c3 c4
 s03_lift_05_054,s03_lift_05,s03,lift,small,left to right,adjacent,,7448.8,7520.5,1.19,48.5,49.0,c1 c2 c3 c4
+s03_lift_06_001,s03_lift_06,s03,lift,small,left to right,adjacent,,70.7,138.8,1.14,185.1,185.8,c1
+s03_lift_06_002,s03_lift_06,s03,lift,small,left to right,adjacent,,166.8,223.9,0.95,187.3,186.2,c1
+s03_lift_06_003,s03_lift_06,s03,lift,small,left to right,adjacent,,269.9,376.0,1.77,184.0,152.4,c1
+s03_lift_06_004,s03_lift_06,s03,lift,small,left to right,adjacent,,412.0,491.1,1.32,154.0,187.0,c1
+s03_lift_06_005,s03_lift_06,s03,lift,small,left to right,adjacent,,531.1,648.3,1.95,185.7,122.4,c1
+s03_lift_06_006,s03_lift_06,s03,lift,small,left to right,adjacent,,677.3,786.4,1.82,123.0,191.4,c1
+s03_lift_06_007,s03_lift_06,s03,lift,small,left to right,adjacent,,824.4,956.5,2.2,186.8,85.1,c1
+s03_lift_06_008,s03_lift_06,s03,lift,small,left to right,adjacent,,979.6,1084.7,1.75,89.8,191.7,c1
+s03_lift_06_009,s03_lift_06,s03,lift,small,left to right,adjacent,,1124.7,1253.8,2.15,189.5,42.1,c1
+s03_lift_06_010,s03_lift_06,s03,lift,small,left to right,adjacent,,1280.8,1389.9,1.82,51.0,191.2,c1
+s03_lift_06_011,s03_lift_06,s03,lift,small,left to right,adjacent,,1424.0,1512.0,1.47,188.9,152.8,c1
+s03_lift_06_012,s03_lift_06,s03,lift,small,left to right,adjacent,,1551.1,1630.2,1.32,155.0,191.5,c1
+s03_lift_06_013,s03_lift_06,s03,lift,small,left to right,adjacent,,1675.2,1754.3,1.32,,,c1
+s03_lift_06_014,s03_lift_06,s03,lift,small,left to right,adjacent,,1787.3,1857.4,1.17,,,c1
+s03_lift_06_015,s03_lift_06,s03,lift,small,left to right,adjacent,,1950.4,2040.5,1.5,,,c1
+s03_lift_06_016,s03_lift_06,s03,lift,small,left to right,adjacent,,2064.6,2172.6,1.8,,,c1
 s03_pull_01_001,s03_pull_01,s03,pull,,toward camera 1,,,89.1,579.0,8.16,,,c1 c2 c3 c4
 s03_pull_02_001,s03_pull_02,s03,pull,,toward camera 1,,,125.9,566.3,7.34,,,c1 c2 c3 c4
 s03_pull_03_001,s03_pull_03,s03,pull,,toward camera 1,,,81.7,499.0,6.96,,,c1 c2 c3 c4
@@ -961,7 +977,7 @@ s04_pull_03_001,s04_pull_03,s04,pull,,toward camera 1,,,148.9,453.2,5.07,,,c1 c2
 s04_pull_04_001,s04_pull_04,s04,pull,,away from camera 1,,,135.7,445.0,5.16,,,c2 c3 c4
 s04_pull_05_001,s04_pull_05,s04,pull,,away from camera 1,,,129.8,413.5,4.73,,,c1 c2 c3 c4
 s04_pull_06_001,s04_pull_06,s04,pull,,away from camera 1,,,152.1,426.5,4.57,,,c2 c3 c4
-s04_push_01_001,s04_push_01,s04,push,,away from camera 1,,,120.8,371.0,4.17,,,c2 c3 c4
+s04_push_01_001,s04_push_01,s04,push,,away from camera 1,,,120.8,371.0,4.17,,,c1 c2 c3 c4
 s04_push_02_001,s04_push_02,s04,push,,away from camera 1,,,143.6,377.0,3.89,,,c1 c2 c3 c4
 s04_push_03_001,s04_push_03,s04,push,,away from camera 1,,,135.9,366.9,3.85,,,c1 c2 c3 c4
 s04_push_04_001,s04_push_04,s04,push,,toward camera 1,,,123.2,374.5,4.19,,,c1 c2 c3 c4
@@ -992,22 +1008,22 @@ s04_walk_18_001,s04_walk_18,s04,walk,,toward camera 1,,regular,61.5,367.2,5.1,,,
 s04_walk_19_001,s04_walk_19,s04,walk,,away from camera 1,,regular,59.7,386.1,5.44,,,c1 c2 c3 c4
 s04_walk_20_001,s04_walk_20,s04,walk,,toward camera 1,,regular,56.4,350.8,4.91,,,c2 c3 c4
 s04_walk_21_001,s04_walk_21,s04,walk,,away from camera 1,,regular,62.6,345.1,4.71,,,c1 c2 c3 c4
-s05_carry_01_001,s05_carry_01,s05,carry,large,left to right,distant,,189.7,470.1,4.67,,,c1 c3 c4
-s05_carry_01_002,s05_carry_01,s05,carry,large,left to right,distant,,606.1,919.5,5.22,145.2,,c1 c3 c4
-s05_carry_01_003,s05_carry_01,s05,carry,large,left to right,distant,,1020.8,1207.8,3.12,,,c1 c3 c4
-s05_carry_01_004,s05_carry_01,s05,carry,large,left to right,distant,,1307.9,1556.9,4.15,,,c1 c3 c4
-s05_carry_01_005,s05_carry_01,s05,carry,large,left to right,distant,,1673.0,1924.3,4.19,,,c1 c3 c4
-s05_carry_01_006,s05_carry_01,s05,carry,large,left to right,distant,,2038.6,2198.9,2.67,,45.7,c1 c3 c4
-s05_carry_01_007,s05_carry_01,s05,carry,large,left to right,distant,,2326.0,2642.3,5.27,,,c1 c3 c4
-s05_carry_01_008,s05_carry_01,s05,carry,large,left to right,distant,,2770.2,3101.5,5.52,,46.2,c1 c3 c4
-s05_carry_02_001,s05_carry_02,s05,carry,large,right to left,distant,,165.5,432.6,4.45,,,c1 c3 c4
-s05_carry_02_002,s05_carry_02,s05,carry,large,right to left,distant,,539.1,808.1,4.48,,,c1 c3 c4
-s05_carry_02_003,s05_carry_02,s05,carry,large,right to left,distant,,975.2,1108.6,2.22,,,c1 c3 c4
-s05_carry_02_004,s05_carry_02,s05,carry,large,right to left,distant,,1205.3,1443.9,3.98,,,c1 c3 c4
-s05_carry_02_005,s05_carry_02,s05,carry,large,right to left,distant,,1520.7,1749.2,3.81,,,c1 c3 c4
-s05_carry_02_006,s05_carry_02,s05,carry,large,right to left,distant,,1862.0,2024.4,2.71,,,c1 c3 c4
-s05_carry_02_007,s05_carry_02,s05,carry,large,right to left,distant,,2119.3,2517.6,6.64,,,c1 c3 c4
-s05_carry_02_008,s05_carry_02,s05,carry,large,right to left,distant,,2645.8,2962.0,5.27,,,c1 c3 c4
+s05_carry_01_001,s05_carry_01,s05,carry,large,left to right,distant,,189.7,470.1,4.67,,,c1 c2 c3 c4
+s05_carry_01_002,s05_carry_01,s05,carry,large,left to right,distant,,606.1,919.5,5.22,145.2,,c1 c2 c3 c4
+s05_carry_01_003,s05_carry_01,s05,carry,large,left to right,distant,,1020.8,1207.8,3.12,,,c1 c2 c3 c4
+s05_carry_01_004,s05_carry_01,s05,carry,large,left to right,distant,,1307.9,1556.9,4.15,,,c1 c2 c3 c4
+s05_carry_01_005,s05_carry_01,s05,carry,large,left to right,distant,,1673.0,1924.3,4.19,,,c1 c2 c3 c4
+s05_carry_01_006,s05_carry_01,s05,carry,large,left to right,distant,,2038.6,2198.9,2.67,,45.7,c1 c2 c3 c4
+s05_carry_01_007,s05_carry_01,s05,carry,large,left to right,distant,,2326.0,2642.3,5.27,,,c1 c2 c3 c4
+s05_carry_01_008,s05_carry_01,s05,carry,large,left to right,distant,,2770.2,3101.5,5.52,,46.2,c1 c2 c3 c4
+s05_carry_02_001,s05_carry_02,s05,carry,large,right to left,distant,,165.5,432.6,4.45,,,c1 c2 c3 c4
+s05_carry_02_002,s05_carry_02,s05,carry,large,right to left,distant,,539.1,808.1,4.48,,,c1 c2 c3 c4
+s05_carry_02_003,s05_carry_02,s05,carry,large,right to left,distant,,975.2,1108.6,2.22,,,c1 c2 c3 c4
+s05_carry_02_004,s05_carry_02,s05,carry,large,right to left,distant,,1205.3,1443.9,3.98,,,c1 c2 c3 c4
+s05_carry_02_005,s05_carry_02,s05,carry,large,right to left,distant,,1520.7,1749.2,3.81,,,c1 c2 c3 c4
+s05_carry_02_006,s05_carry_02,s05,carry,large,right to left,distant,,1862.0,2024.4,2.71,,,c1 c2 c3 c4
+s05_carry_02_007,s05_carry_02,s05,carry,large,right to left,distant,,2119.3,2517.6,6.64,,,c1 c2 c3 c4
+s05_carry_02_008,s05_carry_02,s05,carry,large,right to left,distant,,2645.8,2962.0,5.27,,,c1 c2 c3 c4
 s05_lift_01_001,s05_lift_01,s05,lift,large,left to right,adjacent,,226.0,357.0,2.18,,,c1 c2 c3 c4
 s05_lift_01_002,s05_lift_01,s05,lift,large,left to right,adjacent,,471.1,660.1,3.15,,,c1 c2 c3 c4
 s05_lift_01_003,s05_lift_01,s05,lift,large,left to right,adjacent,,750.4,916.4,2.77,,,c1 c2 c3 c4
@@ -1201,8 +1217,8 @@ s05_pull_06_001,s05_pull_06,s05,pull,,toward camera 1,,,182.8,599.9,6.95,,,c1 c2
 s05_push_01_001,s05_push_01,s05,push,,away from camera 1,,,255.8,588.4,5.54,,,c1 c2 c3 c4
 s05_push_02_001,s05_push_02,s05,push,,away from camera 1,,,114.3,509.7,6.59,,,c1 c2 c3 c4
 s05_push_03_001,s05_push_03,s05,push,,toward camera 1,,,183.7,471.3,4.79,,,c2 c3 c4
-s05_push_04_001,s05_push_04,s05,push,,toward camera 1,,,174.7,470.4,4.93,,,c1 c3 c4
-s05_push_05_001,s05_push_05,s05,push,,toward camera 1,,,188.5,504.8,5.27,,,c3 c4
+s05_push_04_001,s05_push_04,s05,push,,toward camera 1,,,174.7,470.4,4.93,,,c1 c2 c3 c4
+s05_push_05_001,s05_push_05,s05,push,,toward camera 1,,,188.5,504.8,5.27,,,c2 c3 c4
 s05_push_06_001,s05_push_06,s05,push,,away from camera 1,,,205.2,676.8,7.86,,,c1 c2 c3 c4
 s05_push_07_001,s05_push_07,s05,push,,away from camera 1,,,175.7,534.0,5.97,,,c1 c2 c3 c4
 s05_stand_01_001,s05_stand_01,s05,stand,,,,,28.5,932.4,15.06,,,c1 c2 c3 c4
@@ -2066,17 +2082,17 @@ s08_walk_23_001,s08_walk_23,s08,walk,,toward camera 1,,regular,33.8,312.1,4.64,,
 s08_walk_24_001,s08_walk_24,s08,walk,,away from camera 1,,regular,30.8,303.6,4.55,,,c2 c3
 s08_walk_25_001,s08_walk_25,s08,walk,,toward camera 1,,regular,35.3,356.1,5.35,,,c2 c3
 s08_walk_26_001,s08_walk_26,s08,walk,,away from camera 1,,regular,37.1,378.3,5.69,,,c2 c3 c4
-s09_carry_01_001,s09_carry_01,s09,carry,large,left to right,distant,,364.3,595.5,3.85,171.7,182.7,c4
-s09_carry_01_002,s09_carry_01,s09,carry,large,left to right,distant,,953.9,1190.1,3.94,,,c4
-s09_carry_01_003,s09_carry_01,s09,carry,large,left to right,distant,,1568.4,1653.5,1.42,,,c4
-s09_carry_01_004,s09_carry_01,s09,carry,large,left to right,distant,,1907.7,2197.0,4.82,,,c4
-s09_carry_01_005,s09_carry_01,s09,carry,large,left to right,distant,,2459.2,2720.5,4.36,,,c4
-s09_carry_01_006,s09_carry_01,s09,carry,large,left to right,distant,,2919.7,3070.8,2.52,,,c4
-s09_carry_01_007,s09_carry_01,s09,carry,large,left to right,distant,,3276.0,3503.2,3.79,,,c4
-s09_carry_01_008,s09_carry_01,s09,carry,large,left to right,distant,,3687.4,3931.6,4.07,,,c4
-s09_carry_01_009,s09_carry_01,s09,carry,large,left to right,distant,,4109.8,4245.9,2.27,,,c4
-s09_carry_01_010,s09_carry_01,s09,carry,large,left to right,distant,,4455.1,4704.3,4.15,,,c4
-s09_carry_01_011,s09_carry_01,s09,carry,large,left to right,distant,,4947.5,5214.8,4.46,,,c4
+s09_carry_01_001,s09_carry_01,s09,carry,large,left to right,distant,,364.3,595.5,3.85,171.7,182.7,c1 c2 c3 c4
+s09_carry_01_002,s09_carry_01,s09,carry,large,left to right,distant,,953.9,1190.1,3.94,,,c1 c2 c3 c4
+s09_carry_01_003,s09_carry_01,s09,carry,large,left to right,distant,,1568.4,1653.5,1.42,,,c1 c2 c3 c4
+s09_carry_01_004,s09_carry_01,s09,carry,large,left to right,distant,,1907.7,2197.0,4.82,,,c1 c2 c3 c4
+s09_carry_01_005,s09_carry_01,s09,carry,large,left to right,distant,,2459.2,2720.5,4.36,,,c1 c2 c3 c4
+s09_carry_01_006,s09_carry_01,s09,carry,large,left to right,distant,,2919.7,3070.8,2.52,,,c1 c2 c3 c4
+s09_carry_01_007,s09_carry_01,s09,carry,large,left to right,distant,,3276.0,3503.2,3.79,,,c1 c2 c3 c4
+s09_carry_01_008,s09_carry_01,s09,carry,large,left to right,distant,,3687.4,3931.6,4.07,,,c1 c2 c3 c4
+s09_carry_01_009,s09_carry_01,s09,carry,large,left to right,distant,,4109.8,4245.9,2.27,,,c1 c2 c3 c4
+s09_carry_01_010,s09_carry_01,s09,carry,large,left to right,distant,,4455.1,4704.3,4.15,,,c1 c2 c3 c4
+s09_carry_01_011,s09_carry_01,s09,carry,large,left to right,distant,,4947.5,5214.8,4.46,,,c1 c2 c3 c4
 s09_carry_02_001,s09_carry_02,s09,carry,large,right to left,distant,,400.0,684.7,4.75,184.4,183.3,c1 c2 c3 c4
 s09_carry_02_002,s09_carry_02,s09,carry,large,right to left,distant,,982.3,1222.5,4.0,182.6,181.8,c1 c2 c3 c4
 s09_carry_02_003,s09_carry_02,s09,carry,large,right to left,distant,,1508.5,1657.9,2.49,,,c1 c2 c3 c4
@@ -2380,7 +2396,7 @@ s09_pull_07_001,s09_pull_07,s09,pull,,away from camera 1,,,112.8,641.3,8.81,,,c2
 s09_pull_08_001,s09_pull_08,s09,pull,,away from camera 1,,,106.4,608.2,8.36,,,c2 c3 c4
 s09_push_01_001,s09_push_01,s09,push,,away from camera 1,,,137.4,473.7,5.6,,,c1 c2 c3 c4
 s09_push_02_001,s09_push_02,s09,push,,away from camera 1,,,190.8,616.2,7.09,,,c1 c2 c3 c4
-s09_push_03_001,s09_push_03,s09,push,,away from camera 1,,,130.4,528.6,6.64,,,c2 c3 c4
+s09_push_03_001,s09_push_03,s09,push,,away from camera 1,,,130.4,528.6,6.64,,,c1 c2 c3 c4
 s09_push_04_001,s09_push_04,s09,push,,away from camera 1,,,136.1,550.6,6.91,,,c1 c2 c3 c4
 s09_push_05_001,s09_push_05,s09,push,,toward camera 1,,,167.7,677.1,8.49,,,c2 c3 c4
 s09_push_06_001,s09_push_06,s09,push,,toward camera 1,,,157.9,642.6,8.08,,,c2 c3 c4
@@ -2942,60 +2958,60 @@ s11_lift_06_051,s11_lift_06,s11,lift,small,left to right,adjacent,,12944.7,13042
 s11_lift_06_052,s11_lift_06,s11,lift,small,left to right,adjacent,,13187.4,13277.0,1.49,99.3,51.3,c1 c2 c3 c4
 s11_lift_06_053,s11_lift_06,s11,lift,small,left to right,adjacent,,13494.7,13609.8,1.92,49.7,51.1,c1 c2 c3 c4
 s11_lift_06_054,s11_lift_06,s11,lift,small,left to right,adjacent,,13815.0,13926.1,1.85,54.5,55.6,c1 c2 c3 c4
-s11_lift_07_001,s11_lift_07,s11,lift,small,right to left,adjacent,,210.1,265.1,0.92,189.1,186.7,c3 c4
-s11_lift_07_002,s11_lift_07,s11,lift,small,right to left,adjacent,,420.3,481.3,1.02,189.0,188.2,c3 c4
-s11_lift_07_003,s11_lift_07,s11,lift,small,right to left,adjacent,,640.0,724.1,1.4,185.7,149.8,c3 c4
-s11_lift_07_004,s11_lift_07,s11,lift,small,right to left,adjacent,,861.7,922.2,1.01,148.9,185.7,c3 c4
-s11_lift_07_005,s11_lift_07,s11,lift,small,right to left,adjacent,,1065.4,1171.0,1.76,186.4,115.3,c3 c4
-s11_lift_07_006,s11_lift_07,s11,lift,small,right to left,adjacent,,1329.6,1436.7,1.79,123.8,193.0,c3 c4
-s11_lift_07_007,s11_lift_07,s11,lift,small,right to left,adjacent,,1604.9,1726.5,2.03,189.4,80.2,c3 c4
-s11_lift_07_008,s11_lift_07,s11,lift,small,right to left,adjacent,,1901.1,2004.7,1.73,87.3,195.6,c3 c4
-s11_lift_07_009,s11_lift_07,s11,lift,small,right to left,adjacent,,2162.9,2304.0,2.35,190.1,40.7,c3 c4
-s11_lift_07_010,s11_lift_07,s11,lift,small,right to left,adjacent,,2526.2,2645.3,1.99,46.7,193.9,c3 c4
-s11_lift_07_011,s11_lift_07,s11,lift,small,right to left,adjacent,,2815.0,2901.0,1.43,187.0,149.3,c3 c4
-s11_lift_07_012,s11_lift_07,s11,lift,small,right to left,adjacent,,3040.7,3111.2,1.18,148.4,188.4,c3 c4
-s11_lift_07_013,s11_lift_07,s11,lift,small,right to left,adjacent,,3470.6,3548.6,1.3,177.5,149.9,c3 c4
-s11_lift_07_014,s11_lift_07,s11,lift,small,right to left,adjacent,,3696.8,3761.8,1.08,151.1,150.5,c3 c4
-s11_lift_07_015,s11_lift_07,s11,lift,small,right to left,adjacent,,3912.0,3971.0,0.98,148.3,147.6,c3 c4
-s11_lift_07_016,s11_lift_07,s11,lift,small,right to left,adjacent,,4121.7,4200.2,1.31,148.0,120.3,c3 c4
-s11_lift_07_017,s11_lift_07,s11,lift,small,right to left,adjacent,,4342.4,4416.9,1.24,120.0,151.2,c3 c4
-s11_lift_07_018,s11_lift_07,s11,lift,small,right to left,adjacent,,4576.1,4676.2,1.67,152.5,80.6,c3 c4
-s11_lift_07_019,s11_lift_07,s11,lift,small,right to left,adjacent,,4881.9,4993.0,1.85,80.6,156.4,c3 c4
-s11_lift_07_020,s11_lift_07,s11,lift,small,right to left,adjacent,,5123.6,5264.7,2.35,151.4,,c3 c4
-s11_lift_07_021,s11_lift_07,s11,lift,small,right to left,adjacent,,5491.9,5626.0,2.24,44.8,155.9,c3 c4
-s11_lift_07_022,s11_lift_07,s11,lift,small,right to left,adjacent,,5764.7,5827.2,1.04,148.6,123.0,c3 c4
-s11_lift_07_023,s11_lift_07,s11,lift,small,right to left,adjacent,,5988.4,6092.0,1.73,121.7,193.4,c3 c4
-s11_lift_07_024,s11_lift_07,s11,lift,small,right to left,adjacent,,6262.1,6367.2,1.75,183.2,123.0,c3 c4
-s11_lift_07_025,s11_lift_07,s11,lift,small,right to left,adjacent,,6498.3,6579.4,1.35,124.8,157.0,c3 c4
-s11_lift_07_026,s11_lift_07,s11,lift,small,right to left,adjacent,,6724.5,6805.6,1.35,150.7,120.6,c3 c4
-s11_lift_07_027,s11_lift_07,s11,lift,small,right to left,adjacent,,6926.7,6998.3,1.19,122.5,120.7,c3 c4
-s11_lift_07_028,s11_lift_07,s11,lift,small,right to left,adjacent,,7123.4,7183.5,1.0,124.5,121.6,c3 c4
-s11_lift_07_029,s11_lift_07,s11,lift,small,right to left,adjacent,,7313.6,7390.2,1.28,125.7,85.6,c3 c4
-s11_lift_07_030,s11_lift_07,s11,lift,small,right to left,adjacent,,7547.3,7630.4,1.38,89.3,128.7,c3 c4
-s11_lift_07_031,s11_lift_07,s11,lift,small,right to left,adjacent,,7788.0,7888.1,1.67,125.0,45.9,c3 c4
-s11_lift_07_032,s11_lift_07,s11,lift,small,right to left,adjacent,,8070.3,8174.4,1.73,48.4,128.3,c3 c4
-s11_lift_07_033,s11_lift_07,s11,lift,small,right to left,adjacent,,8310.0,8387.1,1.29,125.4,93.9,c3 c4
-s11_lift_07_034,s11_lift_07,s11,lift,small,right to left,adjacent,,8544.2,8632.3,1.47,88.7,195.5,c3 c4
-s11_lift_07_035,s11_lift_07,s11,lift,small,right to left,adjacent,,8788.4,8900.5,1.87,184.3,92.8,c3 c4
-s11_lift_07_036,s11_lift_07,s11,lift,small,right to left,adjacent,,9048.2,9141.8,1.56,88.3,160.7,c3 c4
-s11_lift_07_037,s11_lift_07,s11,lift,small,right to left,adjacent,,9273.4,9357.5,1.4,152.8,89.8,c3 c4
-s11_lift_07_038,s11_lift_07,s11,lift,small,right to left,adjacent,,9514.1,9598.2,1.4,91.4,125.8,c3 c4
-s11_lift_07_039,s11_lift_07,s11,lift,small,right to left,adjacent,,9744.8,9818.4,1.23,122.6,89.5,c3 c4
-s11_lift_07_040,s11_lift_07,s11,lift,small,right to left,adjacent,,9957.0,10030.1,1.22,94.1,92.4,c3 c4
-s11_lift_07_041,s11_lift_07,s11,lift,small,right to left,adjacent,,10185.7,10293.8,1.8,95.6,100.6,c3 c4
-s11_lift_07_042,s11_lift_07,s11,lift,small,right to left,adjacent,,10443.4,10526.0,1.38,97.1,55.0,c3 c4
-s11_lift_07_043,s11_lift_07,s11,lift,small,right to left,adjacent,,10724.2,10816.8,1.54,51.3,97.9,c3 c4
-s11_lift_07_044,s11_lift_07,s11,lift,small,right to left,adjacent,,10982.4,11046.0,1.06,91.0,47.6,c3 c4
-s11_lift_07_045,s11_lift_07,s11,lift,small,right to left,adjacent,,11243.2,11350.3,1.78,44.7,198.5,c3 c4
-s11_lift_07_046,s11_lift_07,s11,lift,small,right to left,adjacent,,11515.9,11636.5,2.01,188.9,45.7,c3 c4
-s11_lift_07_047,s11_lift_07,s11,lift,small,right to left,adjacent,,11834.7,11950.3,1.93,51.2,163.4,c3 c4
-s11_lift_07_048,s11_lift_07,s11,lift,small,right to left,adjacent,,12112.0,12196.1,1.4,,,c3 c4
-s11_lift_07_049,s11_lift_07,s11,lift,small,right to left,adjacent,,12403.2,12509.3,1.77,,,c3 c4
-s11_lift_07_050,s11_lift_07,s11,lift,small,right to left,adjacent,,12665.0,12745.6,1.34,,,c3 c4
-s11_lift_07_051,s11_lift_07,s11,lift,small,right to left,adjacent,,12960.8,13073.9,1.89,,,c3 c4
-s11_lift_07_052,s11_lift_07,s11,lift,small,right to left,adjacent,,13240.5,13317.6,1.29,,,c3 c4
-s11_lift_07_053,s11_lift_07,s11,lift,small,right to left,adjacent,,13508.3,13581.3,1.22,,,c3 c4
-s11_lift_07_054,s11_lift_07,s11,lift,small,right to left,adjacent,,13755.0,13835.1,1.34,,,c3 c4
+s11_lift_07_001,s11_lift_07,s11,lift,small,right to left,adjacent,,210.1,265.1,0.92,189.1,186.7,c1 c2 c3 c4
+s11_lift_07_002,s11_lift_07,s11,lift,small,right to left,adjacent,,420.3,481.3,1.02,189.0,188.2,c1 c2 c3 c4
+s11_lift_07_003,s11_lift_07,s11,lift,small,right to left,adjacent,,640.0,724.1,1.4,185.7,149.8,c1 c2 c3 c4
+s11_lift_07_004,s11_lift_07,s11,lift,small,right to left,adjacent,,861.7,922.2,1.01,148.9,185.7,c1 c2 c3 c4
+s11_lift_07_005,s11_lift_07,s11,lift,small,right to left,adjacent,,1065.4,1171.0,1.76,186.4,115.3,c1 c2 c3 c4
+s11_lift_07_006,s11_lift_07,s11,lift,small,right to left,adjacent,,1329.6,1436.7,1.79,123.8,193.0,c1 c2 c3 c4
+s11_lift_07_007,s11_lift_07,s11,lift,small,right to left,adjacent,,1604.9,1726.5,2.03,189.4,80.2,c1 c2 c3 c4
+s11_lift_07_008,s11_lift_07,s11,lift,small,right to left,adjacent,,1901.1,2004.7,1.73,87.3,195.6,c1 c2 c3 c4
+s11_lift_07_009,s11_lift_07,s11,lift,small,right to left,adjacent,,2162.9,2304.0,2.35,190.1,40.7,c1 c2 c3 c4
+s11_lift_07_010,s11_lift_07,s11,lift,small,right to left,adjacent,,2526.2,2645.3,1.99,46.7,193.9,c1 c2 c3 c4
+s11_lift_07_011,s11_lift_07,s11,lift,small,right to left,adjacent,,2815.0,2901.0,1.43,187.0,149.3,c1 c2 c3 c4
+s11_lift_07_012,s11_lift_07,s11,lift,small,right to left,adjacent,,3040.7,3111.2,1.18,148.4,188.4,c1 c2 c3 c4
+s11_lift_07_013,s11_lift_07,s11,lift,small,right to left,adjacent,,3470.6,3548.6,1.3,177.5,149.9,c1 c2 c3 c4
+s11_lift_07_014,s11_lift_07,s11,lift,small,right to left,adjacent,,3696.8,3761.8,1.08,151.1,150.5,c1 c2 c3 c4
+s11_lift_07_015,s11_lift_07,s11,lift,small,right to left,adjacent,,3912.0,3971.0,0.98,148.3,147.6,c1 c2 c3 c4
+s11_lift_07_016,s11_lift_07,s11,lift,small,right to left,adjacent,,4121.7,4200.2,1.31,148.0,120.3,c1 c2 c3 c4
+s11_lift_07_017,s11_lift_07,s11,lift,small,right to left,adjacent,,4342.4,4416.9,1.24,120.0,151.2,c1 c2 c3 c4
+s11_lift_07_018,s11_lift_07,s11,lift,small,right to left,adjacent,,4576.1,4676.2,1.67,152.5,80.6,c1 c2 c3 c4
+s11_lift_07_019,s11_lift_07,s11,lift,small,right to left,adjacent,,4881.9,4993.0,1.85,80.6,156.4,c1 c2 c3 c4
+s11_lift_07_020,s11_lift_07,s11,lift,small,right to left,adjacent,,5123.6,5264.7,2.35,151.4,,c1 c2 c3 c4
+s11_lift_07_021,s11_lift_07,s11,lift,small,right to left,adjacent,,5491.9,5626.0,2.24,44.8,155.9,c1 c2 c3 c4
+s11_lift_07_022,s11_lift_07,s11,lift,small,right to left,adjacent,,5764.7,5827.2,1.04,148.6,123.0,c1 c2 c3 c4
+s11_lift_07_023,s11_lift_07,s11,lift,small,right to left,adjacent,,5988.4,6092.0,1.73,121.7,193.4,c1 c2 c3 c4
+s11_lift_07_024,s11_lift_07,s11,lift,small,right to left,adjacent,,6262.1,6367.2,1.75,183.2,123.0,c1 c2 c3 c4
+s11_lift_07_025,s11_lift_07,s11,lift,small,right to left,adjacent,,6498.3,6579.4,1.35,124.8,157.0,c1 c2 c3 c4
+s11_lift_07_026,s11_lift_07,s11,lift,small,right to left,adjacent,,6724.5,6805.6,1.35,150.7,120.6,c1 c2 c3 c4
+s11_lift_07_027,s11_lift_07,s11,lift,small,right to left,adjacent,,6926.7,6998.3,1.19,122.5,120.7,c1 c2 c3 c4
+s11_lift_07_028,s11_lift_07,s11,lift,small,right to left,adjacent,,7123.4,7183.5,1.0,124.5,121.6,c1 c2 c3 c4
+s11_lift_07_029,s11_lift_07,s11,lift,small,right to left,adjacent,,7313.6,7390.2,1.28,125.7,85.6,c1 c2 c3 c4
+s11_lift_07_030,s11_lift_07,s11,lift,small,right to left,adjacent,,7547.3,7630.4,1.38,89.3,128.7,c1 c2 c3 c4
+s11_lift_07_031,s11_lift_07,s11,lift,small,right to left,adjacent,,7788.0,7888.1,1.67,125.0,45.9,c1 c2 c3 c4
+s11_lift_07_032,s11_lift_07,s11,lift,small,right to left,adjacent,,8070.3,8174.4,1.73,48.4,128.3,c1 c2 c3 c4
+s11_lift_07_033,s11_lift_07,s11,lift,small,right to left,adjacent,,8310.0,8387.1,1.29,125.4,93.9,c1 c2 c3 c4
+s11_lift_07_034,s11_lift_07,s11,lift,small,right to left,adjacent,,8544.2,8632.3,1.47,88.7,195.5,c1 c2 c3 c4
+s11_lift_07_035,s11_lift_07,s11,lift,small,right to left,adjacent,,8788.4,8900.5,1.87,184.3,92.8,c1 c2 c3 c4
+s11_lift_07_036,s11_lift_07,s11,lift,small,right to left,adjacent,,9048.2,9141.8,1.56,88.3,160.7,c1 c2 c3 c4
+s11_lift_07_037,s11_lift_07,s11,lift,small,right to left,adjacent,,9273.4,9357.5,1.4,152.8,89.8,c1 c2 c3 c4
+s11_lift_07_038,s11_lift_07,s11,lift,small,right to left,adjacent,,9514.1,9598.2,1.4,91.4,125.8,c1 c2 c3 c4
+s11_lift_07_039,s11_lift_07,s11,lift,small,right to left,adjacent,,9744.8,9818.4,1.23,122.6,89.5,c1 c2 c3 c4
+s11_lift_07_040,s11_lift_07,s11,lift,small,right to left,adjacent,,9957.0,10030.1,1.22,94.1,92.4,c1 c2 c3 c4
+s11_lift_07_041,s11_lift_07,s11,lift,small,right to left,adjacent,,10185.7,10293.8,1.8,95.6,100.6,c1 c2 c3 c4
+s11_lift_07_042,s11_lift_07,s11,lift,small,right to left,adjacent,,10443.4,10526.0,1.38,97.1,55.0,c1 c2 c3 c4
+s11_lift_07_043,s11_lift_07,s11,lift,small,right to left,adjacent,,10724.2,10816.8,1.54,51.3,97.9,c1 c2 c3 c4
+s11_lift_07_044,s11_lift_07,s11,lift,small,right to left,adjacent,,10982.4,11046.0,1.06,91.0,47.6,c1 c2 c3 c4
+s11_lift_07_045,s11_lift_07,s11,lift,small,right to left,adjacent,,11243.2,11350.3,1.78,44.7,198.5,c1 c2 c3 c4
+s11_lift_07_046,s11_lift_07,s11,lift,small,right to left,adjacent,,11515.9,11636.5,2.01,188.9,45.7,c1 c2 c3 c4
+s11_lift_07_047,s11_lift_07,s11,lift,small,right to left,adjacent,,11834.7,11950.3,1.93,51.2,163.4,c1 c2 c3 c4
+s11_lift_07_048,s11_lift_07,s11,lift,small,right to left,adjacent,,12112.0,12196.1,1.4,,,c1 c2 c3 c4
+s11_lift_07_049,s11_lift_07,s11,lift,small,right to left,adjacent,,12403.2,12509.3,1.77,,,c1 c2 c3 c4
+s11_lift_07_050,s11_lift_07,s11,lift,small,right to left,adjacent,,12665.0,12745.6,1.34,,,c1 c2 c3 c4
+s11_lift_07_051,s11_lift_07,s11,lift,small,right to left,adjacent,,12960.8,13073.9,1.89,,,c1 c2 c3 c4
+s11_lift_07_052,s11_lift_07,s11,lift,small,right to left,adjacent,,13240.5,13317.6,1.29,,,c1 c2 c3 c4
+s11_lift_07_053,s11_lift_07,s11,lift,small,right to left,adjacent,,13508.3,13581.3,1.22,,,c1 c2 c3 c4
+s11_lift_07_054,s11_lift_07,s11,lift,small,right to left,adjacent,,13755.0,13835.1,1.34,,,c1 c2 c3 c4
 s11_lift_08_001,s11_lift_08,s11,lift,large,right to left,adjacent,,160.4,218.1,0.96,188.7,190.0,c1 c2 c3 c4
 s11_lift_08_002,s11_lift_08,s11,lift,large,right to left,adjacent,,393.6,441.9,0.8,193.3,191.9,c1 c2 c3 c4
 s11_lift_08_003,s11_lift_08,s11,lift,large,right to left,adjacent,,627.4,778.2,2.51,192.1,141.7,c1 c2 c3 c4
@@ -3089,11 +3105,13 @@ s11_lift_10_053,s11_lift_10,s11,lift,medium,right to left,adjacent,,14750.8,1489
 s11_lift_10_054,s11_lift_10,s11,lift,medium,right to left,adjacent,,15057.6,15142.1,1.41,102.0,57.0,c1 c2 c3 c4
 s11_lift_10_055,s11_lift_10,s11,lift,medium,right to left,adjacent,,15347.4,15440.2,1.55,57.2,59.2,c1 c2 c3 c4
 s11_lift_10_056,s11_lift_10,s11,lift,medium,right to left,adjacent,,15627.8,15728.1,1.67,61.3,59.6,c1 c2 c3 c4
-s11_pull_01_001,s11_pull_01,s11,pull,,toward camera 1,,,223.9,786.9,9.38,,,c1 c3 c4
+s11_lift_11_001,s11_lift_11,s11,lift,large,left to right,adjacent,,173.0,322.1,2.49,143.1,97.6,c4
+s11_lift_11_002,s11_lift_11,s11,lift,large,left to right,adjacent,,488.3,607.4,1.98,108.7,152.0,c4
+s11_pull_01_001,s11_pull_01,s11,pull,,toward camera 1,,,223.9,786.9,9.38,,,c1 c2 c3 c4
 s11_pull_02_001,s11_pull_02,s11,pull,,toward camera 1,,,257.2,803.2,9.1,,,c1 c2 c3 c4
 s11_pull_03_001,s11_pull_03,s11,pull,,toward camera 1,,,226.7,776.6,9.17,,,c1 c2 c3 c4
 s11_pull_04_001,s11_pull_04,s11,pull,,toward camera 1,,,188.5,699.0,8.51,,,c1 c2 c3
-s11_push_01_001,s11_push_01,s11,push,,away from camera 1,,,285.6,687.9,6.7,,,c2 c3 c4
+s11_push_01_001,s11_push_01,s11,push,,away from camera 1,,,285.6,687.9,6.7,,,c1 c2 c3 c4
 s11_push_02_001,s11_push_02,s11,push,,away from camera 1,,,228.6,683.0,7.57,,,c1 c2 c3 c4
 s11_push_03_001,s11_push_03,s11,push,,away from camera 1,,,189.1,641.8,7.54,,,c1 c2 c3 c4
 s11_push_04_001,s11_push_04,s11,push,,away from camera 1,,,251.3,674.2,7.05,,,c1 c2 c3 c4
@@ -3147,50 +3165,50 @@ s12_carry_02_008,s12_carry_02,s12,carry,large,right to left,distant,,2707.5,2940
 s12_carry_02_009,s12_carry_02,s12,carry,large,right to left,distant,,3097.9,3185.5,1.46,110.0,63.3,c1 c2 c4
 s12_carry_02_010,s12_carry_02,s12,carry,large,right to left,distant,,3363.7,3622.3,4.31,66.2,60.3,c1 c2 c4
 s12_carry_02_011,s12_carry_02,s12,carry,large,right to left,distant,,3792.5,4062.8,4.51,67.7,66.0,c1 c2 c4
-s12_lift_01_001,s12_lift_01,s12,lift,large,left to right,adjacent,,162.9,227.0,1.07,180.3,177.9,c1 c2
-s12_lift_01_002,s12_lift_01,s12,lift,large,left to right,adjacent,,406.2,462.2,0.93,179.3,179.4,c1 c2
-s12_lift_01_003,s12_lift_01,s12,lift,large,left to right,adjacent,,643.4,763.5,2.0,176.2,135.3,c1 c2
-s12_lift_01_004,s12_lift_01,s12,lift,large,left to right,adjacent,,922.6,1037.7,1.92,132.3,178.2,c1 c2
-s12_lift_01_005,s12_lift_01,s12,lift,large,left to right,adjacent,,1209.9,1389.1,2.99,175.3,96.9,c1 c2
-s12_lift_01_006,s12_lift_01,s12,lift,large,left to right,adjacent,,1574.2,1701.4,2.12,101.3,184.6,c1 c2
-s12_lift_01_007,s12_lift_01,s12,lift,large,left to right,adjacent,,1876.5,2070.7,3.24,177.8,48.7,c1 c2
-s12_lift_01_008,s12_lift_01,s12,lift,large,left to right,adjacent,,2279.9,2417.0,2.28,58.4,188.3,c1 c2
-s12_lift_01_009,s12_lift_01,s12,lift,large,left to right,adjacent,,2608.2,2731.3,2.05,177.6,134.8,c1 c2
-s12_lift_01_010,s12_lift_01,s12,lift,large,left to right,adjacent,,2918.5,3022.6,1.73,129.1,179.5,c1 c2
-s12_lift_01_011,s12_lift_01,s12,lift,large,left to right,adjacent,,3184.7,3295.8,1.85,173.2,133.8,c1 c2
-s12_lift_01_012,s12_lift_01,s12,lift,large,left to right,adjacent,,3477.0,3556.1,1.32,131.3,136.0,c1 c2
-s12_lift_01_013,s12_lift_01,s12,lift,large,left to right,adjacent,,3727.2,3788.3,1.02,129.3,133.0,c1 c2
-s12_lift_01_014,s12_lift_01,s12,lift,large,left to right,adjacent,,3943.4,4048.5,1.75,135.2,105.6,c1 c2
-s12_lift_01_015,s12_lift_01,s12,lift,large,left to right,adjacent,,4256.7,4420.8,2.74,101.6,144.3,c1 c2
-s12_lift_01_016,s12_lift_01,s12,lift,large,left to right,adjacent,,4580.0,4728.1,2.47,144.0,50.9,c1 c2
-s12_lift_01_017,s12_lift_01,s12,lift,large,left to right,adjacent,,4878.3,4997.4,1.98,60.8,148.7,c1 c2
-s12_lift_01_018,s12_lift_01,s12,lift,large,left to right,adjacent,,5169.5,5266.6,1.62,142.4,103.9,c1 c2
-s12_lift_01_019,s12_lift_01,s12,lift,large,left to right,adjacent,,5446.8,5584.9,2.3,99.4,184.3,c1 c2
-s12_lift_01_020,s12_lift_01,s12,lift,large,left to right,adjacent,,5768.1,5943.2,2.92,175.3,100.0,c1 c2
-s12_lift_01_021,s12_lift_01,s12,lift,large,left to right,adjacent,,6121.4,6259.5,2.3,99.3,145.0,c1 c2
-s12_lift_01_022,s12_lift_01,s12,lift,large,left to right,adjacent,,6419.7,6560.8,2.35,135.2,97.1,c1 c2
-s12_lift_01_023,s12_lift_01,s12,lift,large,left to right,adjacent,,6741.0,6812.0,1.18,104.8,104.5,c1 c2
-s12_lift_01_024,s12_lift_01,s12,lift,large,left to right,adjacent,,6975.2,7057.3,1.37,103.6,104.1,c1 c2
-s12_lift_01_025,s12_lift_01,s12,lift,large,left to right,adjacent,,7222.4,7323.5,1.69,111.9,62.1,c1 c2
-s12_lift_01_026,s12_lift_01,s12,lift,large,left to right,adjacent,,7488.7,7618.8,2.17,68.2,119.7,c1 c2
-s12_lift_01_027,s12_lift_01,s12,lift,large,left to right,adjacent,,7783.9,7874.0,1.5,113.0,65.9,c1 c2
-s12_lift_01_028,s12_lift_01,s12,lift,large,left to right,adjacent,,8035.2,8156.3,2.02,69.5,188.8,c1 c2
-s12_lift_01_029,s12_lift_01,s12,lift,large,left to right,adjacent,,8389.5,8564.6,2.92,173.5,60.7,c1 c2
-s12_lift_01_030,s12_lift_01,s12,lift,large,left to right,adjacent,,8838.9,8994.0,2.59,68.1,157.3,c1 c2
-s12_lift_01_031,s12_lift_01,s12,lift,large,left to right,adjacent,,9190.2,9338.3,2.47,154.0,72.9,c1 c2
-s12_lift_01_032,s12_lift_01,s12,lift,large,left to right,adjacent,,9549.5,9663.6,1.9,70.8,119.1,c1 c2
-s12_lift_01_033,s12_lift_01,s12,lift,large,left to right,adjacent,,9832.8,9936.9,1.74,116.6,65.4,c1 c2
-s12_lift_01_034,s12_lift_01,s12,lift,large,left to right,adjacent,,10109.0,10179.1,1.17,72.0,66.8,c1 c2
-s12_lift_01_035,s12_lift_01,s12,lift,large,left to right,adjacent,,10363.3,10450.4,1.45,69.6,68.0,c1 c2
-s12_lift_02_001,s12_lift_02,s12,lift,large,left to right,adjacent,,102.6,244.7,2.37,105.8,192.6,c1
-s12_lift_02_002,s12_lift_02,s12,lift,large,left to right,adjacent,,400.9,551.0,2.5,179.8,95.6,c1
-s12_lift_02_003,s12_lift_02,s12,lift,large,left to right,adjacent,,678.1,798.2,2.0,103.4,150.3,c1
-s12_lift_02_004,s12_lift_02,s12,lift,large,left to right,adjacent,,937.4,1063.5,2.1,152.5,114.4,c1
-s12_lift_02_005,s12_lift_02,s12,lift,large,left to right,adjacent,,1223.6,1279.7,0.94,112.4,111.8,c1
-s12_lift_02_006,s12_lift_02,s12,lift,large,left to right,adjacent,,1391.8,1440.8,0.82,113.6,115.0,c1
-s12_lift_02_007,s12_lift_02,s12,lift,large,left to right,adjacent,,1568.0,1656.0,1.47,111.0,68.2,c1
-s12_lift_02_008,s12_lift_02,s12,lift,large,left to right,adjacent,,1794.2,1905.3,1.85,76.6,120.3,c1
-s12_lift_02_009,s12_lift_02,s12,lift,large,left to right,adjacent,,2033.4,2144.5,1.85,111.5,68.4,c1
+s12_lift_01_001,s12_lift_01,s12,lift,large,left to right,adjacent,,162.9,227.0,1.07,180.3,177.9,c1 c2 c4
+s12_lift_01_002,s12_lift_01,s12,lift,large,left to right,adjacent,,406.2,462.2,0.93,179.3,179.4,c1 c2 c4
+s12_lift_01_003,s12_lift_01,s12,lift,large,left to right,adjacent,,643.4,763.5,2.0,176.2,135.3,c1 c2 c4
+s12_lift_01_004,s12_lift_01,s12,lift,large,left to right,adjacent,,922.6,1037.7,1.92,132.3,178.2,c1 c2 c4
+s12_lift_01_005,s12_lift_01,s12,lift,large,left to right,adjacent,,1209.9,1389.1,2.99,175.3,96.9,c1 c2 c4
+s12_lift_01_006,s12_lift_01,s12,lift,large,left to right,adjacent,,1574.2,1701.4,2.12,101.3,184.6,c1 c2 c4
+s12_lift_01_007,s12_lift_01,s12,lift,large,left to right,adjacent,,1876.5,2070.7,3.24,177.8,48.7,c1 c2 c4
+s12_lift_01_008,s12_lift_01,s12,lift,large,left to right,adjacent,,2279.9,2417.0,2.28,58.4,188.3,c1 c2 c4
+s12_lift_01_009,s12_lift_01,s12,lift,large,left to right,adjacent,,2608.2,2731.3,2.05,177.6,134.8,c1 c2 c4
+s12_lift_01_010,s12_lift_01,s12,lift,large,left to right,adjacent,,2918.5,3022.6,1.73,129.1,179.5,c1 c2 c4
+s12_lift_01_011,s12_lift_01,s12,lift,large,left to right,adjacent,,3184.7,3295.8,1.85,173.2,133.8,c1 c2 c4
+s12_lift_01_012,s12_lift_01,s12,lift,large,left to right,adjacent,,3477.0,3556.1,1.32,131.3,136.0,c1 c2 c4
+s12_lift_01_013,s12_lift_01,s12,lift,large,left to right,adjacent,,3727.2,3788.3,1.02,129.3,133.0,c1 c2 c4
+s12_lift_01_014,s12_lift_01,s12,lift,large,left to right,adjacent,,3943.4,4048.5,1.75,135.2,105.6,c1 c2 c4
+s12_lift_01_015,s12_lift_01,s12,lift,large,left to right,adjacent,,4256.7,4420.8,2.74,101.6,144.3,c1 c2 c4
+s12_lift_01_016,s12_lift_01,s12,lift,large,left to right,adjacent,,4580.0,4728.1,2.47,144.0,50.9,c1 c2 c4
+s12_lift_01_017,s12_lift_01,s12,lift,large,left to right,adjacent,,4878.3,4997.4,1.98,60.8,148.7,c1 c2 c4
+s12_lift_01_018,s12_lift_01,s12,lift,large,left to right,adjacent,,5169.5,5266.6,1.62,142.4,103.9,c1 c2 c4
+s12_lift_01_019,s12_lift_01,s12,lift,large,left to right,adjacent,,5446.8,5584.9,2.3,99.4,184.3,c1 c2 c4
+s12_lift_01_020,s12_lift_01,s12,lift,large,left to right,adjacent,,5768.1,5943.2,2.92,175.3,100.0,c1 c2 c4
+s12_lift_01_021,s12_lift_01,s12,lift,large,left to right,adjacent,,6121.4,6259.5,2.3,99.3,145.0,c1 c2 c4
+s12_lift_01_022,s12_lift_01,s12,lift,large,left to right,adjacent,,6419.7,6560.8,2.35,135.2,97.1,c1 c2 c4
+s12_lift_01_023,s12_lift_01,s12,lift,large,left to right,adjacent,,6741.0,6812.0,1.18,104.8,104.5,c1 c2 c4
+s12_lift_01_024,s12_lift_01,s12,lift,large,left to right,adjacent,,6975.2,7057.3,1.37,103.6,104.1,c1 c2 c4
+s12_lift_01_025,s12_lift_01,s12,lift,large,left to right,adjacent,,7222.4,7323.5,1.69,111.9,62.1,c1 c2 c4
+s12_lift_01_026,s12_lift_01,s12,lift,large,left to right,adjacent,,7488.7,7618.8,2.17,68.2,119.7,c1 c2 c4
+s12_lift_01_027,s12_lift_01,s12,lift,large,left to right,adjacent,,7783.9,7874.0,1.5,113.0,65.9,c1 c2 c4
+s12_lift_01_028,s12_lift_01,s12,lift,large,left to right,adjacent,,8035.2,8156.3,2.02,69.5,188.8,c1 c2 c4
+s12_lift_01_029,s12_lift_01,s12,lift,large,left to right,adjacent,,8389.5,8564.6,2.92,173.5,60.7,c1 c2 c4
+s12_lift_01_030,s12_lift_01,s12,lift,large,left to right,adjacent,,8838.9,8994.0,2.59,68.1,157.3,c1 c2 c4
+s12_lift_01_031,s12_lift_01,s12,lift,large,left to right,adjacent,,9190.2,9338.3,2.47,154.0,72.9,c1 c2 c4
+s12_lift_01_032,s12_lift_01,s12,lift,large,left to right,adjacent,,9549.5,9663.6,1.9,70.8,119.1,c1 c2 c4
+s12_lift_01_033,s12_lift_01,s12,lift,large,left to right,adjacent,,9832.8,9936.9,1.74,116.6,65.4,c1 c2 c4
+s12_lift_01_034,s12_lift_01,s12,lift,large,left to right,adjacent,,10109.0,10179.1,1.17,72.0,66.8,c1 c2 c4
+s12_lift_01_035,s12_lift_01,s12,lift,large,left to right,adjacent,,10363.3,10450.4,1.45,69.6,68.0,c1 c2 c4
+s12_lift_02_001,s12_lift_02,s12,lift,large,left to right,adjacent,,102.6,244.7,2.37,105.8,192.6,c1 c3
+s12_lift_02_002,s12_lift_02,s12,lift,large,left to right,adjacent,,400.9,551.0,2.5,179.8,95.6,c1 c3
+s12_lift_02_003,s12_lift_02,s12,lift,large,left to right,adjacent,,678.1,798.2,2.0,103.4,150.3,c1 c3
+s12_lift_02_004,s12_lift_02,s12,lift,large,left to right,adjacent,,937.4,1063.5,2.1,152.5,114.4,c1 c3
+s12_lift_02_005,s12_lift_02,s12,lift,large,left to right,adjacent,,1223.6,1279.7,0.94,112.4,111.8,c1 c3
+s12_lift_02_006,s12_lift_02,s12,lift,large,left to right,adjacent,,1391.8,1440.8,0.82,113.6,115.0,c1 c3
+s12_lift_02_007,s12_lift_02,s12,lift,large,left to right,adjacent,,1568.0,1656.0,1.47,111.0,68.2,c1 c3
+s12_lift_02_008,s12_lift_02,s12,lift,large,left to right,adjacent,,1794.2,1905.3,1.85,76.6,120.3,c1 c3
+s12_lift_02_009,s12_lift_02,s12,lift,large,left to right,adjacent,,2033.4,2144.5,1.85,111.5,68.4,c1 c3
 s12_lift_03_001,s12_lift_03,s12,lift,large,left to right,adjacent,,112.7,300.4,3.13,70.8,190.7,c1 c3
 s12_lift_03_002,s12_lift_03,s12,lift,large,left to right,adjacent,,512.1,698.2,3.1,173.3,67.0,c1 c3
 s12_lift_03_003,s12_lift_03,s12,lift,large,left to right,adjacent,,900.1,1066.2,2.77,74.9,154.1,c1
@@ -3453,9 +3471,101 @@ s12_lift_11_053,s12_lift_11,s12,lift,small,right to left,adjacent,,16935.6,17055
 s12_lift_11_054,s12_lift_11,s12,lift,small,right to left,adjacent,,17256.2,17356.3,1.67,52.2,93.2,c1 c2 c3 c4
 s12_lift_11_055,s12_lift_11,s12,lift,small,right to left,adjacent,,17556.7,17628.8,1.2,92.7,48.5,c1 c2 c3 c4
 s12_lift_11_056,s12_lift_11,s12,lift,small,right to left,adjacent,,17879.8,17960.3,1.34,51.0,51.6,c1 c2 c3 c4
+s12_lift_12_001,s12_lift_12,s12,lift,medium,left to right,adjacent,,155.6,211.6,0.93,180.8,180.5,c1
+s12_lift_12_002,s12_lift_12,s12,lift,medium,left to right,adjacent,,361.8,422.8,1.02,181.6,181.2,c1
+s12_lift_12_003,s12_lift_12,s12,lift,medium,left to right,adjacent,,572.0,711.1,2.32,178.5,146.4,c1
+s12_lift_12_004,s12_lift_12,s12,lift,medium,left to right,adjacent,,862.2,958.3,1.6,148.6,177.2,c1
+s12_lift_12_005,s12_lift_12,s12,lift,medium,left to right,adjacent,,1130.5,1244.6,1.9,177.9,115.9,c1
+s12_lift_12_006,s12_lift_12,s12,lift,medium,left to right,adjacent,,1447.8,1555.9,1.8,116.2,178.8,c1
+s12_lift_12_007,s12_lift_12,s12,lift,medium,left to right,adjacent,,1728.0,1866.1,2.3,172.7,89.3,c1
+s12_lift_12_008,s12_lift_12,s12,lift,medium,left to right,adjacent,,2026.3,2151.4,2.09,94.6,181.8,c1
+s12_lift_12_009,s12_lift_12,s12,lift,medium,left to right,adjacent,,2330.6,2476.7,2.43,173.1,49.4,c1
+s12_lift_12_010,s12_lift_12,s12,lift,medium,left to right,adjacent,,2650.9,2767.0,1.93,61.7,181.6,c1
+s12_lift_12_011,s12_lift_12,s12,lift,medium,left to right,adjacent,,2945.1,3041.2,1.6,173.2,141.9,c1
+s12_lift_12_012,s12_lift_12,s12,lift,medium,left to right,adjacent,,3196.4,3289.4,1.55,143.4,175.9,c1
+s12_lift_12_013,s12_lift_12,s12,lift,medium,left to right,adjacent,,3473.6,3585.7,1.87,172.2,141.5,c1
+s12_lift_12_014,s12_lift_12,s12,lift,medium,left to right,adjacent,,3740.9,3812.9,1.2,143.3,144.4,c1
+s12_lift_12_015,s12_lift_12,s12,lift,medium,left to right,adjacent,,3975.1,4061.1,1.43,144.4,144.5,c1
+s12_lift_12_016,s12_lift_12,s12,lift,medium,left to right,adjacent,,4210.3,4306.4,1.6,146.2,118.0,c1
+s12_lift_12_017,s12_lift_12,s12,lift,medium,left to right,adjacent,,4445.5,4577.6,2.2,117.9,149.0,c1
+s12_lift_12_018,s12_lift_12,s12,lift,medium,left to right,adjacent,,4729.8,4844.9,1.92,151.8,90.1,c1
+s12_lift_12_019,s12_lift_12,s12,lift,medium,left to right,adjacent,,4995.0,5143.1,2.47,92.8,157.3,c1
+s12_lift_12_020,s12_lift_12,s12,lift,medium,left to right,adjacent,,5298.3,5433.4,2.25,154.5,52.8,c1
+s12_lift_12_021,s12_lift_12,s12,lift,medium,left to right,adjacent,,5620.6,5771.7,2.52,57.6,154.8,c1
+s12_lift_12_022,s12_lift_12,s12,lift,medium,left to right,adjacent,,5939.9,6052.0,1.87,149.6,119.0,c1
+s12_lift_12_023,s12_lift_12,s12,lift,medium,left to right,adjacent,,6205.1,6330.2,2.08,116.0,181.1,c1
+s12_lift_12_024,s12_lift_12,s12,lift,medium,left to right,adjacent,,6491.4,6625.5,2.24,172.8,114.6,c1
+s12_lift_12_025,s12_lift_12,s12,lift,medium,left to right,adjacent,,6776.6,6872.7,1.6,116.0,150.3,c1
+s12_lift_12_026,s12_lift_12,s12,lift,medium,left to right,adjacent,,7046.9,7156.0,1.82,150.7,117.9,c1
+s12_lift_12_027,s12_lift_12,s12,lift,medium,left to right,adjacent,,7303.1,7428.2,2.08,119.2,122.5,c1
+s12_lift_12_028,s12_lift_12,s12,lift,medium,left to right,adjacent,,7601.4,7695.5,1.57,120.2,121.3,c1
+s12_lift_12_029,s12_lift_12,s12,lift,medium,left to right,adjacent,,7841.6,7928.7,1.45,124.7,92.0,c1
+s12_lift_12_030,s12_lift_12,s12,lift,medium,left to right,adjacent,,8082.8,8186.9,1.73,94.9,133.3,c1
+s12_lift_12_031,s12_lift_12,s12,lift,medium,left to right,adjacent,,8341.1,8442.2,1.69,130.2,54.9,c1
+s12_lift_12_032,s12_lift_12,s12,lift,medium,left to right,adjacent,,8608.3,8713.4,1.75,59.6,134.5,c1
+s12_lift_12_033,s12_lift_12,s12,lift,medium,left to right,adjacent,,8861.5,8951.6,1.5,130.5,96.9,c1
+s12_lift_12_034,s12_lift_12,s12,lift,medium,left to right,adjacent,,9119.8,9229.9,1.84,94.2,179.1,c1
+s12_lift_12_035,s12_lift_12,s12,lift,medium,left to right,adjacent,,9437.1,9618.2,3.02,175.2,83.5,c1
+s12_lift_12_036,s12_lift_12,s12,lift,medium,left to right,adjacent,,9758.4,9872.5,1.9,91.5,156.9,c1
+s12_lift_12_037,s12_lift_12,s12,lift,medium,left to right,adjacent,,10029.6,10158.7,2.15,150.5,86.5,c1
+s12_lift_12_038,s12_lift_12,s12,lift,medium,left to right,adjacent,,10323.9,10441.0,1.95,90.7,126.1,c1
+s12_lift_12_039,s12_lift_12,s12,lift,medium,left to right,adjacent,,10589.1,10689.2,1.67,126.9,92.4,c1
+s12_lift_12_040,s12_lift_12,s12,lift,medium,left to right,adjacent,,10849.4,10916.4,1.12,95.4,96.9,c1
+s12_lift_12_041,s12_lift_12,s12,lift,medium,left to right,adjacent,,11078.6,11156.6,1.3,97.9,96.8,c1
+s12_lift_12_042,s12_lift_12,s12,lift,medium,left to right,adjacent,,11311.8,11389.9,1.3,95.6,53.0,c1
+s12_lift_12_043,s12_lift_12,s12,lift,medium,left to right,adjacent,,11550.0,11619.1,1.15,55.4,102.6,c1
+s12_lift_12_044,s12_lift_12,s12,lift,medium,left to right,adjacent,,11806.2,11876.3,1.17,95.3,53.6,c1
+s12_lift_12_045,s12_lift_12,s12,lift,medium,left to right,adjacent,,12055.5,12187.6,2.2,57.6,185.9,c1
+s12_lift_12_046,s12_lift_12,s12,lift,medium,left to right,adjacent,,12364.7,12518.9,2.57,175.1,44.9,c1
+s12_lift_12_047,s12_lift_12,s12,lift,medium,left to right,adjacent,,12694.0,12835.2,2.35,53.3,158.2,c1
+s12_lift_12_048,s12_lift_12,s12,lift,medium,left to right,adjacent,,12971.3,13087.4,1.94,150.8,47.2,c1
+s12_lift_12_049,s12_lift_12,s12,lift,medium,left to right,adjacent,,13277.6,13438.7,2.69,56.4,130.7,c1
+s12_lift_12_050,s12_lift_12,s12,lift,medium,left to right,adjacent,,13596.9,13704.0,1.79,129.4,53.6,c1
+s12_lift_12_051,s12_lift_12,s12,lift,medium,left to right,adjacent,,13895.1,14015.3,2.0,58.4,98.5,c1
+s12_lift_12_052,s12_lift_12,s12,lift,medium,left to right,adjacent,,14183.4,14275.5,1.54,96.9,52.1,c1
+s12_lift_12_053,s12_lift_12,s12,lift,medium,left to right,adjacent,,14469.7,14532.7,1.05,52.3,53.6,c1
+s12_lift_12_054,s12_lift_12,s12,lift,medium,left to right,adjacent,,14717.9,14786.0,1.14,55.2,56.3,c1
+s12_lift_13_001,s12_lift_13,s12,lift,large,right to left,adjacent,,155.0,229.1,1.23,180.2,181.1,c1
+s12_lift_13_002,s12_lift_13,s12,lift,large,right to left,adjacent,,412.3,477.3,1.08,180.9,180.3,c1
+s12_lift_13_003,s12_lift_13,s12,lift,large,right to left,adjacent,,639.5,764.6,2.09,179.6,135.7,c1
+s12_lift_13_004,s12_lift_13,s12,lift,large,right to left,adjacent,,934.7,1037.8,1.72,131.0,181.7,c1
+s12_lift_13_005,s12_lift_13,s12,lift,large,right to left,adjacent,,1216.0,1409.2,3.22,174.8,97.6,c1
+s12_lift_13_006,s12_lift_13,s12,lift,large,right to left,adjacent,,1591.3,1719.5,2.14,103.0,184.9,c1
+s12_lift_13_007,s12_lift_13,s12,lift,large,right to left,adjacent,,1929.7,2155.9,3.77,176.3,54.2,c1
+s12_lift_13_008,s12_lift_13,s12,lift,large,right to left,adjacent,,2338.0,2459.1,2.02,65.8,187.6,c1
+s12_lift_13_009,s12_lift_13,s12,lift,large,right to left,adjacent,,2680.3,2794.4,1.9,175.8,131.2,c1
+s12_lift_13_010,s12_lift_13,s12,lift,large,right to left,adjacent,,2981.6,3087.7,1.77,130.1,179.9,c1
+s12_lift_13_011,s12_lift_13,s12,lift,large,right to left,adjacent,,3259.9,3373.0,1.88,177.7,132.2,c1
+s12_lift_13_012,s12_lift_13,s12,lift,large,right to left,adjacent,,3542.1,3610.2,1.13,135.0,140.7,c1
+s12_lift_13_013,s12_lift_13,s12,lift,large,right to left,adjacent,,3782.3,3848.4,1.1,136.4,140.5,c1
+s12_lift_13_014,s12_lift_13,s12,lift,large,right to left,adjacent,,4017.6,4116.7,1.65,136.6,100.0,c1
+s12_lift_13_015,s12_lift_13,s12,lift,large,right to left,adjacent,,5092.5,5167.6,1.25,135.3,140.4,c1
+s12_lift_13_016,s12_lift_13,s12,lift,large,right to left,adjacent,,5353.8,5424.8,1.18,136.5,139.7,c1
+s12_lift_13_017,s12_lift_13,s12,lift,large,right to left,adjacent,,5600.0,5721.1,2.02,136.9,99.8,c1
+s12_lift_13_018,s12_lift_13,s12,lift,large,right to left,adjacent,,5887.3,6008.4,2.02,101.2,146.4,c1
+s12_lift_13_019,s12_lift_13,s12,lift,large,right to left,adjacent,,6176.5,6300.7,2.07,137.0,54.4,c1
+s12_lift_13_020,s12_lift_13,s12,lift,large,right to left,adjacent,,6468.8,6597.9,2.15,59.3,149.7,c1
+s12_lift_13_021,s12_lift_13,s12,lift,large,right to left,adjacent,,6777.1,6878.2,1.68,136.7,102.3,c1
+s12_lift_13_022,s12_lift_13,s12,lift,large,right to left,adjacent,,7048.3,7182.5,2.24,100.6,187.4,c1
+s12_lift_13_023,s12_lift_13,s12,lift,large,right to left,adjacent,,7387.6,7558.8,2.85,175.1,97.4,c1
+s12_lift_13_024,s12_lift_13,s12,lift,large,right to left,adjacent,,7719.9,7832.1,1.87,99.7,144.7,c1
+s12_lift_13_025,s12_lift_13,s12,lift,large,right to left,adjacent,,8005.2,8112.3,1.79,136.3,97.3,c1
+s12_lift_13_026,s12_lift_13,s12,lift,large,right to left,adjacent,,8276.5,8347.5,1.18,102.7,103.4,c1
+s12_lift_13_027,s12_lift_13,s12,lift,large,right to left,adjacent,,8534.7,8597.8,1.05,104.9,106.1,c1
+s12_lift_13_028,s12_lift_13,s12,lift,large,right to left,adjacent,,8762.9,8914.0,2.52,109.9,60.8,c1
+s12_lift_13_029,s12_lift_13,s12,lift,large,right to left,adjacent,,9094.2,9188.3,1.57,68.9,118.9,c1
+s12_lift_13_030,s12_lift_13,s12,lift,large,right to left,adjacent,,9356.4,9448.5,1.54,111.7,65.8,c1
+s12_lift_13_031,s12_lift_13,s12,lift,large,right to left,adjacent,,9643.7,9785.8,2.37,72.3,186.4,c1
+s12_lift_13_032,s12_lift_13,s12,lift,large,right to left,adjacent,,10002.0,10197.2,3.25,174.9,49.8,c1
+s12_lift_13_033,s12_lift_13,s12,lift,large,right to left,adjacent,,10375.4,10519.5,2.4,62.9,149.8,c1
+s12_lift_13_034,s12_lift_13,s12,lift,large,right to left,adjacent,,10695.7,10832.8,2.28,144.6,62.5,c1
+s12_lift_13_035,s12_lift_13,s12,lift,large,right to left,adjacent,,11005.0,11145.1,2.34,68.5,118.8,c1
+s12_lift_13_036,s12_lift_13,s12,lift,large,right to left,adjacent,,11315.2,11430.3,1.92,115.2,65.3,c1
+s12_lift_13_037,s12_lift_13,s12,lift,large,right to left,adjacent,,11602.5,11681.6,1.32,71.2,72.1,c1
+s12_lift_13_038,s12_lift_13,s12,lift,large,right to left,adjacent,,11879.8,11958.8,1.32,67.9,67.4,c1
 s12_pull_01_001,s12_pull_01,s12,pull,,toward camera 1,,,190.2,855.8,11.09,,,c1 c2 c3 c4
 s12_pull_02_001,s12_pull_02,s12,pull,,toward camera 1,,,189.2,778.8,9.83,,,c1 c2 c3 c4
-s12_pull_03_001,s12_pull_03,s12,pull,,toward camera 1,,,156.4,775.7,10.32,,,c1 c3 c4
+s12_pull_03_001,s12_pull_03,s12,pull,,toward camera 1,,,156.4,775.7,10.32,,,c1 c2 c3 c4
 s12_pull_04_001,s12_pull_04,s12,pull,,toward camera 1,,,152.1,759.2,10.12,,,c1 c2 c3 c4
 s12_pull_05_001,s12_pull_05,s12,pull,,away from camera 1,,,141.3,817.0,11.26,,,c2 c3 c4
 s12_pull_06_001,s12_pull_06,s12,pull,,away from camera 1,,,149.1,849.9,11.68,,,c2 c3 c4
@@ -3757,171 +3867,171 @@ s14_carry_02_008,s14_carry_02,s14,carry,large,right to left,distant,,3341.6,3565
 s14_carry_02_009,s14_carry_02,s14,carry,large,right to left,distant,,3787.4,3844.2,0.95,,,c1 c2 c3 c5
 s14_carry_02_010,s14_carry_02,s14,carry,large,right to left,distant,,4092.2,4349.6,4.29,,,c1 c2 c3 c5
 s14_carry_02_011,s14_carry_02,s14,carry,large,right to left,distant,,4622.7,4900.9,4.64,,,c1 c2 c3 c5
-s14_lift_01_001,s14_lift_01,s14,lift,medium,left to right,adjacent,,122.5,174.8,0.87,178.7,180.1,c1 c3 c4 c5
-s14_lift_01_002,s14_lift_01,s14,lift,medium,left to right,adjacent,,431.7,488.7,0.95,174.4,177.7,c1 c3 c4 c5
-s14_lift_01_003,s14_lift_01,s14,lift,medium,left to right,adjacent,,732.1,842.1,1.83,176.4,142.8,c1 c3 c4 c5
-s14_lift_01_004,s14_lift_01,s14,lift,medium,left to right,adjacent,,1076.3,1157.5,1.35,140.1,173.7,c1 c3 c4 c5
-s14_lift_01_005,s14_lift_01,s14,lift,medium,left to right,adjacent,,1414.9,1545.0,2.17,177.1,120.0,c1 c3 c4 c5
-s14_lift_01_006,s14_lift_01,s14,lift,medium,left to right,adjacent,,1763.2,1859.0,1.6,125.4,183.6,c1 c3 c4 c5
-s14_lift_01_007,s14_lift_01,s14,lift,medium,left to right,adjacent,,2118.2,2233.7,1.92,158.7,83.8,c1 c3 c4 c5
-s14_lift_01_008,s14_lift_01,s14,lift,medium,left to right,adjacent,,2456.5,2564.7,1.8,106.7,183.5,c1 c3 c4 c5
-s14_lift_01_009,s14_lift_01,s14,lift,medium,left to right,adjacent,,2843.2,2980.1,2.28,171.3,50.8,c1 c3 c4 c5
-s14_lift_01_010,s14_lift_01,s14,lift,medium,left to right,adjacent,,3219.3,3337.3,1.97,64.6,185.3,c1 c3 c4 c5
-s14_lift_01_011,s14_lift_01,s14,lift,medium,left to right,adjacent,,3616.9,3693.0,1.27,155.2,141.1,c1 c3 c4 c5
-s14_lift_01_012,s14_lift_01,s14,lift,medium,left to right,adjacent,,3923.9,3989.3,1.09,147.1,178.3,c1 c3 c4 c5
-s14_lift_01_013,s14_lift_01,s14,lift,medium,left to right,adjacent,,4283.5,4367.3,1.4,163.4,144.3,c1 c3 c4 c5
-s14_lift_01_014,s14_lift_01,s14,lift,medium,left to right,adjacent,,4585.5,4655.9,1.17,141.5,143.0,c1 c3 c4 c5
-s14_lift_01_015,s14_lift_01,s14,lift,medium,left to right,adjacent,,4903.9,4970.2,1.11,139.2,139.8,c1 c3 c4 c5
-s14_lift_01_016,s14_lift_01,s14,lift,medium,left to right,adjacent,,5216.2,5295.5,1.32,142.9,120.9,c1 c3 c4 c5
-s14_lift_01_017,s14_lift_01,s14,lift,medium,left to right,adjacent,,5544.5,5654.8,1.84,124.5,,c1 c3 c4 c5
-s14_lift_01_018,s14_lift_01,s14,lift,medium,left to right,adjacent,,5893.0,5992.1,1.65,,,c1 c3 c4 c5
-s14_lift_01_019,s14_lift_01,s14,lift,medium,left to right,adjacent,,6203.0,6291.4,1.47,,,c1 c3 c4 c5
-s14_lift_01_020,s14_lift_01,s14,lift,medium,left to right,adjacent,,6560.6,6677.7,1.95,,,c1 c3 c4 c5
-s14_lift_01_021,s14_lift_01,s14,lift,medium,left to right,adjacent,,6941.8,7040.8,1.65,,,c1 c3 c4 c5
-s14_lift_01_022,s14_lift_01,s14,lift,medium,left to right,adjacent,,7310.0,7368.4,0.97,,,c1 c3 c4 c5
-s14_lift_01_023,s14_lift_01,s14,lift,medium,left to right,adjacent,,7601.6,7705.3,1.73,,,c1 c3 c4 c5
-s14_lift_01_024,s14_lift_01,s14,lift,medium,left to right,adjacent,,7988.9,8087.8,1.65,,,c1 c3 c4 c5
-s14_lift_01_025,s14_lift_01,s14,lift,medium,left to right,adjacent,,8285.9,8374.1,1.47,,,c1 c3 c4 c5
-s14_lift_01_026,s14_lift_01,s14,lift,medium,left to right,adjacent,,8610.3,8687.6,1.29,,,c1 c3 c4 c5
-s14_lift_01_027,s14_lift_01,s14,lift,medium,left to right,adjacent,,8918.5,8975.5,0.95,,,c1 c3 c4 c5
-s14_lift_01_028,s14_lift_01,s14,lift,medium,left to right,adjacent,,9215.0,9279.8,1.08,,,c1 c3 c4 c5
-s14_lift_01_029,s14_lift_01,s14,lift,medium,left to right,adjacent,,9509.0,9570.4,1.02,,,c1 c3 c4 c5
-s14_lift_01_030,s14_lift_01,s14,lift,medium,left to right,adjacent,,9803.3,9892.5,1.49,,,c1 c3 c4 c5
-s14_lift_01_031,s14_lift_01,s14,lift,medium,left to right,adjacent,,10121.7,10200.9,1.32,,,c1 c3 c4 c5
-s14_lift_01_032,s14_lift_01,s14,lift,medium,left to right,adjacent,,10431.9,10566.1,2.24,,,c1 c3 c4 c5
-s14_lift_01_033,s14_lift_01,s14,lift,medium,left to right,adjacent,,10805.5,10860.2,0.91,,,c1 c3 c4 c5
-s14_lift_01_034,s14_lift_01,s14,lift,medium,left to right,adjacent,,11081.4,11193.9,1.88,,,c1 c3 c4 c5
-s14_lift_01_035,s14_lift_01,s14,lift,medium,left to right,adjacent,,11465.1,11574.9,1.83,,,c1 c3 c4 c5
-s14_lift_01_036,s14_lift_01,s14,lift,medium,left to right,adjacent,,11800.1,11881.2,1.35,,,c1 c3 c4 c5
-s14_lift_01_037,s14_lift_01,s14,lift,medium,left to right,adjacent,,12170.5,12280.6,1.84,,,c1 c3 c4 c5
-s14_lift_01_038,s14_lift_01,s14,lift,medium,left to right,adjacent,,12527.8,12596.9,1.15,,,c1 c3 c4 c5
-s14_lift_01_039,s14_lift_01,s14,lift,medium,left to right,adjacent,,12864.1,12951.2,1.45,,,c1 c3 c4 c5
-s14_lift_01_040,s14_lift_01,s14,lift,medium,left to right,adjacent,,13168.3,13225.5,0.95,,,c1 c3 c4 c5
-s14_lift_01_041,s14_lift_01,s14,lift,medium,left to right,adjacent,,13446.9,13502.8,0.93,,,c1 c3 c4 c5
-s14_lift_01_042,s14_lift_01,s14,lift,medium,left to right,adjacent,,13715.2,13781.2,1.1,,,c1 c3 c4 c5
-s14_lift_01_043,s14_lift_01,s14,lift,medium,left to right,adjacent,,14045.3,14119.2,1.23,,,c1 c3 c4 c5
-s14_lift_01_044,s14_lift_01,s14,lift,medium,left to right,adjacent,,14338.7,14395.8,0.95,,,c1 c3 c4 c5
-s14_lift_01_045,s14_lift_01,s14,lift,medium,left to right,adjacent,,14649.7,14777.9,2.14,,,c1 c3 c4 c5
-s14_lift_01_046,s14_lift_01,s14,lift,medium,left to right,adjacent,,15045.1,15182.2,2.29,,,c1 c3 c4 c5
-s14_lift_01_047,s14_lift_01,s14,lift,medium,left to right,adjacent,,15423.4,15525.8,1.71,,,c1 c3 c4 c5
-s14_lift_01_048,s14_lift_01,s14,lift,medium,left to right,adjacent,,16166.1,16248.3,1.37,,,c1 c3 c4 c5
-s14_lift_01_049,s14_lift_01,s14,lift,medium,left to right,adjacent,,16474.5,16564.4,1.5,,,c1 c3 c4 c5
-s14_lift_01_050,s14_lift_01,s14,lift,medium,left to right,adjacent,,16811.8,16889.1,1.29,64.1,102.1,c1 c3 c4 c5
-s14_lift_01_051,s14_lift_01,s14,lift,medium,left to right,adjacent,,17134.0,17209.4,1.26,100.3,58.2,c1 c3 c4 c5
-s14_lift_01_052,s14_lift_01,s14,lift,medium,left to right,adjacent,,17469.3,17529.7,1.01,63.6,61.5,c1 c3 c4 c5
-s14_lift_01_053,s14_lift_01,s14,lift,medium,left to right,adjacent,,17808.7,17881.0,1.2,61.5,63.0,c1 c3 c4 c5
-s14_lift_02_001,s14_lift_02,s14,lift,small,left to right,adjacent,,139.3,201.3,1.03,182.6,184.4,c1 c3 c4 c5
-s14_lift_02_002,s14_lift_02,s14,lift,small,left to right,adjacent,,419.5,484.6,1.09,180.6,182.3,c1 c3 c4 c5
-s14_lift_02_003,s14_lift_02,s14,lift,small,left to right,adjacent,,684.3,764.9,1.34,183.4,147.2,c1 c3 c4 c5
-s14_lift_02_004,s14_lift_02,s14,lift,small,left to right,adjacent,,967.0,1045.1,1.3,146.7,184.6,c1 c3 c4 c5
-s14_lift_02_005,s14_lift_02,s14,lift,small,left to right,adjacent,,1263.3,1366.4,1.72,180.0,117.5,c1 c3 c4 c5
-s14_lift_02_006,s14_lift_02,s14,lift,small,left to right,adjacent,,1558.1,1667.7,1.83,125.5,191.4,c1 c3 c4 c5
-s14_lift_02_007,s14_lift_02,s14,lift,small,left to right,adjacent,,1878.9,2008.0,2.15,179.0,84.8,c1 c3 c4 c5
-s14_lift_02_008,s14_lift_02,s14,lift,small,left to right,adjacent,,2185.2,2290.3,1.75,98.6,188.6,c1 c3 c4 c5
-s14_lift_02_009,s14_lift_02,s14,lift,small,left to right,adjacent,,2509.0,2627.1,1.97,179.2,56.4,c1 c3 c4 c5
-s14_lift_02_010,s14_lift_02,s14,lift,small,left to right,adjacent,,2853.3,2963.9,1.84,65.2,193.2,c1 c3 c4 c5
-s14_lift_02_011,s14_lift_02,s14,lift,small,left to right,adjacent,,3211.1,3285.7,1.24,175.1,142.3,c1 c3 c4 c5
-s14_lift_02_012,s14_lift_02,s14,lift,small,left to right,adjacent,,3492.4,3570.4,1.3,144.2,182.1,c1 c3 c4 c5
-s14_lift_02_013,s14_lift_02,s14,lift,small,left to right,adjacent,,3806.1,3898.7,1.54,172.2,140.4,c1 c3 c4 c5
-s14_lift_02_014,s14_lift_02,s14,lift,small,left to right,adjacent,,4063.9,4112.4,0.81,145.9,145.7,c1 c3 c4 c5
-s14_lift_02_015,s14_lift_02,s14,lift,small,left to right,adjacent,,4315.6,4384.7,1.15,143.8,142.9,c1 c3 c4 c5
-s14_lift_02_016,s14_lift_02,s14,lift,small,left to right,adjacent,,4571.3,4658.4,1.45,146.9,,c1 c3 c4 c5
-s14_lift_02_017,s14_lift_02,s14,lift,small,left to right,adjacent,,4880.1,4949.2,1.15,,,c1 c3 c4 c5
-s14_lift_02_018,s14_lift_02,s14,lift,small,left to right,adjacent,,5128.3,5209.9,1.36,,,c1 c3 c4 c5
-s14_lift_02_019,s14_lift_02,s14,lift,small,left to right,adjacent,,5409.6,5495.7,1.43,,,c1 c3 c4 c5
-s14_lift_02_020,s14_lift_02,s14,lift,small,left to right,adjacent,,5680.9,5778.9,1.63,,,c1 c3 c4 c5
-s14_lift_02_021,s14_lift_02,s14,lift,small,left to right,adjacent,,6002.6,6091.2,1.48,,,c1 c3 c4 c5
-s14_lift_02_022,s14_lift_02,s14,lift,small,left to right,adjacent,,6301.4,6395.0,1.56,,,c1 c3 c4 c5
-s14_lift_02_023,s14_lift_02,s14,lift,small,left to right,adjacent,,6581.2,6661.8,1.34,,,c1 c3 c4 c5
-s14_lift_02_024,s14_lift_02,s14,lift,small,left to right,adjacent,,6933.0,7040.6,1.79,,,c1 c3 c4 c5
-s14_lift_02_025,s14_lift_02,s14,lift,small,left to right,adjacent,,7197.7,7270.3,1.21,,,c1 c3 c4 c5
-s14_lift_02_026,s14_lift_02,s14,lift,small,left to right,adjacent,,7482.5,7571.1,1.48,,,c1 c3 c4 c5
-s14_lift_02_027,s14_lift_02,s14,lift,small,left to right,adjacent,,7767.8,7824.8,0.95,,,c1 c3 c4 c5
-s14_lift_02_028,s14_lift_02,s14,lift,small,left to right,adjacent,,8029.0,8094.6,1.09,,,c1 c3 c4 c5
-s14_lift_02_029,s14_lift_02,s14,lift,small,left to right,adjacent,,8264.7,8333.3,1.14,,,c1 c3 c4 c5
-s14_lift_02_030,s14_lift_02,s14,lift,small,left to right,adjacent,,8551.5,8625.5,1.23,,,c1 c3 c4 c5
-s14_lift_02_031,s14_lift_02,s14,lift,small,left to right,adjacent,,8797.2,8882.3,1.42,,,c1 c3 c4 c5
-s14_lift_02_032,s14_lift_02,s14,lift,small,left to right,adjacent,,9123.0,9216.6,1.56,,,c1 c3 c4 c5
-s14_lift_02_033,s14_lift_02,s14,lift,small,left to right,adjacent,,9392.2,9464.3,1.2,,,c1 c3 c4 c5
-s14_lift_02_034,s14_lift_02,s14,lift,small,left to right,adjacent,,9647.0,9746.1,1.65,,,c1 c3 c4 c5
-s14_lift_02_035,s14_lift_02,s14,lift,small,left to right,adjacent,,9958.8,10110.9,2.54,,,c1 c3 c4 c5
-s14_lift_02_036,s14_lift_02,s14,lift,small,left to right,adjacent,,10292.6,10391.2,1.64,,,c1 c3 c4 c5
-s14_lift_02_037,s14_lift_02,s14,lift,small,left to right,adjacent,,10587.8,10704.5,1.95,,,c1 c3 c4 c5
-s14_lift_02_038,s14_lift_02,s14,lift,small,left to right,adjacent,,10870.1,10950.7,1.34,,,c1 c3 c4 c5
-s14_lift_02_039,s14_lift_02,s14,lift,small,left to right,adjacent,,11146.9,11222.9,1.27,,,c1 c3 c4 c5
-s14_lift_02_040,s14_lift_02,s14,lift,small,left to right,adjacent,,11419.6,11488.2,1.14,,,c1 c3 c4 c5
-s14_lift_02_041,s14_lift_02,s14,lift,small,left to right,adjacent,,11706.4,11775.4,1.15,,,c1 c3 c4 c5
-s14_lift_02_042,s14_lift_02,s14,lift,small,left to right,adjacent,,11971.1,12037.7,1.11,,,c1 c3 c4 c5
-s14_lift_02_043,s14_lift_02,s14,lift,small,left to right,adjacent,,12249.4,12336.4,1.45,,,c1 c3 c4 c5
-s14_lift_02_044,s14_lift_02,s14,lift,small,left to right,adjacent,,12519.1,12587.7,1.14,,,c1 c3 c4 c5
-s14_lift_02_045,s14_lift_02,s14,lift,small,left to right,adjacent,,12814.4,12941.5,2.12,,,c1 c3 c4 c5
-s14_lift_02_046,s14_lift_02,s14,lift,small,left to right,adjacent,,13177.2,13322.3,2.42,,,c1 c3 c4 c5
-s14_lift_02_047,s14_lift_02,s14,lift,small,left to right,adjacent,,13522.5,13630.6,1.8,,,c1 c3 c4 c5
-s14_lift_02_048,s14_lift_02,s14,lift,small,left to right,adjacent,,13848.8,13945.4,1.61,,,c1 c3 c4 c5
-s14_lift_02_049,s14_lift_02,s14,lift,small,left to right,adjacent,,14150.1,14254.7,1.74,,,c1 c3 c4 c5
-s14_lift_02_050,s14_lift_02,s14,lift,small,left to right,adjacent,,14428.4,14505.4,1.28,,,c1 c3 c4 c5
-s14_lift_02_051,s14_lift_02,s14,lift,small,left to right,adjacent,,14725.6,14804.2,1.31,,,c1 c3 c4 c5
-s14_lift_02_052,s14_lift_02,s14,lift,small,left to right,adjacent,,14998.9,15108.5,1.83,,,c1 c3 c4 c5
-s14_lift_02_053,s14_lift_02,s14,lift,small,left to right,adjacent,,15349.2,15419.3,1.17,,,c1 c3 c4 c5
-s14_lift_02_054,s14_lift_02,s14,lift,small,left to right,adjacent,,15686.0,15762.6,1.28,,,c1 c3 c4 c5
-s14_lift_03_001,s14_lift_03,s14,lift,medium,right to left,adjacent,,131.2,185.5,0.91,181.4,180.1,c1 c3 c4 c5
-s14_lift_03_002,s14_lift_03,s14,lift,medium,right to left,adjacent,,451.9,502.0,0.84,179.9,182.1,c1 c3 c4 c5
-s14_lift_03_003,s14_lift_03,s14,lift,medium,right to left,adjacent,,788.3,880.9,1.54,178.1,142.7,c1 c3 c4 c5
-s14_lift_03_004,s14_lift_03,s14,lift,medium,right to left,adjacent,,1092.8,1183.9,1.52,147.1,183.5,c1 c3 c4 c5
-s14_lift_03_005,s14_lift_03,s14,lift,medium,right to left,adjacent,,1433.6,1553.5,2.0,173.2,115.2,c1 c3 c4 c5
-s14_lift_03_006,s14_lift_03,s14,lift,medium,right to left,adjacent,,1746.4,1843.7,1.62,125.8,,c1 c3 c4 c5
-s14_lift_03_007,s14_lift_03,s14,lift,medium,right to left,adjacent,,2112.9,2239.9,2.12,,,c1 c3 c4 c5
-s14_lift_03_008,s14_lift_03,s14,lift,medium,right to left,adjacent,,2419.8,2541.2,2.02,,,c1 c3 c4 c5
-s14_lift_03_009,s14_lift_03,s14,lift,medium,right to left,adjacent,,2811.4,2952.2,2.35,,,c1 c3 c4 c5
-s14_lift_03_010,s14_lift_03,s14,lift,medium,right to left,adjacent,,3192.5,3338.9,2.44,,,c1 c3 c4 c5
-s14_lift_03_011,s14_lift_03,s14,lift,medium,right to left,adjacent,,3610.0,3699.6,1.49,,,c1 c3 c4 c5
-s14_lift_03_012,s14_lift_03,s14,lift,medium,right to left,adjacent,,3914.9,4010.3,1.59,,,c1 c3 c4 c5
-s14_lift_03_013,s14_lift_03,s14,lift,medium,right to left,adjacent,,4255.4,4360.0,1.74,,,c1 c3 c4 c5
-s14_lift_03_014,s14_lift_03,s14,lift,medium,right to left,adjacent,,4595.0,4676.5,1.36,,,c1 c3 c4 c5
-s14_lift_03_015,s14_lift_03,s14,lift,medium,right to left,adjacent,,4897.8,4978.5,1.34,,,c1 c3 c4 c5
-s14_lift_03_016,s14_lift_03,s14,lift,medium,right to left,adjacent,,5208.1,5305.7,1.63,,,c1 c3 c4 c5
-s14_lift_03_017,s14_lift_03,s14,lift,medium,right to left,adjacent,,5507.9,5631.5,2.06,,,c1 c3 c4 c5
-s14_lift_03_018,s14_lift_03,s14,lift,medium,right to left,adjacent,,5856.9,5963.0,1.77,,,c1 c3 c4 c5
-s14_lift_03_019,s14_lift_03,s14,lift,medium,right to left,adjacent,,6174.7,6287.6,1.88,,,c1 c3 c4 c5
-s14_lift_03_020,s14_lift_03,s14,lift,medium,right to left,adjacent,,6527.8,6663.1,2.26,,,c1 c3 c4 c5
-s14_lift_03_021,s14_lift_03,s14,lift,medium,right to left,adjacent,,6885.9,7038.0,2.54,,,c1 c3 c4 c5
-s14_lift_03_022,s14_lift_03,s14,lift,medium,right to left,adjacent,,7276.0,7386.8,1.85,,,c1 c3 c4 c5
-s14_lift_03_023,s14_lift_03,s14,lift,medium,right to left,adjacent,,7590.4,7685.3,1.58,,,c1 c3 c4 c5
-s14_lift_03_024,s14_lift_03,s14,lift,medium,right to left,adjacent,,7941.6,8066.4,2.08,,,c1 c3 c4 c5
-s14_lift_03_025,s14_lift_03,s14,lift,medium,right to left,adjacent,,8254.4,8369.2,1.91,,,c1 c3 c4 c5
-s14_lift_03_026,s14_lift_03,s14,lift,medium,right to left,adjacent,,8594.7,8687.9,1.55,,,c1 c3 c4 c5
-s14_lift_03_027,s14_lift_03,s14,lift,medium,right to left,adjacent,,8924.0,8985.5,1.02,,,c1 c3 c4 c5
-s14_lift_03_028,s14_lift_03,s14,lift,medium,right to left,adjacent,,9222.2,9311.0,1.48,,,c1 c3 c4 c5
-s14_lift_03_029,s14_lift_03,s14,lift,medium,right to left,adjacent,,9546.1,9627.1,1.35,,,c1 c3 c4 c5
-s14_lift_03_030,s14_lift_03,s14,lift,medium,right to left,adjacent,,9850.8,9945.6,1.58,,,c1 c3 c4 c5
-s14_lift_03_031,s14_lift_03,s14,lift,medium,right to left,adjacent,,10160.6,10256.9,1.6,,,c1 c3 c4 c5
-s14_lift_03_032,s14_lift_03,s14,lift,medium,right to left,adjacent,,10516.4,10623.5,1.79,,,c1 c3 c4 c5
-s14_lift_03_033,s14_lift_03,s14,lift,medium,right to left,adjacent,,10872.8,10943.8,1.18,,,c1 c3 c4 c5
-s14_lift_03_034,s14_lift_03,s14,lift,medium,right to left,adjacent,,11180.3,11295.4,1.92,,,c1 c3 c4 c5
-s14_lift_03_035,s14_lift_03,s14,lift,medium,right to left,adjacent,,11583.8,11708.5,2.08,,,c1 c3 c4 c5
-s14_lift_03_036,s14_lift_03,s14,lift,medium,right to left,adjacent,,11914.2,12038.1,2.06,,,c1 c3 c4 c5
-s14_lift_03_037,s14_lift_03,s14,lift,medium,right to left,adjacent,,12280.3,12383.3,1.72,,,c1 c3 c4 c5
-s14_lift_03_038,s14_lift_03,s14,lift,medium,right to left,adjacent,,12597.3,12680.4,1.39,,,c1 c3 c4 c5
-s14_lift_03_039,s14_lift_03,s14,lift,medium,right to left,adjacent,,12915.2,12997.2,1.37,,,c1 c3 c4 c5
-s14_lift_03_040,s14_lift_03,s14,lift,medium,right to left,adjacent,,13244.6,13309.7,1.09,,,c1 c3 c4 c5
-s14_lift_03_041,s14_lift_03,s14,lift,medium,right to left,adjacent,,13546.5,13604.3,0.96,,,c1 c3 c4 c5
-s14_lift_03_042,s14_lift_03,s14,lift,medium,right to left,adjacent,,13845.2,13908.7,1.06,,,c1 c3 c4 c5
-s14_lift_03_043,s14_lift_03,s14,lift,medium,right to left,adjacent,,14158.5,14327.4,2.81,,,c1 c3 c4 c5
-s14_lift_03_044,s14_lift_03,s14,lift,medium,right to left,adjacent,,14620.9,14750.5,2.16,,,c1 c3 c4 c5
-s14_lift_03_045,s14_lift_03,s14,lift,medium,right to left,adjacent,,14975.7,15109.6,2.23,,,c1 c3 c4 c5
-s14_lift_03_046,s14_lift_03,s14,lift,medium,right to left,adjacent,,15322.0,15434.1,1.87,,,c1 c3 c4 c5
-s14_lift_03_047,s14_lift_03,s14,lift,medium,right to left,adjacent,,15683.1,15787.0,1.73,,,c1 c3 c4 c5
-s14_lift_03_048,s14_lift_03,s14,lift,medium,right to left,adjacent,,16000.4,16081.0,1.34,,,c1 c3 c4 c5
-s14_lift_03_049,s14_lift_03,s14,lift,medium,right to left,adjacent,,16326.2,16401.5,1.25,,,c1 c3 c4 c5
-s14_lift_03_050,s14_lift_03,s14,lift,medium,right to left,adjacent,,16607.5,16682.6,1.25,,,c1 c3 c4 c5
-s14_lift_03_051,s14_lift_03,s14,lift,medium,right to left,adjacent,,16915.7,16983.9,1.14,,,c1 c3 c4 c5
-s14_lift_03_052,s14_lift_03,s14,lift,medium,right to left,adjacent,,17229.4,17295.3,1.1,,,c1 c3 c4 c5
-s14_lift_03_053,s14_lift_03,s14,lift,medium,right to left,adjacent,,17575.4,17712.2,2.28,,,c1 c3 c4 c5
-s14_lift_03_054,s14_lift_03,s14,lift,medium,right to left,adjacent,,17945.3,18019.2,1.23,,,c1 c3 c4 c5
-s14_lift_03_055,s14_lift_03,s14,lift,medium,right to left,adjacent,,18224.2,18428.7,3.41,,,c1 c3 c4 c5
-s14_lift_03_056,s14_lift_03,s14,lift,medium,right to left,adjacent,,18618.0,18689.9,1.2,,,c1 c3 c4 c5
-s14_lift_03_057,s14_lift_03,s14,lift,medium,right to left,adjacent,,18919.9,19011.7,1.53,,,c1 c3 c4 c5
-s14_lift_03_058,s14_lift_03,s14,lift,medium,right to left,adjacent,,19236.1,19301.0,1.08,,,c1 c3 c4 c5
+s14_lift_01_001,s14_lift_01,s14,lift,medium,left to right,adjacent,,122.5,174.8,0.87,178.7,180.1,c1 c2 c3 c4 c5
+s14_lift_01_002,s14_lift_01,s14,lift,medium,left to right,adjacent,,431.7,488.7,0.95,174.4,177.7,c1 c2 c3 c4 c5
+s14_lift_01_003,s14_lift_01,s14,lift,medium,left to right,adjacent,,732.1,842.1,1.83,176.4,142.8,c1 c2 c3 c4 c5
+s14_lift_01_004,s14_lift_01,s14,lift,medium,left to right,adjacent,,1076.3,1157.5,1.35,140.1,173.7,c1 c2 c3 c4 c5
+s14_lift_01_005,s14_lift_01,s14,lift,medium,left to right,adjacent,,1414.9,1545.0,2.17,177.1,120.0,c1 c2 c3 c4 c5
+s14_lift_01_006,s14_lift_01,s14,lift,medium,left to right,adjacent,,1763.2,1859.0,1.6,125.4,183.6,c1 c2 c3 c4 c5
+s14_lift_01_007,s14_lift_01,s14,lift,medium,left to right,adjacent,,2118.2,2233.7,1.92,158.7,83.8,c1 c2 c3 c4 c5
+s14_lift_01_008,s14_lift_01,s14,lift,medium,left to right,adjacent,,2456.5,2564.7,1.8,106.7,183.5,c1 c2 c3 c4 c5
+s14_lift_01_009,s14_lift_01,s14,lift,medium,left to right,adjacent,,2843.2,2980.1,2.28,171.3,50.8,c1 c2 c3 c4 c5
+s14_lift_01_010,s14_lift_01,s14,lift,medium,left to right,adjacent,,3219.3,3337.3,1.97,64.6,185.3,c1 c2 c3 c4 c5
+s14_lift_01_011,s14_lift_01,s14,lift,medium,left to right,adjacent,,3616.9,3693.0,1.27,155.2,141.1,c1 c2 c3 c4 c5
+s14_lift_01_012,s14_lift_01,s14,lift,medium,left to right,adjacent,,3923.9,3989.3,1.09,147.1,178.3,c1 c2 c3 c4 c5
+s14_lift_01_013,s14_lift_01,s14,lift,medium,left to right,adjacent,,4283.5,4367.3,1.4,163.4,144.3,c1 c2 c3 c4 c5
+s14_lift_01_014,s14_lift_01,s14,lift,medium,left to right,adjacent,,4585.5,4655.9,1.17,141.5,143.0,c1 c2 c3 c4 c5
+s14_lift_01_015,s14_lift_01,s14,lift,medium,left to right,adjacent,,4903.9,4970.2,1.11,139.2,139.8,c1 c2 c3 c4 c5
+s14_lift_01_016,s14_lift_01,s14,lift,medium,left to right,adjacent,,5216.2,5295.5,1.32,142.9,120.9,c1 c2 c3 c4 c5
+s14_lift_01_017,s14_lift_01,s14,lift,medium,left to right,adjacent,,5544.5,5654.8,1.84,124.5,,c1 c2 c3 c4 c5
+s14_lift_01_018,s14_lift_01,s14,lift,medium,left to right,adjacent,,5893.0,5992.1,1.65,,,c1 c2 c3 c4 c5
+s14_lift_01_019,s14_lift_01,s14,lift,medium,left to right,adjacent,,6203.0,6291.4,1.47,,,c1 c2 c3 c4 c5
+s14_lift_01_020,s14_lift_01,s14,lift,medium,left to right,adjacent,,6560.6,6677.7,1.95,,,c1 c2 c3 c4 c5
+s14_lift_01_021,s14_lift_01,s14,lift,medium,left to right,adjacent,,6941.8,7040.8,1.65,,,c1 c2 c3 c4 c5
+s14_lift_01_022,s14_lift_01,s14,lift,medium,left to right,adjacent,,7310.0,7368.4,0.97,,,c1 c2 c3 c4 c5
+s14_lift_01_023,s14_lift_01,s14,lift,medium,left to right,adjacent,,7601.6,7705.3,1.73,,,c1 c2 c3 c4 c5
+s14_lift_01_024,s14_lift_01,s14,lift,medium,left to right,adjacent,,7988.9,8087.8,1.65,,,c1 c2 c3 c4 c5
+s14_lift_01_025,s14_lift_01,s14,lift,medium,left to right,adjacent,,8285.9,8374.1,1.47,,,c1 c2 c3 c4 c5
+s14_lift_01_026,s14_lift_01,s14,lift,medium,left to right,adjacent,,8610.3,8687.6,1.29,,,c1 c2 c3 c4 c5
+s14_lift_01_027,s14_lift_01,s14,lift,medium,left to right,adjacent,,8918.5,8975.5,0.95,,,c1 c2 c3 c4 c5
+s14_lift_01_028,s14_lift_01,s14,lift,medium,left to right,adjacent,,9215.0,9279.8,1.08,,,c1 c2 c3 c4 c5
+s14_lift_01_029,s14_lift_01,s14,lift,medium,left to right,adjacent,,9509.0,9570.4,1.02,,,c1 c2 c3 c4 c5
+s14_lift_01_030,s14_lift_01,s14,lift,medium,left to right,adjacent,,9803.3,9892.5,1.49,,,c1 c2 c3 c4 c5
+s14_lift_01_031,s14_lift_01,s14,lift,medium,left to right,adjacent,,10121.7,10200.9,1.32,,,c1 c2 c3 c4 c5
+s14_lift_01_032,s14_lift_01,s14,lift,medium,left to right,adjacent,,10431.9,10566.1,2.24,,,c1 c2 c3 c4 c5
+s14_lift_01_033,s14_lift_01,s14,lift,medium,left to right,adjacent,,10805.5,10860.2,0.91,,,c1 c2 c3 c4 c5
+s14_lift_01_034,s14_lift_01,s14,lift,medium,left to right,adjacent,,11081.4,11193.9,1.88,,,c1 c2 c3 c4 c5
+s14_lift_01_035,s14_lift_01,s14,lift,medium,left to right,adjacent,,11465.1,11574.9,1.83,,,c1 c2 c3 c4 c5
+s14_lift_01_036,s14_lift_01,s14,lift,medium,left to right,adjacent,,11800.1,11881.2,1.35,,,c1 c2 c3 c4 c5
+s14_lift_01_037,s14_lift_01,s14,lift,medium,left to right,adjacent,,12170.5,12280.6,1.84,,,c1 c2 c3 c4 c5
+s14_lift_01_038,s14_lift_01,s14,lift,medium,left to right,adjacent,,12527.8,12596.9,1.15,,,c1 c2 c3 c4 c5
+s14_lift_01_039,s14_lift_01,s14,lift,medium,left to right,adjacent,,12864.1,12951.2,1.45,,,c1 c2 c3 c4 c5
+s14_lift_01_040,s14_lift_01,s14,lift,medium,left to right,adjacent,,13168.3,13225.5,0.95,,,c1 c2 c3 c4 c5
+s14_lift_01_041,s14_lift_01,s14,lift,medium,left to right,adjacent,,13446.9,13502.8,0.93,,,c1 c2 c3 c4 c5
+s14_lift_01_042,s14_lift_01,s14,lift,medium,left to right,adjacent,,13715.2,13781.2,1.1,,,c1 c2 c3 c4 c5
+s14_lift_01_043,s14_lift_01,s14,lift,medium,left to right,adjacent,,14045.3,14119.2,1.23,,,c1 c2 c3 c4 c5
+s14_lift_01_044,s14_lift_01,s14,lift,medium,left to right,adjacent,,14338.7,14395.8,0.95,,,c1 c2 c3 c4 c5
+s14_lift_01_045,s14_lift_01,s14,lift,medium,left to right,adjacent,,14649.7,14777.9,2.14,,,c1 c2 c3 c4 c5
+s14_lift_01_046,s14_lift_01,s14,lift,medium,left to right,adjacent,,15045.1,15182.2,2.29,,,c1 c2 c3 c4 c5
+s14_lift_01_047,s14_lift_01,s14,lift,medium,left to right,adjacent,,15423.4,15525.8,1.71,,,c1 c2 c3 c4 c5
+s14_lift_01_048,s14_lift_01,s14,lift,medium,left to right,adjacent,,16166.1,16248.3,1.37,,,c1 c2 c3 c4 c5
+s14_lift_01_049,s14_lift_01,s14,lift,medium,left to right,adjacent,,16474.5,16564.4,1.5,,,c1 c2 c3 c4 c5
+s14_lift_01_050,s14_lift_01,s14,lift,medium,left to right,adjacent,,16811.8,16889.1,1.29,64.1,102.1,c1 c2 c3 c4 c5
+s14_lift_01_051,s14_lift_01,s14,lift,medium,left to right,adjacent,,17134.0,17209.4,1.26,100.3,58.2,c1 c2 c3 c4 c5
+s14_lift_01_052,s14_lift_01,s14,lift,medium,left to right,adjacent,,17469.3,17529.7,1.01,63.6,61.5,c1 c2 c3 c4 c5
+s14_lift_01_053,s14_lift_01,s14,lift,medium,left to right,adjacent,,17808.7,17881.0,1.2,61.5,63.0,c1 c2 c3 c4 c5
+s14_lift_02_001,s14_lift_02,s14,lift,small,left to right,adjacent,,139.3,201.3,1.03,182.6,184.4,c1 c2 c3 c4 c5
+s14_lift_02_002,s14_lift_02,s14,lift,small,left to right,adjacent,,419.5,484.6,1.09,180.6,182.3,c1 c2 c3 c4 c5
+s14_lift_02_003,s14_lift_02,s14,lift,small,left to right,adjacent,,684.3,764.9,1.34,183.4,147.2,c1 c2 c3 c4 c5
+s14_lift_02_004,s14_lift_02,s14,lift,small,left to right,adjacent,,967.0,1045.1,1.3,146.7,184.6,c1 c2 c3 c4 c5
+s14_lift_02_005,s14_lift_02,s14,lift,small,left to right,adjacent,,1263.3,1366.4,1.72,180.0,117.5,c1 c2 c3 c4 c5
+s14_lift_02_006,s14_lift_02,s14,lift,small,left to right,adjacent,,1558.1,1667.7,1.83,125.5,191.4,c1 c2 c3 c4 c5
+s14_lift_02_007,s14_lift_02,s14,lift,small,left to right,adjacent,,1878.9,2008.0,2.15,179.0,84.8,c1 c2 c3 c4 c5
+s14_lift_02_008,s14_lift_02,s14,lift,small,left to right,adjacent,,2185.2,2290.3,1.75,98.6,188.6,c1 c2 c3 c4 c5
+s14_lift_02_009,s14_lift_02,s14,lift,small,left to right,adjacent,,2509.0,2627.1,1.97,179.2,56.4,c1 c2 c3 c4 c5
+s14_lift_02_010,s14_lift_02,s14,lift,small,left to right,adjacent,,2853.3,2963.9,1.84,65.2,193.2,c1 c2 c3 c4 c5
+s14_lift_02_011,s14_lift_02,s14,lift,small,left to right,adjacent,,3211.1,3285.7,1.24,175.1,142.3,c1 c2 c3 c4 c5
+s14_lift_02_012,s14_lift_02,s14,lift,small,left to right,adjacent,,3492.4,3570.4,1.3,144.2,182.1,c1 c2 c3 c4 c5
+s14_lift_02_013,s14_lift_02,s14,lift,small,left to right,adjacent,,3806.1,3898.7,1.54,172.2,140.4,c1 c2 c3 c4 c5
+s14_lift_02_014,s14_lift_02,s14,lift,small,left to right,adjacent,,4063.9,4112.4,0.81,145.9,145.7,c1 c2 c3 c4 c5
+s14_lift_02_015,s14_lift_02,s14,lift,small,left to right,adjacent,,4315.6,4384.7,1.15,143.8,142.9,c1 c2 c3 c4 c5
+s14_lift_02_016,s14_lift_02,s14,lift,small,left to right,adjacent,,4571.3,4658.4,1.45,146.9,,c1 c2 c3 c4 c5
+s14_lift_02_017,s14_lift_02,s14,lift,small,left to right,adjacent,,4880.1,4949.2,1.15,,,c1 c2 c3 c4 c5
+s14_lift_02_018,s14_lift_02,s14,lift,small,left to right,adjacent,,5128.3,5209.9,1.36,,,c1 c2 c3 c4 c5
+s14_lift_02_019,s14_lift_02,s14,lift,small,left to right,adjacent,,5409.6,5495.7,1.43,,,c1 c2 c3 c4 c5
+s14_lift_02_020,s14_lift_02,s14,lift,small,left to right,adjacent,,5680.9,5778.9,1.63,,,c1 c2 c3 c4 c5
+s14_lift_02_021,s14_lift_02,s14,lift,small,left to right,adjacent,,6002.6,6091.2,1.48,,,c1 c2 c3 c4 c5
+s14_lift_02_022,s14_lift_02,s14,lift,small,left to right,adjacent,,6301.4,6395.0,1.56,,,c1 c2 c3 c4 c5
+s14_lift_02_023,s14_lift_02,s14,lift,small,left to right,adjacent,,6581.2,6661.8,1.34,,,c1 c2 c3 c4 c5
+s14_lift_02_024,s14_lift_02,s14,lift,small,left to right,adjacent,,6933.0,7040.6,1.79,,,c1 c2 c3 c4 c5
+s14_lift_02_025,s14_lift_02,s14,lift,small,left to right,adjacent,,7197.7,7270.3,1.21,,,c1 c2 c3 c4 c5
+s14_lift_02_026,s14_lift_02,s14,lift,small,left to right,adjacent,,7482.5,7571.1,1.48,,,c1 c2 c3 c4 c5
+s14_lift_02_027,s14_lift_02,s14,lift,small,left to right,adjacent,,7767.8,7824.8,0.95,,,c1 c2 c3 c4 c5
+s14_lift_02_028,s14_lift_02,s14,lift,small,left to right,adjacent,,8029.0,8094.6,1.09,,,c1 c2 c3 c4 c5
+s14_lift_02_029,s14_lift_02,s14,lift,small,left to right,adjacent,,8264.7,8333.3,1.14,,,c1 c2 c3 c4 c5
+s14_lift_02_030,s14_lift_02,s14,lift,small,left to right,adjacent,,8551.5,8625.5,1.23,,,c1 c2 c3 c4 c5
+s14_lift_02_031,s14_lift_02,s14,lift,small,left to right,adjacent,,8797.2,8882.3,1.42,,,c1 c2 c3 c4 c5
+s14_lift_02_032,s14_lift_02,s14,lift,small,left to right,adjacent,,9123.0,9216.6,1.56,,,c1 c2 c3 c4 c5
+s14_lift_02_033,s14_lift_02,s14,lift,small,left to right,adjacent,,9392.2,9464.3,1.2,,,c1 c2 c3 c4 c5
+s14_lift_02_034,s14_lift_02,s14,lift,small,left to right,adjacent,,9647.0,9746.1,1.65,,,c1 c2 c3 c4 c5
+s14_lift_02_035,s14_lift_02,s14,lift,small,left to right,adjacent,,9958.8,10110.9,2.54,,,c1 c2 c3 c4 c5
+s14_lift_02_036,s14_lift_02,s14,lift,small,left to right,adjacent,,10292.6,10391.2,1.64,,,c1 c2 c3 c4 c5
+s14_lift_02_037,s14_lift_02,s14,lift,small,left to right,adjacent,,10587.8,10704.5,1.95,,,c1 c2 c3 c4 c5
+s14_lift_02_038,s14_lift_02,s14,lift,small,left to right,adjacent,,10870.1,10950.7,1.34,,,c1 c2 c3 c4 c5
+s14_lift_02_039,s14_lift_02,s14,lift,small,left to right,adjacent,,11146.9,11222.9,1.27,,,c1 c2 c3 c4 c5
+s14_lift_02_040,s14_lift_02,s14,lift,small,left to right,adjacent,,11419.6,11488.2,1.14,,,c1 c2 c3 c4 c5
+s14_lift_02_041,s14_lift_02,s14,lift,small,left to right,adjacent,,11706.4,11775.4,1.15,,,c1 c2 c3 c4 c5
+s14_lift_02_042,s14_lift_02,s14,lift,small,left to right,adjacent,,11971.1,12037.7,1.11,,,c1 c2 c3 c4 c5
+s14_lift_02_043,s14_lift_02,s14,lift,small,left to right,adjacent,,12249.4,12336.4,1.45,,,c1 c2 c3 c4 c5
+s14_lift_02_044,s14_lift_02,s14,lift,small,left to right,adjacent,,12519.1,12587.7,1.14,,,c1 c2 c3 c4 c5
+s14_lift_02_045,s14_lift_02,s14,lift,small,left to right,adjacent,,12814.4,12941.5,2.12,,,c1 c2 c3 c4 c5
+s14_lift_02_046,s14_lift_02,s14,lift,small,left to right,adjacent,,13177.2,13322.3,2.42,,,c1 c2 c3 c4 c5
+s14_lift_02_047,s14_lift_02,s14,lift,small,left to right,adjacent,,13522.5,13630.6,1.8,,,c1 c2 c3 c4 c5
+s14_lift_02_048,s14_lift_02,s14,lift,small,left to right,adjacent,,13848.8,13945.4,1.61,,,c1 c2 c3 c4 c5
+s14_lift_02_049,s14_lift_02,s14,lift,small,left to right,adjacent,,14150.1,14254.7,1.74,,,c1 c2 c3 c4 c5
+s14_lift_02_050,s14_lift_02,s14,lift,small,left to right,adjacent,,14428.4,14505.4,1.28,,,c1 c2 c3 c4 c5
+s14_lift_02_051,s14_lift_02,s14,lift,small,left to right,adjacent,,14725.6,14804.2,1.31,,,c1 c2 c3 c4 c5
+s14_lift_02_052,s14_lift_02,s14,lift,small,left to right,adjacent,,14998.9,15108.5,1.83,,,c1 c2 c3 c4 c5
+s14_lift_02_053,s14_lift_02,s14,lift,small,left to right,adjacent,,15349.2,15419.3,1.17,,,c1 c2 c3 c4 c5
+s14_lift_02_054,s14_lift_02,s14,lift,small,left to right,adjacent,,15686.0,15762.6,1.28,,,c1 c2 c3 c4 c5
+s14_lift_03_001,s14_lift_03,s14,lift,medium,right to left,adjacent,,131.2,185.5,0.91,181.4,180.1,c1 c2 c3 c4 c5
+s14_lift_03_002,s14_lift_03,s14,lift,medium,right to left,adjacent,,451.9,502.0,0.84,179.9,182.1,c1 c2 c3 c4 c5
+s14_lift_03_003,s14_lift_03,s14,lift,medium,right to left,adjacent,,788.3,880.9,1.54,178.1,142.7,c1 c2 c3 c4 c5
+s14_lift_03_004,s14_lift_03,s14,lift,medium,right to left,adjacent,,1092.8,1183.9,1.52,147.1,183.5,c1 c2 c3 c4 c5
+s14_lift_03_005,s14_lift_03,s14,lift,medium,right to left,adjacent,,1433.6,1553.5,2.0,173.2,115.2,c1 c2 c3 c4 c5
+s14_lift_03_006,s14_lift_03,s14,lift,medium,right to left,adjacent,,1746.4,1843.7,1.62,125.8,,c1 c2 c3 c4 c5
+s14_lift_03_007,s14_lift_03,s14,lift,medium,right to left,adjacent,,2112.9,2239.9,2.12,,,c1 c2 c3 c4 c5
+s14_lift_03_008,s14_lift_03,s14,lift,medium,right to left,adjacent,,2419.8,2541.2,2.02,,,c1 c2 c3 c4 c5
+s14_lift_03_009,s14_lift_03,s14,lift,medium,right to left,adjacent,,2811.4,2952.2,2.35,,,c1 c2 c3 c4 c5
+s14_lift_03_010,s14_lift_03,s14,lift,medium,right to left,adjacent,,3192.5,3338.9,2.44,,,c1 c2 c3 c4 c5
+s14_lift_03_011,s14_lift_03,s14,lift,medium,right to left,adjacent,,3610.0,3699.6,1.49,,,c1 c2 c3 c4 c5
+s14_lift_03_012,s14_lift_03,s14,lift,medium,right to left,adjacent,,3914.9,4010.3,1.59,,,c1 c2 c3 c4 c5
+s14_lift_03_013,s14_lift_03,s14,lift,medium,right to left,adjacent,,4255.4,4360.0,1.74,,,c1 c2 c3 c4 c5
+s14_lift_03_014,s14_lift_03,s14,lift,medium,right to left,adjacent,,4595.0,4676.5,1.36,,,c1 c2 c3 c4 c5
+s14_lift_03_015,s14_lift_03,s14,lift,medium,right to left,adjacent,,4897.8,4978.5,1.34,,,c1 c2 c3 c4 c5
+s14_lift_03_016,s14_lift_03,s14,lift,medium,right to left,adjacent,,5208.1,5305.7,1.63,,,c1 c2 c3 c4 c5
+s14_lift_03_017,s14_lift_03,s14,lift,medium,right to left,adjacent,,5507.9,5631.5,2.06,,,c1 c2 c3 c4 c5
+s14_lift_03_018,s14_lift_03,s14,lift,medium,right to left,adjacent,,5856.9,5963.0,1.77,,,c1 c2 c3 c4 c5
+s14_lift_03_019,s14_lift_03,s14,lift,medium,right to left,adjacent,,6174.7,6287.6,1.88,,,c1 c2 c3 c4 c5
+s14_lift_03_020,s14_lift_03,s14,lift,medium,right to left,adjacent,,6527.8,6663.1,2.26,,,c1 c2 c3 c4 c5
+s14_lift_03_021,s14_lift_03,s14,lift,medium,right to left,adjacent,,6885.9,7038.0,2.54,,,c1 c2 c3 c4 c5
+s14_lift_03_022,s14_lift_03,s14,lift,medium,right to left,adjacent,,7276.0,7386.8,1.85,,,c1 c2 c3 c4 c5
+s14_lift_03_023,s14_lift_03,s14,lift,medium,right to left,adjacent,,7590.4,7685.3,1.58,,,c1 c2 c3 c4 c5
+s14_lift_03_024,s14_lift_03,s14,lift,medium,right to left,adjacent,,7941.6,8066.4,2.08,,,c1 c2 c3 c4 c5
+s14_lift_03_025,s14_lift_03,s14,lift,medium,right to left,adjacent,,8254.4,8369.2,1.91,,,c1 c2 c3 c4 c5
+s14_lift_03_026,s14_lift_03,s14,lift,medium,right to left,adjacent,,8594.7,8687.9,1.55,,,c1 c2 c3 c4 c5
+s14_lift_03_027,s14_lift_03,s14,lift,medium,right to left,adjacent,,8924.0,8985.5,1.02,,,c1 c2 c3 c4 c5
+s14_lift_03_028,s14_lift_03,s14,lift,medium,right to left,adjacent,,9222.2,9311.0,1.48,,,c1 c2 c3 c4 c5
+s14_lift_03_029,s14_lift_03,s14,lift,medium,right to left,adjacent,,9546.1,9627.1,1.35,,,c1 c2 c3 c4 c5
+s14_lift_03_030,s14_lift_03,s14,lift,medium,right to left,adjacent,,9850.8,9945.6,1.58,,,c1 c2 c3 c4 c5
+s14_lift_03_031,s14_lift_03,s14,lift,medium,right to left,adjacent,,10160.6,10256.9,1.6,,,c1 c2 c3 c4 c5
+s14_lift_03_032,s14_lift_03,s14,lift,medium,right to left,adjacent,,10516.4,10623.5,1.79,,,c1 c2 c3 c4 c5
+s14_lift_03_033,s14_lift_03,s14,lift,medium,right to left,adjacent,,10872.8,10943.8,1.18,,,c1 c2 c3 c4 c5
+s14_lift_03_034,s14_lift_03,s14,lift,medium,right to left,adjacent,,11180.3,11295.4,1.92,,,c1 c2 c3 c4 c5
+s14_lift_03_035,s14_lift_03,s14,lift,medium,right to left,adjacent,,11583.8,11708.5,2.08,,,c1 c2 c3 c4 c5
+s14_lift_03_036,s14_lift_03,s14,lift,medium,right to left,adjacent,,11914.2,12038.1,2.06,,,c1 c2 c3 c4 c5
+s14_lift_03_037,s14_lift_03,s14,lift,medium,right to left,adjacent,,12280.3,12383.3,1.72,,,c1 c2 c3 c4 c5
+s14_lift_03_038,s14_lift_03,s14,lift,medium,right to left,adjacent,,12597.3,12680.4,1.39,,,c1 c2 c3 c4 c5
+s14_lift_03_039,s14_lift_03,s14,lift,medium,right to left,adjacent,,12915.2,12997.2,1.37,,,c1 c2 c3 c4 c5
+s14_lift_03_040,s14_lift_03,s14,lift,medium,right to left,adjacent,,13244.6,13309.7,1.09,,,c1 c2 c3 c4 c5
+s14_lift_03_041,s14_lift_03,s14,lift,medium,right to left,adjacent,,13546.5,13604.3,0.96,,,c1 c2 c3 c4 c5
+s14_lift_03_042,s14_lift_03,s14,lift,medium,right to left,adjacent,,13845.2,13908.7,1.06,,,c1 c2 c3 c4 c5
+s14_lift_03_043,s14_lift_03,s14,lift,medium,right to left,adjacent,,14158.5,14327.4,2.81,,,c1 c2 c3 c4 c5
+s14_lift_03_044,s14_lift_03,s14,lift,medium,right to left,adjacent,,14620.9,14750.5,2.16,,,c1 c2 c3 c4 c5
+s14_lift_03_045,s14_lift_03,s14,lift,medium,right to left,adjacent,,14975.7,15109.6,2.23,,,c1 c2 c3 c4 c5
+s14_lift_03_046,s14_lift_03,s14,lift,medium,right to left,adjacent,,15322.0,15434.1,1.87,,,c1 c2 c3 c4 c5
+s14_lift_03_047,s14_lift_03,s14,lift,medium,right to left,adjacent,,15683.1,15787.0,1.73,,,c1 c2 c3 c4 c5
+s14_lift_03_048,s14_lift_03,s14,lift,medium,right to left,adjacent,,16000.4,16081.0,1.34,,,c1 c2 c3 c4 c5
+s14_lift_03_049,s14_lift_03,s14,lift,medium,right to left,adjacent,,16326.2,16401.5,1.25,,,c1 c2 c3 c4 c5
+s14_lift_03_050,s14_lift_03,s14,lift,medium,right to left,adjacent,,16607.5,16682.6,1.25,,,c1 c2 c3 c4 c5
+s14_lift_03_051,s14_lift_03,s14,lift,medium,right to left,adjacent,,16915.7,16983.9,1.14,,,c1 c2 c3 c4 c5
+s14_lift_03_052,s14_lift_03,s14,lift,medium,right to left,adjacent,,17229.4,17295.3,1.1,,,c1 c2 c3 c4 c5
+s14_lift_03_053,s14_lift_03,s14,lift,medium,right to left,adjacent,,17575.4,17712.2,2.28,,,c1 c2 c3 c4 c5
+s14_lift_03_054,s14_lift_03,s14,lift,medium,right to left,adjacent,,17945.3,18019.2,1.23,,,c1 c2 c3 c4 c5
+s14_lift_03_055,s14_lift_03,s14,lift,medium,right to left,adjacent,,18224.2,18428.7,3.41,,,c1 c2 c3 c4 c5
+s14_lift_03_056,s14_lift_03,s14,lift,medium,right to left,adjacent,,18618.0,18689.9,1.2,,,c1 c2 c3 c4 c5
+s14_lift_03_057,s14_lift_03,s14,lift,medium,right to left,adjacent,,18919.9,19011.7,1.53,,,c1 c2 c3 c4 c5
+s14_lift_03_058,s14_lift_03,s14,lift,medium,right to left,adjacent,,19236.1,19301.0,1.08,,,c1 c2 c3 c4 c5
 s14_lift_04_001,s14_lift_04,s14,lift,small,right to left,adjacent,,158.2,217.2,0.98,184.1,182.4,c1 c2 c3 c4 c5
 s14_lift_04_002,s14_lift_04,s14,lift,small,right to left,adjacent,,455.5,510.5,0.92,181.9,183.6,c1 c2 c3 c4 c5
 s14_lift_04_003,s14_lift_04,s14,lift,small,right to left,adjacent,,762.7,840.8,1.3,175.1,142.2,c1 c2 c3 c4 c5
@@ -3979,6 +4089,76 @@ s14_lift_04_054,s14_lift_04,s14,lift,small,right to left,adjacent,,14726.5,14814
 s14_lift_04_055,s14_lift_04,s14,lift,small,right to left,adjacent,,14987.8,15065.8,1.3,,,c1 c2 c3 c4 c5
 s14_lift_04_056,s14_lift_04,s14,lift,small,right to left,adjacent,,15271.0,15340.1,1.15,,,c1 c2 c3 c4 c5
 s14_lift_04_057,s14_lift_04,s14,lift,small,right to left,adjacent,,15555.3,15639.3,1.4,,,c1 c2 c3 c4 c5
+s14_lift_05_001,s14_lift_05,s14,lift,large,left to right,adjacent,,171.6,215.5,0.73,177.1,178.4,c1 c2 c5
+s14_lift_05_002,s14_lift_05,s14,lift,large,left to right,adjacent,,466.9,522.9,0.93,176.2,177.5,c1 c2 c5
+s14_lift_05_003,s14_lift_05,s14,lift,large,left to right,adjacent,,771.2,864.7,1.56,173.2,133.9,c1 c2 c5
+s14_lift_05_004,s14_lift_05,s14,lift,large,left to right,adjacent,,1086.3,1186.4,1.67,,,c1 c2 c5
+s14_lift_05_005,s14_lift_05,s14,lift,large,left to right,adjacent,,1445.5,1554.1,1.81,,,c1 c2 c3 c5
+s14_lift_05_006,s14_lift_05,s14,lift,large,left to right,adjacent,,1785.0,1891.4,1.77,,,c1 c2 c3 c5
+s14_lift_05_007,s14_lift_05,s14,lift,large,left to right,adjacent,,2195.7,2343.3,2.46,,,c1 c2 c3 c5
+s14_lift_05_008,s14_lift_05,s14,lift,large,left to right,adjacent,,2596.3,2723.7,2.12,,,c1 c2 c3 c5
+s14_lift_05_009,s14_lift_05,s14,lift,large,left to right,adjacent,,3043.0,3122.8,1.33,,,c1 c2 c3 c5
+s14_lift_05_010,s14_lift_05,s14,lift,large,left to right,adjacent,,3335.0,3421.0,1.43,,,c1 c2 c5
+s14_lift_05_011,s14_lift_05,s14,lift,large,left to right,adjacent,,3678.1,3756.6,1.31,,,c1 c2 c3 c5
+s14_lift_05_012,s14_lift_05,s14,lift,large,left to right,adjacent,,3953.3,3994.8,0.69,,,c1 c2 c3 c5
+s14_lift_05_013,s14_lift_05,s14,lift,large,left to right,adjacent,,4236.5,4289.3,0.88,,,c1 c2 c3 c5
+s14_lift_05_014,s14_lift_05,s14,lift,large,left to right,adjacent,,4511.3,4607.4,1.6,,,c1 c2 c3 c5
+s14_lift_05_015,s14_lift_05,s14,lift,large,left to right,adjacent,,4826.5,4939.6,1.89,,,c1 c2 c3 c5
+s14_lift_05_016,s14_lift_05,s14,lift,large,left to right,adjacent,,5150.4,5249.9,1.66,,,c1 c2 c3 c5
+s14_lift_05_017,s14_lift_05,s14,lift,large,left to right,adjacent,,5480.7,5591.7,1.85,,,c1 c2 c3 c5
+s14_lift_05_018,s14_lift_05,s14,lift,large,left to right,adjacent,,5846.5,5936.6,1.5,,,c1 c2 c3 c5
+s14_lift_05_019,s14_lift_05,s14,lift,large,left to right,adjacent,,6143.8,6270.4,2.11,,,c1 c2 c3 c5
+s14_lift_05_020,s14_lift_05,s14,lift,large,left to right,adjacent,,6538.4,6688.2,2.5,,,c1 c2 c3 c5
+s14_lift_05_021,s14_lift_05,s14,lift,large,left to right,adjacent,,6886.9,6957.3,1.17,,,c1 c2 c3 c5
+s14_lift_05_022,s14_lift_05,s14,lift,large,left to right,adjacent,,7218.2,7302.3,1.4,,,c1 c2 c3 c5
+s14_lift_05_023,s14_lift_05,s14,lift,large,left to right,adjacent,,7511.8,7556.5,0.74,,,c1 c2 c3 c5
+s14_lift_05_024,s14_lift_05,s14,lift,large,left to right,adjacent,,7792.3,7840.3,0.8,,,c1 c2 c3 c5
+s14_lift_05_025,s14_lift_05,s14,lift,large,left to right,adjacent,,8061.3,8154.6,1.56,,,c1 c2 c3 c5
+s14_lift_05_026,s14_lift_05,s14,lift,large,left to right,adjacent,,8403.6,8488.5,1.41,,,c1 c2 c3 c5
+s14_lift_05_027,s14_lift_05,s14,lift,large,left to right,adjacent,,8687.1,8770.2,1.39,,,c1 c2 c3 c5
+s14_lift_05_028,s14_lift_05,s14,lift,large,left to right,adjacent,,9024.4,9155.3,2.18,,,c1 c2 c3 c5
+s14_lift_05_029,s14_lift_05,s14,lift,large,left to right,adjacent,,9472.1,9599.4,2.12,,,c1 c2 c3 c5
+s14_lift_05_030,s14_lift_05,s14,lift,large,left to right,adjacent,,9836.1,9966.2,2.17,,,c1 c2 c3 c5
+s14_lift_05_031,s14_lift_05,s14,lift,large,left to right,adjacent,,10206.9,10295.6,1.48,,,c1 c2 c3 c5
+s14_lift_05_032,s14_lift_05,s14,lift,large,left to right,adjacent,,10513.7,10583.4,1.16,,,c1 c2 c3 c5
+s14_lift_05_033,s14_lift_05,s14,lift,large,left to right,adjacent,,10773.0,10849.8,1.28,,,c1 c2 c3 c5
+s14_lift_05_034,s14_lift_05,s14,lift,large,left to right,adjacent,,11064.0,11114.3,0.84,,,c1 c2 c3 c5
+s14_lift_05_035,s14_lift_05,s14,lift,large,left to right,adjacent,,11342.0,11396.0,0.9,,,c1 c2 c3 c5
+s14_lift_06_001,s14_lift_06,s14,lift,large,right to left,adjacent,,155.5,203.8,0.81,177.9,178.3,c1 c2 c3 c5
+s14_lift_06_002,s14_lift_06,s14,lift,large,right to left,adjacent,,478.5,537.6,0.99,179.6,178.8,c1 c2 c3 c5
+s14_lift_06_003,s14_lift_06,s14,lift,large,right to left,adjacent,,817.1,944.0,2.11,173.6,130.8,c1 c2 c3 c5
+s14_lift_06_004,s14_lift_06,s14,lift,large,right to left,adjacent,,1172.9,1287.6,1.91,139.2,181.6,c1 c2 c3 c5
+s14_lift_06_005,s14_lift_06,s14,lift,large,right to left,adjacent,,1582.8,1760.0,2.95,169.8,101.6,c1 c2 c3 c5
+s14_lift_06_006,s14_lift_06,s14,lift,large,right to left,adjacent,,1972.7,2086.2,1.89,117.5,185.9,c1 c2 c3 c5
+s14_lift_06_007,s14_lift_06,s14,lift,large,right to left,adjacent,,2381.3,2548.1,2.78,170.2,65.3,c1 c2 c3 c5
+s14_lift_06_008,s14_lift_06,s14,lift,large,right to left,adjacent,,2787.3,2928.3,2.35,81.3,185.7,c1 c2 c3 c5
+s14_lift_06_009,s14_lift_06,s14,lift,large,right to left,adjacent,,3244.3,3325.6,1.35,169.5,132.3,c1 c2 c3 c5
+s14_lift_06_010,s14_lift_06,s14,lift,large,right to left,adjacent,,3583.1,3671.5,1.47,125.8,170.6,c1 c2 c3 c5
+s14_lift_06_011,s14_lift_06,s14,lift,large,right to left,adjacent,,3951.0,4026.0,1.25,157.5,131.8,c1 c2 c3 c5
+s14_lift_06_012,s14_lift_06,s14,lift,large,right to left,adjacent,,4269.7,4330.3,1.01,,,c1 c2 c3 c5
+s14_lift_06_013,s14_lift_06,s14,lift,large,right to left,adjacent,,4555.5,4592.0,0.61,,,c1 c2 c3 c5
+s14_lift_06_014,s14_lift_06,s14,lift,large,right to left,adjacent,,4856.7,4975.0,1.97,,,c1 c2 c3 c5
+s14_lift_06_015,s14_lift_06,s14,lift,large,right to left,adjacent,,5184.3,5305.0,2.01,,,c1 c2 c3 c5
+s14_lift_06_016,s14_lift_06,s14,lift,large,right to left,adjacent,,5584.4,5710.3,2.1,,,c1 c2 c3 c5
+s14_lift_06_017,s14_lift_06,s14,lift,large,right to left,adjacent,,5961.4,6091.7,2.17,,,c1 c2 c3 c5
+s14_lift_06_018,s14_lift_06,s14,lift,large,right to left,adjacent,,6374.2,6460.8,1.44,,,c1 c2 c3 c5
+s14_lift_06_019,s14_lift_06,s14,lift,large,right to left,adjacent,,6710.9,6850.7,2.33,,,c1 c2 c3 c5
+s14_lift_06_020,s14_lift_06,s14,lift,large,right to left,adjacent,,7164.0,7269.8,1.76,,,c1 c2 c3 c5
+s14_lift_06_021,s14_lift_06,s14,lift,large,right to left,adjacent,,7507.5,7603.9,1.61,,,c1 c2 c3 c5
+s14_lift_06_022,s14_lift_06,s14,lift,large,right to left,adjacent,,7868.3,7948.4,1.33,,,c1 c2 c3 c5
+s14_lift_06_023,s14_lift_06,s14,lift,large,right to left,adjacent,,8165.3,8227.6,1.04,,,c1 c2 c3 c5
+s14_lift_06_024,s14_lift_06,s14,lift,large,right to left,adjacent,,8488.6,8536.4,0.8,,,c1 c2 c3 c5
+s14_lift_06_025,s14_lift_06,s14,lift,large,right to left,adjacent,,8766.1,8841.9,1.26,,,c1 c2 c3 c5
+s14_lift_06_026,s14_lift_06,s14,lift,large,right to left,adjacent,,9095.7,9180.3,1.41,,,c1 c2 c3 c5
+s14_lift_06_027,s14_lift_06,s14,lift,large,right to left,adjacent,,9462.9,9540.8,1.3,,,c1 c2 c3 c5
+s14_lift_06_028,s14_lift_06,s14,lift,large,right to left,adjacent,,9775.7,9925.4,2.49,,,c1 c2 c3 c5
+s14_lift_06_029,s14_lift_06,s14,lift,large,right to left,adjacent,,10238.3,10379.3,2.35,,,c1 c2 c3 c5
+s14_lift_06_030,s14_lift_06,s14,lift,large,right to left,adjacent,,10673.4,10785.0,1.86,,,c1 c2 c3 c5
+s14_lift_06_031,s14_lift_06,s14,lift,large,right to left,adjacent,,11060.0,11156.1,1.6,,,c1 c2 c3 c5
+s14_lift_06_032,s14_lift_06,s14,lift,large,right to left,adjacent,,11437.8,11535.4,1.63,,,c1 c2 c3 c5
+s14_lift_06_033,s14_lift_06,s14,lift,large,right to left,adjacent,,11772.4,11851.4,1.32,,,c1 c2 c3 c5
+s14_lift_06_034,s14_lift_06,s14,lift,large,right to left,adjacent,,12133.0,12190.7,0.96,,,c1 c2 c3 c5
+s14_lift_06_035,s14_lift_06,s14,lift,large,right to left,adjacent,,12473.2,12531.1,0.96,,,c1 c2 c3 c5
 s14_pull_01_001,s14_pull_01,s14,pull,,toward camera 1,,,108.4,550.8,7.37,,,c1 c2 c5
 s14_pull_02_001,s14_pull_02,s14,pull,,toward camera 1,,,100.7,587.1,8.11,,,c1 c2 c4 c5
 s14_pull_03_001,s14_pull_03,s14,pull,,toward camera 1,,,97.7,552.2,7.58,,,c1 c2 c4 c5
@@ -3987,7 +4167,7 @@ s14_pull_05_001,s14_pull_05,s14,pull,,away from camera 1,,,89.3,462.6,6.22,,,c1 
 s14_pull_06_001,s14_pull_06,s14,pull,,away from camera 1,,,93.2,548.6,7.59,,,c2 c4 c5
 s14_pull_07_001,s14_pull_07,s14,pull,,away from camera 1,,,90.2,526.9,7.28,,,c1 c2 c4 c5
 s14_pull_08_001,s14_pull_08,s14,pull,,away from camera 1,,,82.9,507.1,7.07,,,c2 c4 c5
-s14_push_01_001,s14_push_01,s14,push,,away from camera 1,,,109.2,494.1,6.42,,,c1 c2 c4
+s14_push_01_001,s14_push_01,s14,push,,away from camera 1,,,109.2,494.1,6.42,,,c1 c2 c4 c5
 s14_push_02_001,s14_push_02,s14,push,,away from camera 1,,,108.2,489.5,6.36,,,c1 c2 c4 c5
 s14_push_03_001,s14_push_03,s14,push,,away from camera 1,,,112.1,480.4,6.14,,,c1 c2 c4 c5
 s14_push_04_001,s14_push_04,s14,push,,away from camera 1,,,99.7,474.0,6.24,,,c1 c2 c4 c5
@@ -4230,7 +4410,7 @@ s15_pull_05_001,s15_pull_05,s15,pull,,away from camera 1,,,123.2,567.9,7.41,,,c2
 s15_pull_06_001,s15_pull_06,s15,pull,,away from camera 1,,,119.2,507.4,6.47,,,c1 c2 c3 c4 c5
 s15_pull_07_001,s15_pull_07,s15,pull,,away from camera 1,,,128.4,536.2,6.8,,,c2 c3 c4 c5
 s15_pull_08_001,s15_pull_08,s15,pull,,away from camera 1,,,136.7,571.9,7.25,,,c2 c3 c4 c5
-s15_push_01_001,s15_push_01,s15,push,,away from camera 1,,,207.0,585.3,6.3,,,c1 c3 c4 c5
+s15_push_01_001,s15_push_01,s15,push,,away from camera 1,,,207.0,585.3,6.3,,,c1 c2 c3 c4 c5
 s15_push_02_001,s15_push_02,s15,push,,away from camera 1,,,117.2,516.7,6.66,,,c1 c2 c3 c4 c5
 s15_push_03_001,s15_push_03,s15,push,,away from camera 1,,,126.7,517.1,6.51,,,c1 c2 c3 c4 c5
 s15_push_04_001,s15_push_04,s15,push,,away from camera 1,,,156.5,556.3,6.66,,,c1 c2 c3 c4 c5
@@ -4581,7 +4761,7 @@ s16_lift_07_056,s16_lift_07,s16,lift,small,right to left,adjacent,,15913.2,15991
 s16_pull_01_001,s16_pull_01,s16,pull,,toward camera 1,,,221.7,531.0,5.16,,,c1 c2 c3 c4 c5
 s16_pull_02_001,s16_pull_02,s16,pull,,toward camera 1,,,128.4,453.9,5.42,,,c1 c2 c3 c4 c5
 s16_pull_03_001,s16_pull_03,s16,pull,,toward camera 1,,,124.9,463.8,5.65,,,c1 c2 c3 c4 c5
-s16_pull_04_001,s16_pull_04,s16,pull,,toward camera 1,,,97.4,441.5,5.74,,,c1 c3 c4 c5
+s16_pull_04_001,s16_pull_04,s16,pull,,toward camera 1,,,97.4,441.5,5.74,,,c1 c2 c3 c4 c5
 s16_pull_05_001,s16_pull_05,s16,pull,,away from camera 1,,,107.5,455.3,5.8,,,c2 c3 c4 c5
 s16_pull_06_001,s16_pull_06,s16,pull,,away from camera 1,,,96.0,417.2,5.35,,,c2 c3 c4 c5
 s16_pull_07_001,s16_pull_07,s16,pull,,away from camera 1,,,147.1,448.9,5.03,,,c2 c3 c4 c5
@@ -4941,9 +5121,9 @@ s17_lift_06_051,s17_lift_06,s17,lift,small,right to left,adjacent,,19636.1,19833
 s17_lift_06_052,s17_lift_06,s17,lift,small,right to left,adjacent,,20076.3,20204.1,2.13,,,c1 c2 c3 c4 c5
 s17_lift_06_053,s17_lift_06,s17,lift,small,right to left,adjacent,,20416.8,20498.9,1.37,,,c1 c2 c3 c4 c5
 s17_lift_06_054,s17_lift_06,s17,lift,small,right to left,adjacent,,20735.5,20838.0,1.71,,,c1 c2 c3 c4 c5
-s17_pull_01_001,s17_pull_01,s17,pull,,toward camera 1,,,255.8,811.5,9.26,,,c1 c3 c4 c5
+s17_pull_01_001,s17_pull_01,s17,pull,,toward camera 1,,,255.8,811.5,9.26,,,c1 c2 c3 c4 c5
 s17_pull_02_001,s17_pull_02,s17,pull,,toward camera 1,,,178.0,824.6,10.78,,,c1 c2 c3 c4 c5
-s17_pull_03_001,s17_pull_03,s17,pull,,toward camera 1,,,216.0,944.2,12.14,,,c1 c3 c4 c5
+s17_pull_03_001,s17_pull_03,s17,pull,,toward camera 1,,,216.0,944.2,12.14,,,c1 c2 c3 c4 c5
 s17_pull_04_001,s17_pull_04,s17,pull,,toward camera 1,,,183.3,1091.6,15.14,,,c1 c2 c3 c4 c5
 s17_pull_05_001,s17_pull_05,s17,pull,,away from camera 1,,,173.5,1051.3,14.63,,,c2
 s17_pull_06_001,s17_pull_06,s17,pull,,away from camera 1,,,191.4,1014.4,13.72,,,c3 c4 c5
@@ -4975,6 +5155,14 @@ s18_carry_01_005,s18_carry_01,s18,carry,large,left to right,distant,,1919.9,2111
 s18_carry_01_006,s18_carry_01,s18,carry,large,left to right,distant,,2324.2,2426.0,1.7,106.2,75.1,c1 c2 c3 c5
 s18_carry_01_007,s18_carry_01,s18,carry,large,left to right,distant,,2643.0,2871.7,3.81,75.8,73.0,c1 c2 c3 c5
 s18_carry_01_008,s18_carry_01,s18,carry,large,left to right,distant,,3122.1,3329.7,3.46,71.5,74.3,c1 c2 c3 c5
+s18_carry_02_001,s18_carry_02,s18,carry,large,right to left,distant,,237.2,435.9,3.31,,,c1 c2 c3 c5
+s18_carry_02_002,s18_carry_02,s18,carry,large,right to left,distant,,668.6,887.1,3.64,,,c1 c2 c3 c5
+s18_carry_02_003,s18_carry_02,s18,carry,large,right to left,distant,,1143.0,1244.1,1.68,,,c1 c2 c3 c5
+s18_carry_02_004,s18_carry_02,s18,carry,large,right to left,distant,,1486.8,1696.0,3.49,,,c1 c2 c3 c5
+s18_carry_02_005,s18_carry_02,s18,carry,large,right to left,distant,,1913.2,2100.7,3.12,,,c1 c2 c3 c5
+s18_carry_02_006,s18_carry_02,s18,carry,large,right to left,distant,,2306.6,2405.4,1.65,,,c1 c2 c3 c5
+s18_carry_02_007,s18_carry_02,s18,carry,large,right to left,distant,,2621.1,2820.0,3.32,,,c1 c2 c3 c5
+s18_carry_02_008,s18_carry_02,s18,carry,large,right to left,distant,,3045.7,3268.2,3.71,,,c1 c2 c3 c5
 s18_lift_01_001,s18_lift_01,s18,lift,large,left to right,adjacent,,149.6,206.6,0.95,131.3,134.0,c1 c2 c3 c4 c5
 s18_lift_01_002,s18_lift_01,s18,lift,large,left to right,adjacent,,386.9,442.9,0.93,,,c1 c2 c3 c4 c5
 s18_lift_01_003,s18_lift_01,s18,lift,large,left to right,adjacent,,647.1,769.6,2.04,,,c1 c2 c3 c4 c5
@@ -5497,41 +5685,41 @@ s20_lift_01_017,s20_lift_01,s20,lift,large,left to right,adjacent,,6275.6,6406.1
 s20_lift_01_018,s20_lift_01,s20,lift,large,left to right,adjacent,,6637.8,6769.1,2.19,,,c1 c2 c3 c4 c5
 s20_lift_01_019,s20_lift_01,s20,lift,large,left to right,adjacent,,6964.7,7061.8,1.62,,,c1 c2 c3 c4 c5
 s20_lift_01_020,s20_lift_01,s20,lift,large,left to right,adjacent,,7248.4,7346.6,1.64,,63.4,c1 c2 c3 c4 c5
-s20_lift_02_001,s20_lift_02,s20,lift,medium,left to right,adjacent,,76.6,243.0,2.77,149.9,149.0,c1 c2 c3 c5
-s20_lift_02_002,s20_lift_02,s20,lift,medium,left to right,adjacent,,442.1,565.3,2.05,,,c1 c2 c3 c5
-s20_lift_02_003,s20_lift_02,s20,lift,medium,left to right,adjacent,,776.9,926.2,2.49,,,c1 c2 c3 c5
-s20_lift_02_004,s20_lift_02,s20,lift,medium,left to right,adjacent,,1133.1,1352.2,3.65,,,c1 c2 c3 c5
-s20_lift_02_005,s20_lift_02,s20,lift,medium,left to right,adjacent,,1541.1,1694.4,2.56,,,c1 c2 c3 c5
-s20_lift_02_006,s20_lift_02,s20,lift,medium,left to right,adjacent,,1904.2,2057.4,2.55,,,c1 c2 c3 c5
-s20_lift_02_007,s20_lift_02,s20,lift,medium,left to right,adjacent,,2246.8,2430.6,3.06,,,c1 c2 c3 c5
-s20_lift_02_008,s20_lift_02,s20,lift,medium,left to right,adjacent,,2623.4,2802.0,2.98,,,c1 c2 c3 c5
-s20_lift_02_009,s20_lift_02,s20,lift,medium,left to right,adjacent,,3001.8,3158.3,2.61,,,c1 c3 c5
-s20_lift_02_010,s20_lift_02,s20,lift,medium,left to right,adjacent,,3386.5,3539.4,2.55,,,c1 c2 c3 c5
-s20_lift_02_011,s20_lift_02,s20,lift,medium,left to right,adjacent,,3769.6,3893.8,2.07,,,c1 c2 c3 c5
-s20_lift_02_012,s20_lift_02,s20,lift,medium,left to right,adjacent,,4096.7,4227.7,2.18,,,c1 c2 c3 c5
-s20_lift_02_013,s20_lift_02,s20,lift,medium,left to right,adjacent,,4435.0,4561.7,2.11,,,c1 c2 c3 c5
-s20_lift_02_014,s20_lift_02,s20,lift,medium,left to right,adjacent,,4740.7,4899.1,2.64,,,c1 c2 c3 c5
-s20_lift_02_015,s20_lift_02,s20,lift,medium,left to right,adjacent,,5121.9,5264.1,2.37,,,c1 c2 c3 c5
-s20_lift_02_016,s20_lift_02,s20,lift,medium,left to right,adjacent,,5473.8,5633.0,2.65,,,c1 c2 c3 c5
-s20_lift_02_017,s20_lift_02,s20,lift,medium,left to right,adjacent,,5820.1,5963.2,2.38,,,c1 c2 c3 c5
-s20_lift_02_018,s20_lift_02,s20,lift,medium,left to right,adjacent,,6164.0,6283.2,1.99,,,c1 c2 c3 c5
-s20_lift_02_019,s20_lift_02,s20,lift,medium,left to right,adjacent,,6498.8,6732.0,3.89,94.6,164.1,c1 c2 c3 c5
-s20_lift_02_020,s20_lift_02,s20,lift,medium,left to right,adjacent,,6964.3,7109.8,2.42,154.6,90.2,c1 c2 c3 c5
-s20_lift_02_021,s20_lift_02,s20,lift,medium,left to right,adjacent,,7310.0,7453.0,2.38,95.4,125.1,c1 c2 c3 c5
-s20_lift_02_022,s20_lift_02,s20,lift,medium,left to right,adjacent,,7690.8,7810.2,1.99,,,c1 c2 c3 c5
-s20_lift_02_023,s20_lift_02,s20,lift,medium,left to right,adjacent,,7998.1,8117.3,1.99,,,c1 c2 c3 c5
-s20_lift_02_024,s20_lift_02,s20,lift,medium,left to right,adjacent,,8288.4,8384.4,1.6,,,c1 c2 c3 c5
-s20_lift_02_025,s20_lift_02,s20,lift,medium,left to right,adjacent,,8598.6,8706.3,1.79,,,c1 c2 c3 c5
-s20_lift_02_026,s20_lift_02,s20,lift,medium,left to right,adjacent,,8916.7,9036.0,1.99,,,c1 c2 c3 c5
-s20_lift_02_027,s20_lift_02,s20,lift,medium,left to right,adjacent,,9238.7,9334.1,1.59,,,c1 c2 c3 c5
-s20_lift_02_028,s20_lift_02,s20,lift,medium,left to right,adjacent,,9560.6,9773.3,3.54,,,c1 c2 c3 c5
-s20_lift_02_029,s20_lift_02,s20,lift,medium,left to right,adjacent,,10026.3,10181.8,2.59,,,c1 c2 c3 c5
-s20_lift_02_030,s20_lift_02,s20,lift,medium,left to right,adjacent,,10404.8,10546.3,2.36,,,c1 c2 c3 c5
-s20_lift_02_031,s20_lift_02,s20,lift,medium,left to right,adjacent,,10735.3,10861.8,2.11,,,c1 c2 c3 c5
-s20_lift_02_032,s20_lift_02,s20,lift,medium,left to right,adjacent,,11090.4,11210.1,2.0,,,c1 c2 c3 c5
-s20_lift_02_033,s20_lift_02,s20,lift,medium,left to right,adjacent,,11394.6,11505.3,1.84,,,c1 c2 c3 c5
-s20_lift_02_034,s20_lift_02,s20,lift,medium,left to right,adjacent,,11703.5,11770.8,1.12,,,c1 c2 c3 c5
-s20_lift_02_035,s20_lift_02,s20,lift,medium,left to right,adjacent,,11999.4,12098.1,1.65,,,c1 c2 c3 c5
+s20_lift_02_001,s20_lift_02,s20,lift,medium,left to right,adjacent,,76.6,243.0,2.77,149.9,149.0,c1 c2 c3 c4 c5
+s20_lift_02_002,s20_lift_02,s20,lift,medium,left to right,adjacent,,442.1,565.3,2.05,,,c1 c2 c3 c4 c5
+s20_lift_02_003,s20_lift_02,s20,lift,medium,left to right,adjacent,,776.9,926.2,2.49,,,c1 c2 c3 c4 c5
+s20_lift_02_004,s20_lift_02,s20,lift,medium,left to right,adjacent,,1133.1,1352.2,3.65,,,c1 c2 c3 c4 c5
+s20_lift_02_005,s20_lift_02,s20,lift,medium,left to right,adjacent,,1541.1,1694.4,2.56,,,c1 c2 c3 c4 c5
+s20_lift_02_006,s20_lift_02,s20,lift,medium,left to right,adjacent,,1904.2,2057.4,2.55,,,c1 c2 c3 c4 c5
+s20_lift_02_007,s20_lift_02,s20,lift,medium,left to right,adjacent,,2246.8,2430.6,3.06,,,c1 c2 c3 c4 c5
+s20_lift_02_008,s20_lift_02,s20,lift,medium,left to right,adjacent,,2623.4,2802.0,2.98,,,c1 c2 c3 c4 c5
+s20_lift_02_009,s20_lift_02,s20,lift,medium,left to right,adjacent,,3001.8,3158.3,2.61,,,c1 c3 c4 c5
+s20_lift_02_010,s20_lift_02,s20,lift,medium,left to right,adjacent,,3386.5,3539.4,2.55,,,c1 c2 c3 c4 c5
+s20_lift_02_011,s20_lift_02,s20,lift,medium,left to right,adjacent,,3769.6,3893.8,2.07,,,c1 c2 c3 c4 c5
+s20_lift_02_012,s20_lift_02,s20,lift,medium,left to right,adjacent,,4096.7,4227.7,2.18,,,c1 c2 c3 c4 c5
+s20_lift_02_013,s20_lift_02,s20,lift,medium,left to right,adjacent,,4435.0,4561.7,2.11,,,c1 c2 c3 c4 c5
+s20_lift_02_014,s20_lift_02,s20,lift,medium,left to right,adjacent,,4740.7,4899.1,2.64,,,c1 c2 c3 c4 c5
+s20_lift_02_015,s20_lift_02,s20,lift,medium,left to right,adjacent,,5121.9,5264.1,2.37,,,c1 c2 c3 c4 c5
+s20_lift_02_016,s20_lift_02,s20,lift,medium,left to right,adjacent,,5473.8,5633.0,2.65,,,c1 c2 c3 c4 c5
+s20_lift_02_017,s20_lift_02,s20,lift,medium,left to right,adjacent,,5820.1,5963.2,2.38,,,c1 c2 c3 c4 c5
+s20_lift_02_018,s20_lift_02,s20,lift,medium,left to right,adjacent,,6164.0,6283.2,1.99,,,c1 c2 c3 c4 c5
+s20_lift_02_019,s20_lift_02,s20,lift,medium,left to right,adjacent,,6498.8,6732.0,3.89,94.6,164.1,c1 c2 c3 c4 c5
+s20_lift_02_020,s20_lift_02,s20,lift,medium,left to right,adjacent,,6964.3,7109.8,2.42,154.6,90.2,c1 c2 c3 c4 c5
+s20_lift_02_021,s20_lift_02,s20,lift,medium,left to right,adjacent,,7310.0,7453.0,2.38,95.4,125.1,c1 c2 c3 c4 c5
+s20_lift_02_022,s20_lift_02,s20,lift,medium,left to right,adjacent,,7690.8,7810.2,1.99,,,c1 c2 c3 c4 c5
+s20_lift_02_023,s20_lift_02,s20,lift,medium,left to right,adjacent,,7998.1,8117.3,1.99,,,c1 c2 c3 c4 c5
+s20_lift_02_024,s20_lift_02,s20,lift,medium,left to right,adjacent,,8288.4,8384.4,1.6,,,c1 c2 c3 c4 c5
+s20_lift_02_025,s20_lift_02,s20,lift,medium,left to right,adjacent,,8598.6,8706.3,1.79,,,c1 c2 c3 c4 c5
+s20_lift_02_026,s20_lift_02,s20,lift,medium,left to right,adjacent,,8916.7,9036.0,1.99,,,c1 c2 c3 c4 c5
+s20_lift_02_027,s20_lift_02,s20,lift,medium,left to right,adjacent,,9238.7,9334.1,1.59,,,c1 c2 c3 c4 c5
+s20_lift_02_028,s20_lift_02,s20,lift,medium,left to right,adjacent,,9560.6,9773.3,3.54,,,c1 c2 c3 c4 c5
+s20_lift_02_029,s20_lift_02,s20,lift,medium,left to right,adjacent,,10026.3,10181.8,2.59,,,c1 c2 c3 c4 c5
+s20_lift_02_030,s20_lift_02,s20,lift,medium,left to right,adjacent,,10404.8,10546.3,2.36,,,c1 c2 c3 c4 c5
+s20_lift_02_031,s20_lift_02,s20,lift,medium,left to right,adjacent,,10735.3,10861.8,2.11,,,c1 c2 c3 c4 c5
+s20_lift_02_032,s20_lift_02,s20,lift,medium,left to right,adjacent,,11090.4,11210.1,2.0,,,c1 c2 c3 c4 c5
+s20_lift_02_033,s20_lift_02,s20,lift,medium,left to right,adjacent,,11394.6,11505.3,1.84,,,c1 c2 c3 c4 c5
+s20_lift_02_034,s20_lift_02,s20,lift,medium,left to right,adjacent,,11703.5,11770.8,1.12,,,c1 c2 c3 c4 c5
+s20_lift_02_035,s20_lift_02,s20,lift,medium,left to right,adjacent,,11999.4,12098.1,1.65,,,c1 c2 c3 c4 c5
 s20_lift_03_001,s20_lift_03,s20,lift,small,left to right,adjacent,,108.3,194.9,1.44,146.7,147.2,c1 c2 c3 c4 c5
 s20_lift_03_002,s20_lift_03,s20,lift,small,left to right,adjacent,,373.6,447.1,1.23,,,c1 c2 c3 c4 c5
 s20_lift_03_003,s20_lift_03,s20,lift,small,left to right,adjacent,,632.8,724.4,1.53,,,c1 c2 c3 c4 c5
@@ -5659,7 +5847,7 @@ s20_lift_06_034,s20_lift_06,s20,lift,small,right to left,adjacent,,9260.3,9322.4
 s20_lift_06_035,s20_lift_06,s20,lift,small,right to left,adjacent,,9506.5,9560.5,0.9,,,c1 c2 c3 c4 c5
 s20_pull_01_001,s20_pull_01,s20,pull,,toward camera 1,,,161.2,531.6,6.17,,,c1 c2 c4 c5
 s20_pull_02_001,s20_pull_02,s20,pull,,toward camera 1,,,96.5,465.9,6.16,,,c1 c2 c3 c4 c5
-s20_pull_03_001,s20_pull_03,s20,pull,,toward camera 1,,,95.9,418.2,5.37,,,c1 c2 c4 c5
+s20_pull_03_001,s20_pull_03,s20,pull,,toward camera 1,,,95.9,418.2,5.37,,,c1 c2 c3 c4 c5
 s20_pull_04_001,s20_pull_04,s20,pull,,toward camera 1,,,76.9,430.3,5.89,,,c1 c2 c3 c4 c5
 s20_pull_05_001,s20_pull_05,s20,pull,,away from camera 1,,,75.6,383.2,5.13,,,c2 c3 c4 c5
 s20_pull_06_001,s20_pull_06,s20,pull,,away from camera 1,,,73.6,402.4,5.48,,,c2 c3 c4 c5
@@ -6139,7 +6327,9 @@ s22_push_02_001,s22_push_02,s22,push,,away from camera 1,,,194.8,443.5,4.14,,,c1
 s22_push_03_001,s22_push_03,s22,push,,toward camera 1,,,193.8,486.1,4.87,,,c2 c3 c4 c5
 s22_push_04_001,s22_push_04,s22,push,,toward camera 1,,,133.3,418.0,4.74,,,c2 c3 c4 c5
 s22_push_05_001,s22_push_05,s22,push,,toward camera 1,,,140.1,395.3,4.25,,,c2 c3 c4 c5
-s22_push_06_001,s22_push_06,s22,push,,toward camera 1,,,135.8,418.0,4.7,,,c2 c3 c4
+s22_push_06_001,s22_push_06,s22,push,,toward camera 1,,,135.8,418.0,4.7,,,c2 c3 c4 c5
+s22_push_07_001,s22_push_07,s22,push,,away from camera 1,,,197.9,455.1,4.29,,,c1 c2 c3 c4 c5
+s22_push_08_001,s22_push_08,s22,push,,away from camera 1,,,271.2,505.8,3.91,,,c1 c2 c3 c4 c5
 s22_stand_01_001,s22_stand_01,s22,stand,,,,,19.6,927.9,15.14,,,c1 c2 c3 c4 c5
 s22_stand_02_001,s22_stand_02,s22,stand,,,,,30.9,922.1,14.85,,,c1 c2 c3 c5
 s22_stand_03_001,s22_stand_03,s22,stand,,,,,15.2,929.5,15.24,,,c1 c2 c3 c5
@@ -6630,7 +6820,7 @@ s24_pull_06_001,s24_pull_06,s24,pull,,away from camera 1,,,138.4,571.7,7.22,,,c2
 s24_pull_07_001,s24_pull_07,s24,pull,,away from camera 1,,,112.9,524.3,6.86,,,c2 c3 c4 c5
 s24_pull_08_001,s24_pull_08,s24,pull,,away from camera 1,,,124.3,494.1,6.16,,,c2 c3 c4 c5
 s24_push_01_001,s24_push_01,s24,push,,away from camera 1,,,162.1,480.9,5.31,,,c1 c2 c3 c4 c5
-s24_push_02_001,s24_push_02,s24,push,,away from camera 1,,,138.3,440.3,5.03,,,c2 c3 c4 c5
+s24_push_02_001,s24_push_02,s24,push,,away from camera 1,,,138.3,440.3,5.03,,,c1 c2 c3 c4 c5
 s24_push_03_001,s24_push_03,s24,push,,away from camera 1,,,155.4,529.1,6.23,,,c1 c2 c3 c4 c5
 s24_push_04_001,s24_push_04,s24,push,,away from camera 1,,,209.4,539.3,5.5,,,c1 c2 c3 c4 c5
 s24_push_05_001,s24_push_05,s24,push,,toward camera 1,,,176.1,485.7,5.16,,,c2 c3 c4 c5

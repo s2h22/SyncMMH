@@ -6,8 +6,8 @@ Synchronized motion capture and video-based pose for manual material handling.
 
 | | |
 |---|---|
-| Motions | 7,014 (6,059 lifts and carries) in 1,157 recordings |
-| Camera views | 28,330 (20.4 hours) |
+| Motions | 7,204 (6,247 lifts and carries) in 1,166 recordings |
+| Camera views | 29,173 (20.9 hours) |
 | Pose models | BlazePose, OpenPose, HRNet, ViTPose, Neural Localizer Fields (NLF), SAM 3D Body |
 | Timing difference on held-out lift segments | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
@@ -117,15 +117,18 @@ Each offset was estimated from the movement of the participant: the motion captu
 
 Walking uses the reprojection error and an arm and leg difference of 1 frame (A) or 3 frames (B).
 
-Tier S (added after v1.0) holds views that failed these checks but were confirmed by a second method. Sound gives the time between the cameras of a recording, so a verified camera predicts the offset of every other camera. A view is in tier S when a camera position fitted to that recording alone gives a reprojection error below 10 px and an offset within 3 frames of this prediction. Where BlazePose was too poor for this fit (a small or partly hidden person), ViTPose keypoints were used, and the checks of tier B had to pass as well. With the prediction shifted by 8 frames on purpose, 2 to 4% as many views passed.
+Tier S holds views that failed these checks but were confirmed by a second method: a camera fitted to that recording alone gives an error below 10 px, and its offset lies within 3 frames of an independent estimate (`confirmed_by` in `sync_offsets.csv`):
 
-In about half of the views aligned with ViTPose (`aligned_with` in `views.csv`), BlazePose is more than 20 px from the motion capture, so their files also hold the ViTPose keypoints. The paper analyzes tiers A and B; `tier` in `views.csv` selects them.
+- **Sound** gives the time between cameras, so a verified camera predicts the offset of the others. Shifted by 8 frames, 2 to 4% as many views passed.
+- **3D pose** (v1.3, where no sound estimate exists). Distances between arm and leg joints do not depend on the camera; matching them between NLF and motion capture gives an offset without a camera model. On all 60 verified views tested it was within 3 frames.
+
+Where BlazePose was too poor for the fit, ViTPose keypoints were used (`aligned_with` in `views.csv`). In about half of these views BlazePose is over 20 px off, so their files also hold the ViTPose keypoints. The paper analyzes tiers A and B; 188 lifts and carries have tier S views only.
 
 | Activity | Tier A | Tier B | Tier S | Share of all videos accepted |
 |---|---|---|---|---|
-| Lift and carry | 646 | 78 | 87 | 91% |
-| Push | 450 | 119 | 115 | 82% |
-| Pull | 431 | 122 | 111 | 82% |
+| Lift and carry | 646 | 78 | 116 | 94% |
+| Push | 450 | 119 | 134 | 84% |
+| Pull | 431 | 122 | 117 | 82% |
 | Walk | 1,754 | 494 | 17 | 85% |
 | Stand | 47 | 65 | 73 | 48% |
 
