@@ -12,7 +12,9 @@ Synchronized motion capture and video-based pose for manual lifting and carrying
 | Pose frames | Whole trials at 10 Hz (every sixth video frame), the same for every model |
 | Timing difference on held-out lift segments | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
-[Download](#download) · [Use](#use) · [Recordings](#recordings) · [Synchronization](#synchronization) · [Data format](data/README.md) · [Code](scripts/analysis/README.md) · [Citation](#citation) · [License](#license)
+[Gallery](#gallery) · [Download](#download) · [To do](#to-do) · [Use](#use) · [Recordings](#recordings) · [Synchronization](#synchronization) · [Data format](data/README.md) · [Code](scripts/analysis/README.md) · [Citation](#citation) · [License](#license)
+
+## Gallery
 
 <p align="center">
   <img src="visualization/lift_models.gif" width="760" alt="Three lifts seen from one camera: motion capture and each of the six pose models">
