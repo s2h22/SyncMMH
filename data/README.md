@@ -74,6 +74,23 @@ mocap = (1 - w) * m["joints"][i] + w * m["joints"][i + 1]   # (n_frames, 16, 3) 
 
 The motion capture is in room coordinates and the 3D pose in camera coordinates: `c1_camera` in the motion capture file moves one into the other (`x_camera = R x + t`).
 
+## Synchronization
+
+`mocap_sample = offset_frames + rate × video_frame`, both counted from 0. Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video. Every video was then graded (`tier` in the sheet `trials`).
+
+| Tier | Videos | Reprojection error | Held-out difference | Arm and leg difference |
+|---|---|---|---|---|
+| A | 646 | < 10 px | ≤ 1 frame | ≤ 3 frames |
+| B | 78 | < 10 px | ≤ 3 frames | ≤ 6 frames |
+| S | 116 | failed a check above, confirmed by a second method | | |
+
+- **Held-out difference**: offset difference between the lifts used for the alignment and the lifts left out.
+- **Arm and leg difference**: offset difference when only the arms or only the legs are used.
+- **Tier S**: a camera fitted to that recording alone gives an error below 10 px, and the offset lies within 3 frames of a second, independent estimate (`confirmed_by`). **Sound** gives the time between cameras, so a verified camera predicts the offset of the others. **3D pose** is used where no sound estimate exists: joint distances of NLF matched to motion capture give an offset without a camera model; on all 60 verified views tested it was within 3 frames.
+- `aligned_with` names the image keypoints used for the alignment: BlazePose, or ViTPose for part of tier S.
+
+For lifts in tiers A and B, the time between cameras measured from sound differed from the offsets by a median of 1.1 frames (872 camera pairs). The paper analyzes tiers A and B; 188 trials have tier S views only.
+
 ## Motion capture files
 
 | Array | Content |

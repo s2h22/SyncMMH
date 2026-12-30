@@ -9,10 +9,8 @@ Synchronized motion capture and video-based pose for manual lifting and carrying
 | Trials | 6,247 (5,812 lifts, 435 carries) in 209 recordings |
 | Camera views | 25,350 (15.0 hours) |
 | Pose models | BlazePose, OpenPose, HRNet, ViTPose (2D and 3D), Neural Localizer Fields (NLF), SAM 3D Body (3D); [versions](data/README.md#model-versions) |
-| Pose frames | Whole trials at 10 Hz (every sixth video frame), the same for every model; [more to come](#to-do) |
+| Pose frames | Whole trials at 10 Hz (every sixth video frame), the same for every model |
 | Timing difference on held-out lift segments | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
-
-> **Status, 30 December 2026.** Version 2.0 is being prepared: the files marked below follow with the upload, and counts may change slightly.
 
 [Download](#download) · [Use](#use) · [Recordings](#recordings) · [Synchronization](#synchronization) · [Data format](data/README.md) · [Code](scripts/analysis/README.md) · [Citation](#citation) · [License](#license)
 
@@ -45,7 +43,7 @@ Videos and the original recording files are not distributed because participants
 
 ## To do
 
-Frame rate of the pose files:
+Version 2.0 is being prepared; files marked in the table above follow with the upload. Frame rate of the pose files:
 
 - [x] 10 Hz (version 2.0, being computed)
 - [ ] 20 Hz
@@ -100,20 +98,7 @@ For every trial the workbook gives the variables of the revised NIOSH lifting eq
 mocap_sample = offset_frames + rate * video_frame      # both indices start at 0
 ```
 
-Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video.
-
-| Tier | Videos | Reprojection error | Held-out difference | Arm and leg difference |
-|---|---|---|---|---|
-| A | 646 | < 10 px | ≤ 1 frame | ≤ 3 frames |
-| B | 78 | < 10 px | ≤ 3 frames | ≤ 6 frames |
-| S | 116 | failed a check above, confirmed by a second method within 3 frames | | |
-
-Together these are 94% of the videos. The second method of tier S:
-
-- **Sound** gives the time between cameras, so a verified camera predicts the offset of the others.
-- **3D pose**, where no sound estimate exists: joint distances of NLF matched to motion capture give an offset without a camera model.
-
-For lifts in tiers A and B, the time between cameras measured from sound differed from the offsets by a median of 1.1 frames (872 camera pairs). The paper analyzes tiers A and B; 188 trials have tier S views only.
+Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video. Every video was then checked and graded: 646 videos are tier A, 78 tier B, and 116 tier S, together 94% of all. The [criteria of the tiers](data/README.md#synchronization) are in the data description.
 
 ## Citation
 
