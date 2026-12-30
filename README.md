@@ -17,10 +17,10 @@ Synchronized motion capture and video-based pose for manual lifting and carrying
 ## Gallery
 
 <p align="center">
-  <img src="visualization/lift_models.gif" width="760" alt="Three lifts seen from one camera: motion capture and each of the six pose models">
+  <img src="visualization/lift_models.gif" width="860" alt="Motion capture in 3D, and motion capture with each of the six pose models in the image of one camera">
 </p>
 
-Motion capture (orange) and each pose model (blue) in the image of one camera, at the 10 Hz of the pose files. Videos would identify the participants, so only skeletons are shown.
+Three lifts of one participant. The pose files hold 10 Hz; the clip interpolates between their samples. Only skeletons are shown because videos would identify the participants.
 
 ## Download
 
