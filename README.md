@@ -1,17 +1,20 @@
 # SyncMMH
 
-Synchronized motion capture and video-based pose for manual material handling.
+Synchronized motion capture and video-based pose for manual lifting and carrying.
 
-24 people (12 women, 12 men) lift, carry, push, pull, walk, and stand. Marker-based motion capture and the pose from up to five cameras share one time axis, and a table describes every motion.
+24 people (12 women, 12 men) lift and carry boxes between shelves. Marker-based motion capture and the pose of six models from up to five cameras share one time axis, and one workbook describes every trial, participant, box, and shelf.
 
 | | |
 |---|---|
-| Motions | 7,204 (6,247 lifts and carries) in 1,166 recordings |
-| Camera views | 29,173 (20.9 hours) |
-| Pose models | BlazePose, OpenPose, HRNet, ViTPose, Neural Localizer Fields (NLF), SAM 3D Body |
+| Trials | 6,247 (5,812 lifts, 435 carries) in 209 recordings |
+| Camera views | 25,350 (15.0 hours) |
+| Pose models | BlazePose, OpenPose, HRNet, ViTPose (2D and 3D), Neural Localizer Fields (NLF), SAM 3D Body (3D) |
+| Frames | Whole trials at 10 Hz, the same frames for every model |
 | Timing difference on held-out lift segments | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
-[Download](#download) · [Use](#use) · [Synchronization](#synchronization) · [Data format](data/README.md) · [Code](scripts/analysis/README.md) · [Citation](#citation) · [License](#license)
+> **Status, 30 December 2026.** Version 2.0 is being prepared: the files marked below follow with the upload, and counts may change slightly.
+
+[Download](#download) · [Use](#use) · [Recordings](#recordings) · [Synchronization](#synchronization) · [Data format](data/README.md) · [Code](scripts/analysis/README.md) · [Citation](#citation) · [License](#license)
 
 <p align="center">
   <img src="visualization/lift.gif" width="820" alt="Lifting a box between shelves, seen in 3D and from four cameras">
@@ -19,73 +22,47 @@ Synchronized motion capture and video-based pose for manual material handling.
 
 Orange is motion capture and blue is BlazePose. Videos would identify the participants, so only skeletons are shown.
 
-## Version 2.0 (in preparation)
-
-Version 2.0 keeps lifts and carries only and gives every pose model the same frames: whole trials at 10 Hz (later versions up to 60 Hz). Format: [data/v2/README.md](data/v2/README.md), with [how pose and motion capture are matched](data/v2/README.md#matching-pose-and-motion-capture). Downloads will be `mocap.zip` and one zip per model and kind (`pose_<model>_2d.zip`, `pose_<model>_3d.zip`).
-
-| Part | Status |
-|---|---|
-| `metadata.xlsx`: participants, boxes, shelves | [available](data/v2/metadata.xlsx) |
-| `metadata.xlsx`: trials (timing, synchronization, lifting equation variables) | with the release |
-| Motion capture, one file per recording | with the release |
-| Pose of BlazePose (heavy), OpenPose, HRNet, ViTPose (2D, 3D), NLF, SAM 3D Body (3D) | being computed |
-
-The rest describes version 1.3.
+<p align="center">
+  <img src="visualization/carry.gif" width="560" alt="Carrying a large box between distant shelves">
+</p>
 
 ## Download
 
-| File | Content | Size |
+| File | Content | Status |
 |---|---|---|
-| [`s02.zip` to `s25.zip`](https://github.com/s2h22/SyncMMH/releases/latest) | BlazePose and motion capture (37 markers, 16 joints) of all motions, one zip per participant: version 1.3 has no single BlazePose zip | 1.6 GB |
-| [`pose_nlf.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_nlf.zip) | NLF and motion capture | 47 MB |
-| [`pose_sam3d_body.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_sam3d_body.zip) | SAM 3D Body and motion capture | 70 MB |
-| [`pose_openpose.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_openpose.zip) | OpenPose and motion capture | 50 MB |
-| [`pose_hrnet.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_hrnet.zip) | HRNet and motion capture | 50 MB |
-| [`pose_vitpose.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_vitpose.zip) | ViTPose and motion capture | 50 MB |
+| [`data/metadata.xlsx`](data/metadata.xlsx) | One workbook: trials, participants, boxes, shelves | participants, boxes, and shelves available; trials with the release |
+| `mocap.zip` | Motion capture of every recording: 37 markers, 16 joint centers, camera parameters | with the release |
+| `pose_blazepose_2d.zip`, `pose_blazepose_3d.zip` | BlazePose (heavy): 33 landmarks; 3D from VideoPose3D | being computed |
+| `pose_openpose_2d.zip`, `pose_openpose_3d.zip` | OpenPose: 17 keypoints; 3D from VideoPose3D | being computed |
+| `pose_hrnet_2d.zip`, `pose_hrnet_3d.zip` | HRNet: 17 keypoints; 3D from VideoPose3D | being computed |
+| `pose_vitpose_2d.zip`, `pose_vitpose_3d.zip` | ViTPose: 17 keypoints; 3D from VideoPose3D | being computed |
+| `pose_nlf_3d.zip` | NLF: 24 joints with uncertainty | being computed |
+| `pose_sam3d_body_3d.zip` | SAM 3D Body: 70 joints | being computed |
 
-Unzip them in `data/`. The five `pose_*.zip` files cover the start and end of lifts and carries.
+Every pose zip is used together with `mocap.zip`: files of one recording share their name, and all models hold the same frames. NLF and SAM 3D Body return 3D joints only. Every 2D keypoint has a confidence score.
 
-Videos and the original recording files are not distributed because participants can be identified in them.
+Videos and the original recording files are not distributed because participants can be identified in them. The earlier version 1.3 stays under [Releases](https://github.com/s2h22/SyncMMH/releases) until version 2.0 is uploaded.
 
 ## Use
 
-Python with `numpy` and `pandas`, from the main folder:
+Unzip the files in `data/`. Each pose file stores the motion capture sample of every video frame:
 
 ```python
-import sys, pandas as pd
-sys.path.append("scripts")
-from load_recording import Recording
-
-r = Recording("data/sample/s03_push_01.npz")
-mocap, pose = r.aligned("c1")       # both (n_frames, 16, 3): the same 16 joints at the same instants
-
-motions = pd.read_csv("data/motions.csv")
-low_lifts = motions[(motions.activity == "lift") & (motions.start_hand_height_cm < 75)]
+import numpy as np
+m = np.load("data/mocap/s02/s02_lift_01.npz")
+p = np.load("data/pose/nlf/3d/s02/s02_lift_01.npz")
+t = p["c1_mocap_sample"]                                    # camera 1: one fractional sample per frame
+i = np.clip(np.floor(t).astype(int), 0, len(m["joints"]) - 2)
+w = (t - i)[:, None, None]
+mocap = (1 - w) * m["joints"][i] + w * m["joints"][i + 1]   # (n_frames, 16, 3) at the instants of p["c1_joints"]
 ```
 
-Compare the models without running them:
-
-```python
-k = pd.read_csv("data/lift_kinematics.csv.gz")
-values = [c for c in k if c.endswith(("_deg", "_cm"))]
-k = k.dropna(subset=values)         # the 4,224 postures available from every method
-print((k.nlf_one_height_cm - k.mocap_height_cm).abs().median())     # 5.3 cm
-```
-
-| Table | One row per |
-|---|---|
-| `data/motions.csv` | Motion: activity, box, direction, start, end, hand heights |
-| `data/views.csv` | Motion and camera: video frames, time offset |
-| `data/recordings.csv` | Motion capture recording |
-| `data/lift_kinematics.csv.gz` | Lift, camera, and event: joint angles, hand height, and reach from motion capture and six pose models |
-| `data/sync/sync_offsets.csv` | Video: time offset and quality of the synchronization |
-
-> **Missing values.** Boxes and shelves hide markers during lifting, and hidden joints are `NaN`. The hips are present in 28% of the lifting samples. See the [table of completeness](data/README.md#completeness-of-the-motion-capture).
+[data/README.md](data/README.md) explains every sheet, column, and array, and [how pose and motion capture are matched](data/README.md#matching-pose-and-motion-capture).
 
 ## Recordings
 
 <p align="center">
-  <img src="figures/dataset_overview.png" width="640" alt="Camera views and frames with verified timing, by activity and camera">
+  <img src="figures/dataset_overview.png" width="760" alt="Lifts and carries by box, camera views, and hand height at the start and end">
 </p>
 
 Five GoPro Hero8 Black cameras (1920×1080, 59.94 Hz) and 14 infrared cameras (Cortex, Motion Analysis Corp., 60 Hz) recorded the tasks. Camera 5 is available for participants 14 to 25. The Institutional Review Board of North Carolina State University approved the protocol (no. 24910, 19 August 2022), and all participants gave written informed consent, including consent for data release.
@@ -94,37 +71,38 @@ Five GoPro Hero8 Black cameras (1920×1080, 59.94 Hz) and 14 infrared cameras (C
   <img src="figures/experimental_layout.png" width="420" alt="Camera and shelf layout seen from above">
 </p>
 
+| Box | Length × width × height (cm) | Shelf unit, surface heights (cm) |
+|---|---|---|
+| Small | 40.6 × 26.3 × 26.5 | Five levels: 14.1, 59.8, 103.1, 143.8, 182.1 |
+| Medium | 45.6 × 36.5 × 31.5 | Five levels |
+| Large | 51.2 × 51.0 × 38.9 | Four levels: 19.7, 73.0, 126.4, 182.3 |
+
+The boxes were empty (below 1 kg, not weighed) and had cut-out handholds. A carry moves the large box between shelves a few steps apart.
+
+For every trial the workbook gives the variables of the revised NIOSH lifting equation from motion capture and the recommended weight limit.
+
+> **Limits.** Boxes and shelves hide markers, and hidden joints are `NaN`: the hips are present in 28% of the lifting samples, and the lifting equation variables are empty where wrists or feet were hidden. The box was not tracked. Ground reaction forces and muscle activity were not recorded.
+
 ## Synchronization
 
 ```
 mocap_sample = offset_frames + rate * video_frame      # both indices start at 0
 ```
 
-Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video.
+Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video. Every video was then graded.
 
-| Tier | Reprojection error | Held-out difference | Arm and leg difference |
-|---|---|---|---|
-| A | < 10 px | ≤ 1 frame | ≤ 3 frames |
-| B | < 10 px | ≤ 3 frames | ≤ 6 frames |
+| Tier | Videos | Reprojection error | Held-out difference | Arm and leg difference |
+|---|---|---|---|---|
+| A | 646 | < 10 px | ≤ 1 frame | ≤ 3 frames |
+| B | 78 | < 10 px | ≤ 3 frames | ≤ 6 frames |
+| S | 116 | failed a check above, confirmed by a second method within 3 frames | | |
 
-Walking uses the reprojection error and an arm and leg difference of 1 frame (A) or 3 frames (B).
-
-Tier S holds views that failed these checks but were confirmed by a second method within 3 frames (`confirmed_by` in `sync_offsets.csv`):
+Together these are 94% of the lift and carry videos. The second method of tier S is one of two:
 
 - **Sound** gives the time between cameras, so a verified camera predicts the offset of the others.
-- **3D pose** (where no sound estimate exists). Matching distances between arm and leg joints of NLF and motion capture gives an offset without a camera model. On all 60 verified views tested it was within 3 frames.
+- **3D pose**, where no sound estimate exists. Matching distances between arm and leg joints of NLF and motion capture gives an offset without a camera model.
 
-The paper analyzes tiers A and B; 188 lifts and carries have tier S views only.
-
-| Activity | Tier A | Tier B | Tier S | Share of all videos accepted |
-|---|---|---|---|---|
-| Lift and carry | 646 | 78 | 116 | 94% |
-| Push | 450 | 119 | 134 | 84% |
-| Pull | 431 | 122 | 117 | 82% |
-| Walk | 1,754 | 494 | 17 | 85% |
-| Stand | 47 | 65 | 73 | 48% |
-
-For lifts in tiers A and B, the time between cameras measured from sound differed from the offsets by a median of 1.1 frames (872 camera pairs).
+For lifts in tiers A and B, the time between cameras measured from sound differed from the offsets by a median of 1.1 frames (872 camera pairs). The paper analyzes tiers A and B; 188 trials have tier S views only. The tier of every view is in the sheet `trials`.
 
 ## Citation
 
@@ -141,10 +119,10 @@ A paper on the reliability of video-based pose in lifting is in preparation. Unt
 
 ## License
 
-[CC BY 4.0](LICENSE), except for the pose of these models (`data/pose_3d/`, `pose_*.zip`, and their columns in `data/lift_kinematics.csv.gz`):
+[CC BY 4.0](LICENSE), except for the pose files (`pose_*.zip`):
 
 | Model | Terms |
 |---|---|
-| SAM 3D Body | [SAM License](data/pose_3d/sam3d_body/LICENSE) |
-| OpenPose, HRNet, ViTPose | Noncommercial use only (OpenPose license; VideoPose3D, used for all three, is CC BY-NC 4.0) |
+| SAM 3D Body | [SAM License](data/LICENSE_SAM) |
+| OpenPose (2D and 3D); 3D of BlazePose, HRNet, ViTPose | Noncommercial use only (OpenPose license; VideoPose3D is CC BY-NC 4.0) |
 | NLF | Noncommercial research use only |

@@ -14,15 +14,8 @@ __pycache__/
 # Data (large/local files, downloaded separately -- see README)
 data/*
 !data/README.md
-!data/metadata.txt
-!data/motions.csv
-!data/views.csv
-!data/recordings.csv
-!data/lift_kinematics.csv.gz
-!data/sample/
-!data/sync/
-!data/pose_3d/
-!data/v2/
+!data/metadata.xlsx
+!data/LICENSE_SAM
 
 # Scripts (only the released ones)
 scripts/*
