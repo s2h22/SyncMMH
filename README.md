@@ -21,7 +21,7 @@ Orange is motion capture and blue is BlazePose. Videos would identify the partic
 
 ## Version 2.0 (in preparation)
 
-Version 2.0 keeps lifts and carries only and gives every pose model the same frames: whole trials at 10 Hz (later versions up to 60 Hz). One workbook describes every trial, participant, box, and shelf. Format: [data/v2/README.md](data/v2/README.md).
+Version 2.0 keeps lifts and carries only and gives every pose model the same frames: whole trials at 10 Hz (later versions up to 60 Hz). One workbook describes every trial, participant, box, and shelf. Format: [data/v2/README.md](data/v2/README.md). Downloads will be `mocap.zip` and one zip per model and kind (`pose_<model>_2d.zip`, `pose_<model>_3d.zip`).
 
 | Part | Status |
 |---|---|
@@ -30,22 +30,22 @@ Version 2.0 keeps lifts and carries only and gives every pose model the same fra
 | Motion capture, one file per recording | with the release |
 | Pose of BlazePose (heavy), OpenPose, HRNet, ViTPose (2D, 3D), NLF, SAM 3D Body (3D) | being computed |
 
-Everything below describes the current version 1.3.
+The rest describes version 1.3.
 
 ## Download
 
 | File | Content | Size |
 |---|---|---|
-| [`s02.zip` to `s25.zip`](https://github.com/s2h22/SyncMMH/releases/latest) | All motions: motion capture (37 markers, 16 joints) and BlazePose, one file per participant | 1.6 GB |
+| [`s02.zip` to `s25.zip`](https://github.com/s2h22/SyncMMH/releases/latest) | BlazePose and motion capture (37 markers, 16 joints) of all motions, one zip per participant: version 1.3 has no single BlazePose zip | 1.6 GB |
 | [`pose_nlf.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_nlf.zip) | NLF and motion capture | 47 MB |
 | [`pose_sam3d_body.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_sam3d_body.zip) | SAM 3D Body and motion capture | 70 MB |
 | [`pose_openpose.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_openpose.zip) | OpenPose and motion capture | 50 MB |
 | [`pose_hrnet.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_hrnet.zip) | HRNet and motion capture | 50 MB |
 | [`pose_vitpose.zip`](https://github.com/s2h22/SyncMMH/releases/latest/download/pose_vitpose.zip) | ViTPose and motion capture | 50 MB |
 
-Unzip them in `data/`. The five `pose_*.zip` files cover the start and end of lifts and carries. The tables and one sample recording are already in this repository.
+Unzip them in `data/`. The five `pose_*.zip` files cover the start and end of lifts and carries.
 
-Videos are not distributed. The original motion capture files (304 GB) are available on request: [apps.ehee@gmail.com](mailto:apps.ehee@gmail.com).
+Videos and the original recording files are not distributed because participants can be identified in them.
 
 ## Use
 
@@ -100,7 +100,7 @@ Five GoPro Hero8 Black cameras (1920×1080, 59.94 Hz) and 14 infrared cameras (C
 mocap_sample = offset_frames + rate * video_frame      # both indices start at 0
 ```
 
-Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video. Recordings were then graded.
+Each offset was estimated from the movement of the participant: motion capture joints projected into the image were matched to the joints seen in the video.
 
 | Tier | Reprojection error | Held-out difference | Arm and leg difference |
 |---|---|---|---|

@@ -13,7 +13,7 @@ Code behind the synchronization table, the released pose of five models, and the
 | `SAM3D_REPO` | Checkout of [sam-3d-body](https://github.com/facebookresearch/sam-3d-body) | `third_party/sam-3d-body` |
 | `SYNCMMH_FIGURES` | Figures and animations | `work/figures` |
 
-The videos are not public because participants can be identified, and the motion capture is available on request. The steps marked V need the videos. `decisions.py` also reads `work/stature.json` (participant number to body height in cm), which is not in the repository.
+The videos and the original recording files are not public because participants can be identified. The steps marked V need the videos. `decisions.py` also reads `work/stature.json` (participant number to body height in cm), which is not in the repository.
 
 ## Order of the steps
 
