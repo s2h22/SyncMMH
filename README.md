@@ -13,7 +13,7 @@ Synchronized motion capture and video-based pose for manual lifting and carrying
 | Motion capture | 37 markers and 16 joint centers at 60 Hz |
 | Timing difference on held-out lifts | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
-[Gallery](#gallery) · [Download](#download) · [Use](#use) · [Recordings](#recordings) · [Synchronization](#synchronization) · [To do](#to-do) · [Data format](data/README.md) · [Citation](#citation) · [License](#license)
+[Gallery](#gallery) · [Download](#download) · [Use](#use) · [Recordings](#recordings) · [Synchronization](#synchronization) · [To do](#to-do) · [Data format](data/README.md) · [License](#license)
 
 ## Gallery
 
@@ -83,19 +83,6 @@ Offsets were estimated from the movement of the participant and every video was 
 - [ ] 30 Hz
 - [ ] 60 Hz, every video frame
 - [ ] Pushing, pulling, walking, and standing from the same sessions
-
-## Citation
-
-A paper is in preparation. Until then, please cite this repository:
-
-```bibtex
-@misc{jung2026syncmmh,
-  title  = {SyncMMH: Synchronized motion capture and video-based pose for manual material handling},
-  author = {Jung, Sehee},
-  year   = {2026},
-  url    = {https://github.com/s2h22/SyncMMH}
-}
-```
 
 ## License
 
