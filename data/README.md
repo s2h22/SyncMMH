@@ -126,3 +126,8 @@ Each offset was estimated from the movement of the participant: motion capture j
 - Arm and leg difference: offset from the arms alone against the legs alone.
 - Second method of tier S (`confirmed_by`): sound between cameras, or joint distances of NLF matched to motion capture.
 - `aligned_with`: keypoints used for the alignment (BlazePose, or ViTPose for part of tier S).
+
+## Notes
+
+- Boxes and shelves hide markers; hidden joints are NaN (hips present in 28% of the lifting samples). `mocap_joints_present` gives the share per trial.
+- The box was not tracked, and forces and muscle activity were not recorded.

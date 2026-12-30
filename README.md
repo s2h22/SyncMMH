@@ -68,8 +68,6 @@ Five GoPro Hero8 Black cameras (1920×1080, 59.94 Hz) and 14 infrared cameras (C
 
 The Institutional Review Board of North Carolina State University approved the protocol (no. 24910, 19 August 2022), and all participants gave written informed consent, including consent for data release.
 
-> **Limits.** Boxes and shelves hide markers, and hidden joints are `NaN` (hips present in 28% of the samples). The box was not tracked. Forces and muscle activity were not recorded.
-
 ## Synchronization
 
 ```
