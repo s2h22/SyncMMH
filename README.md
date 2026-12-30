@@ -21,7 +21,7 @@ Orange is motion capture and blue is BlazePose. Videos would identify the partic
 
 ## Version 2.0 (in preparation)
 
-Version 2.0 keeps lifts and carries only and gives every pose model the same frames: whole trials at 10 Hz (later versions up to 60 Hz). One workbook describes every trial, participant, box, and shelf. Format: [data/v2/README.md](data/v2/README.md). Downloads will be `mocap.zip` and one zip per model and kind (`pose_<model>_2d.zip`, `pose_<model>_3d.zip`).
+Version 2.0 keeps lifts and carries only and gives every pose model the same frames: whole trials at 10 Hz (later versions up to 60 Hz). Format: [data/v2/README.md](data/v2/README.md), with [how pose and motion capture are matched](data/v2/README.md#matching-pose-and-motion-capture). Downloads will be `mocap.zip` and one zip per model and kind (`pose_<model>_2d.zip`, `pose_<model>_3d.zip`).
 
 | Part | Status |
 |---|---|

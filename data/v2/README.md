@@ -54,6 +54,26 @@ The boxes were empty and were not weighed (below 1 kg), so no lifting index is g
 
 `shelf_unit`, `level`, `surface_height_cm`: height of each shelf surface above the floor. Small and medium boxes were moved on the unit with five levels, large boxes on the unit with four.
 
+## Matching pose and motion capture
+
+- **Files.** A pose file and the motion capture file of the same recording share their name: `pose/nlf/3d/s02/s02_lift_01.npz` belongs to `mocap/s02/s02_lift_01.npz`. `mocap.zip` and the zip of one model are enough.
+- **Time.** Every pose file stores, for each video frame, the motion capture sample of that instant (`c1_mocap_sample` for camera 1). It equals `offset_frames + rate × frame` of the sheet `trials` and is fractional, so interpolate between two samples.
+- **Frames.** Within one camera all six models have the same frame list (`c1_frame`): whole trials, every sixth video frame (10 Hz). Rows of different models therefore refer to the same instants.
+- **Gaps.** A frame without a result of a model is NaN in its file. The columns `<model>_2d_frames` and `<model>_3d_frames` of `trials` count the frames with a result.
+- **Trials.** A row of `trials` gives the trial in both time axes: `start_frame` to `end_frame` in the video and `mocap_start_sample` to `mocap_end_sample` in the motion capture.
+
+```python
+import numpy as np
+m = np.load("mocap/s02/s02_lift_01.npz")
+p = np.load("pose/nlf/3d/s02/s02_lift_01.npz")
+t = p["c1_mocap_sample"]                                    # one fractional sample per frame
+i = np.clip(np.floor(t).astype(int), 0, len(m["joints"]) - 2)
+w = (t - i)[:, None, None]
+mocap = (1 - w) * m["joints"][i] + w * m["joints"][i + 1]   # (n_frames, 16, 3) at the instants of p["c1_joints"]
+```
+
+The motion capture is in room coordinates and the 3D pose in camera coordinates: `c1_camera` in the motion capture file moves one into the other (`x_camera = R x + t`).
+
 ## Motion capture files
 
 | Array | Content |
