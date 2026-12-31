@@ -73,14 +73,14 @@ LEVEL = dict(small=(70, 105, 137, 170), medium=(72, 107, 139, 172), large=(82, 1
 
 
 def rwl(H, V, D, A):
-    """recommended weight limit (Waters et al., 1993) with frequency and coupling multipliers of 1"""
+    """recommended weight limit (Waters et al., 1993): frequency multiplier 1, fair coupling (0.95 below 75 cm, else 1)"""
     if not np.isfinite([H, V, D, A]).all():
         return np.nan
     hm = 1.0 if H <= 25 else 0.0 if H > 63 else 25 / H
     vm = 0.0 if not 0 <= V <= 175 else 1 - 0.003 * abs(V - 75)
     dm = 1.0 if D <= 25 else 0.82 + 4.5 / D
     am = 0.0 if A > 135 else 1 - 0.0032 * A
-    return 23 * hm * vm * dm * am
+    return 23 * hm * vm * dm * am * (0.95 if V < 75 else 1.0)
 
 
 def one(a):
@@ -126,7 +126,8 @@ def _one(a):
             D = abs(got["destination"][1] - got["origin"][1])
             for tag in got:
                 w, have = rwl(got[tag][0], got[tag][1], D, got[tag][2]), getattr(t, f"RWL_{tag}_kg")
-                if np.isfinite(w) != np.isfinite(have) or (np.isfinite(w) and abs(w - have) > 0.06):
+                near = abs(got[tag][1] - 75) < 0.06 and np.isfinite(w) and np.isfinite(have) and min(abs(w - have), abs(w / 0.95 - have), abs(w * 0.95 - have)) <= 0.06  # table V is rounded: either side of 75 cm
+                if not near and (np.isfinite(w) != np.isfinite(have) or (np.isfinite(w) and abs(w - have) > 0.06)):
                     E.append((8, f"{t.trial} {tag}: RWL table {have} recomputed {w:.2f}"))
     P0 = None
     if prev and os.path.exists(os.path.join(prev, "mocap", name[:3], name + ".npz")):

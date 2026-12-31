@@ -71,11 +71,11 @@ def variables(P):
 
 
 def rwl(H, V, D, A):
-    """recommended weight limit, kg, with frequency and coupling multipliers of 1; 0 outside the limits of the equation"""
+    """recommended weight limit, kg: frequency multiplier 1, fair coupling (0.95 below 75 cm, else 1); 0 outside the limits of the equation"""
     hm = 1 if H <= 25 else 0 if H > 63 else 25 / H
     vm = 0 if V < 0 or V > 175 else 1 - 0.003 * abs(V - 75)
     dm = 1 if D <= 25 else 0.82 + 4.5 / D
-    return 23 * hm * vm * dm * (0 if A > 135 else 1 - 0.0032 * A)
+    return 23 * hm * vm * dm * (0 if A > 135 else 1 - 0.0032 * A) * (0.95 if V < 75 else 1.0)
 
 
 def lifting_equation(J, a, b):
@@ -231,7 +231,7 @@ if __name__ == "__main__":
         lv = pd.Series([np.searchsorted(LEVEL[b], x) + 1 if np.isfinite(x) else np.nan for b, x in zip(T.box, v)], index=T.index)
         T[f"shelf_level_{tag}"] = lv.astype("Int64")
     people = pd.read_csv(os.environ.get("PARTICIPANTS", W + "participants.csv"))
-    boxes = pd.DataFrame([dict(box=b, box_length_cm=d[0], box_width_cm=d[1], box_height_cm=d[2], shelf_unit=UNIT[b], mass="empty box, below 1 kg (not weighed)", handles="cut-out handholds", coupling="good", CM=1.0) for b, d in BOXES.items()])
+    boxes = pd.DataFrame([dict(box=b, box_length_cm=d[0], box_width_cm=d[1], box_height_cm=d[2], shelf_unit=UNIT[b], mass="empty box, below 1 kg (not weighed)", handles="cut-out handholds", coupling="fair", CM="0.95 with the hands below 75 cm, 1.00 from 75 cm") for b, d in BOXES.items()])
     shelves = pd.DataFrame([dict(shelf_unit=u, level=i + 1, surface_height_cm=h) for u, hs in SHELVES.items() for i, h in enumerate(hs)])
     T["mocap_file"] = "mocap/" + T.participant + "/" + T.recording + ".npz"
     counts = [c for c in C.columns if c.endswith("_frames")]

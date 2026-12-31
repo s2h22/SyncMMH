@@ -107,8 +107,13 @@ def AM(A):
     return np.where(A > 135, 0, 1 - 0.0032 * A)
 
 
+def CM(V):
+    """coupling multiplier for fair coupling (boxes with cut-out handholds, larger than the optimal container)"""
+    return np.where(V < 75, 0.95, 1.0)
+
+
 def rwl(H, V, D, A):
-    return 23 * HM(H) * VM(V) * DM(D) * AM(A)
+    return 23 * HM(H) * VM(V) * DM(D) * AM(A) * CM(V)
 
 
 def fill(x, gap):

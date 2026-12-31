@@ -43,7 +43,7 @@ Motion capture is in room coordinates, 3D pose in camera coordinates. `c1_camera
 | `shelf_level_origin`, `shelf_level_destination` | Shelf level at the start and end (1 = lowest), estimated from the hand height |
 | `duration_s` | Duration |
 | `H_origin_cm`, `V_origin_cm`, `A_origin_deg`, `H_destination_cm`, `V_destination_cm`, `A_destination_deg`, `D_cm` | Revised NIOSH lifting equation variables from motion capture: horizontal reach, hand height, asymmetry angle, vertical travel |
-| `RWL_origin_kg`, `RWL_destination_kg` | Recommended weight limit (frequency and coupling multipliers 1); 0 outside the limits of the equation |
+| `RWL_origin_kg`, `RWL_destination_kg` | Recommended weight limit (frequency multiplier 1, fair coupling); 0 outside the limits of the equation |
 | `recording`, `mocap_file` | Recording and its motion capture file |
 | `mocap_start_sample`, `mocap_end_sample` | Trial in motion capture samples (from 0), one start and end for all cameras. The lifting variables are taken here: select pose frames by `c1_mocap_sample`, not by `start_frame` |
 | `mocap_joints_present` | Share of the 16 joints captured during the trial |
@@ -62,7 +62,7 @@ Lifting equation variables and shelf levels are empty where wrists or feet were 
 
 ### `boxes`
 
-`box`, `box_length_cm`, `box_width_cm`, `box_height_cm`, `shelf_unit`, `mass`, `handles`, `coupling`, `CM`. The boxes were empty (below 1 kg, not weighed) and had cut-out handholds (good coupling). No lifting index is given: divide a load by the recommended weight limit.
+`box`, `box_length_cm`, `box_width_cm`, `box_height_cm`, `shelf_unit`, `mass`, `handles`, `coupling`, `CM`. The boxes were empty (below 1 kg, not weighed) and had cut-out handholds. Coupling is rated fair, since the boxes exceed the optimal container size of the equation: the coupling multiplier is 0.95 with the hands below 75 cm and 1.00 from 75 cm. No lifting index is given: divide a load by the recommended weight limit.
 
 ### `shelves`
 

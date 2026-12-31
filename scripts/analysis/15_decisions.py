@@ -1,5 +1,5 @@
 """When does pose error flip an RNLE decision? Hypothetical loads 1-23 kg on real postures.
-RWL = 23 x HM x VM x DM x AM, lower of origin and destination; frequency and coupling multipliers fixed at 1."""
+RWL = 23 x HM x VM x DM x AM x CM, lower of origin and destination; frequency multiplier 1, coupling fair (CM 0.95 below 75 cm)."""
 
 import json
 import numpy as np
