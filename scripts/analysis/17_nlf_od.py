@@ -29,7 +29,7 @@ with torch.inference_mode():
             )
             o = m.detect_smpl_batched(I, intrinsic_matrix=Kt)
             for z, i in enumerate(ids):
-                b = o["boxes"][z]
+                b = o["boxes"][z] if "boxes" in o else torch.zeros((0, 5))  # the model returns no boxes when a whole batch is empty
                 h = (b[:, 2] * b[:, 3] * b[:, 4]).argsort(descending=True)[:3]
                 J3 = np.full((3, 24, 3), np.nan, np.float32)
                 U = np.full((3, 24), np.nan, np.float32)

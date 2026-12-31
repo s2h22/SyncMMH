@@ -263,6 +263,70 @@ def recordings(S):
     return J
 
 
+V2 = os.environ.get("V2")  # folder of SyncMMH 2.x: every model is read from the released files (10 Hz), not from the work folders
+BH = [15, 16, 27, 28, 29, 30, 31, 32, 23, 24, 11, 12, 13, 14, 25, 26]  # the 33 BlazePose landmarks
+V2SETS = dict(
+    bp=("blazepose", BH, H3), op=("openpose", C2, H3), hr=("hrnet", C2, H3), vp=("vitpose", C2, H3), nlf=("nlf", None, SM), sam=("sam3d_body", None, S3)
+)
+
+
+def raw_pixels(p):
+    """undistorted image of the released 2D files (620 px focal length) -> pixels of the video"""
+    return project(np.c_[(p - [960, 540]) / 620, np.ones(len(p))], np.r_[GLENS, np.zeros(6)])
+
+
+def load_v2(mo, cam):
+    """released pose of one recording in one camera: {(model, '2d' or '3d'): (frame, values)}"""
+    if not hasattr(load_v2, "names"):
+        R = pd.read_csv(W + "release/recordings.csv")
+        load_v2.names = dict(zip(R.original_name, R.recording))
+    rec, out = load_v2.names[mo], {}
+    for m, i2, _ in V2SETS.values():
+        for kind, key in (("2d", "keypoints"), ("3d", "joints")):
+            f = f"{V2}/pose/{m}/{kind}/{rec[:3]}/{rec}.npz"
+            if (kind == "2d" and i2 is None) or not os.path.exists(f):
+                continue
+            with np.load(f) as z:
+                if f"{cam}_frame" in z.files:
+                    out[m, kind] = z[f"{cam}_frame"], z[f"{cam}_{key}"].astype(float)
+    return out
+
+
+def window_v2(d, a0, a1, th, Rm):
+    """median joints of every method in one window of the released frames; the same checks as for the work folders"""
+    none3, none2, out = np.full((len(BP), 3), np.nan), np.full((len(BP), 2), np.nan), {}
+
+    def win(key, ix):
+        if key not in d:
+            return np.zeros((0, len(ix), 3))
+        fr, x = d[key]
+        return x[(fr >= a0 - 3) & (fr <= a1 + 3)][:, ix]
+
+    q = win(("blazepose", "2d"), BH)
+    ref = out["uv"] = raw_pixels(med(q[..., :2])) if len(q) else none2
+    seen = np.isfinite(ref).any()
+    for m, (name, i2, i3) in V2SETS.items():
+        q = win((name, "3d"), i3)
+        if i2 is None:  # 3D models: leave out frames in which the joints fall far from the BlazePose track
+            Q = []
+            for J in q:
+                if np.isfinite(J).all():
+                    u = project(Rm.inv().apply(J[:12] - th[8:11]), th)
+                    if not seen or np.nanmean(np.linalg.norm(u - ref[:12], axis=1)) < 200:
+                        Q.append(J)
+            out[m] = med(np.array(Q)) if Q else none3
+            continue
+        out[m] = med(q) if len(q) else none3
+        if m == "bp":
+            continue
+        q = win((name, "2d"), i2)
+        uv = raw_pixels(med(q[..., :2])) if len(q) else none2
+        if seen and np.isfinite(uv).any() and np.nanmean(np.linalg.norm(uv[:12] - ref[:12], axis=1)) >= 200:
+            out[m], uv = none3, none2
+        out[m + "uv"] = uv
+    return out
+
+
 def image_median(fr, uv, a0, a1):
     """median BlazePose image position of the joints between two frames"""
     k = (fr >= a0) & (fr <= a1)
@@ -278,6 +342,9 @@ def lift_views(a):
     rows = []
     cams = {}
     for c in C:
+        if V2:
+            cams[c["cam"]] = load_v2(mo, c["cam"])
+            continue
         z = np.load(f"{W}blazepose/{c['cam']}_s{s}_{c['params']}_{c['file']}.npz")
         f = f"{c['cam']}_s{s}_{c['file']}.npz"
         d = dict(
@@ -310,6 +377,9 @@ def lift_views(a):
                 P = med(at(M, t))
                 row["ref_" + tag] = P
                 row["refn_" + tag] = float(np.isfinite(at(M, t)[:, :12]).all((1, 2)).mean())
+                if V2:
+                    row.update({f"{k}_{tag}": x for k, x in window_v2(d, a0, a1, th, Rm).items()})
+                    continue
                 fr, uv, wo = d["z"]
                 k = (fr >= a0) & (fr <= a1)
                 row["bp_" + tag] = med(wo[k][:, BP]) if k.sum() >= 3 else np.full((len(BP), 3), np.nan)

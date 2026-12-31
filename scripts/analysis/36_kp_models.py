@@ -7,7 +7,7 @@ from av.codec.hwaccel import HWAccel
 import sys, os, time, threading, queue, numpy as np, pandas as pd, av, torch, torch.nn.functional as TF
 from synclib import W, GLENS, SV
 from paths import RAW, MODELS as K, THIRD_PARTY as H
-from od_video import superview as src
+from od_video import superview as src, TIER_S, SUFFIX, tier_s_lifts
 
 OUT = W + os.environ.get("KPOUT", "kp") + "/"
 os.makedirs(OUT, exist_ok=True)
@@ -146,9 +146,12 @@ def jobs():
         key
     ].drop_duplicates()
     need = set(map(tuple, pd.concat([a, rn]).drop_duplicates().to_numpy().tolist()))
+    if TIER_S:  # every lift of tier S (set KPOUT=kp_s)
+        S = tier_s_lifts()
+        need = set(map(tuple, S[key].to_numpy().tolist()))
     J = []
     for (s, c, f), g in S.groupby(["s", "cam", "file"]):
-        n = W + f"nlf_od/{c}_s{s}_{f}.npz"
+        n = W + f"nlf_od{SUFFIX}/{c}_s{s}_{f}.npz"
         out = OUT + os.path.basename(n)
         if os.path.exists(out) or not os.path.exists(n):
             continue

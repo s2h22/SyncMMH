@@ -55,7 +55,7 @@ with torch.inference_mode():
         R = A.setdefault(out, [])
         if B is not None:
             if out not in BOX:
-                z = np.load(W + "nlf_od/" + os.path.basename(out))
+                z = np.load(os.path.dirname(out).replace("sam_od", "nlf_od") + "/" + os.path.basename(out))
                 BOX[out] = dict(zip(z["frame"].tolist(), z["box"]))
             I = torch.from_numpy(B).cuda().permute(0, 3, 1, 2).float()
             bx = [BOX[out].get(i, np.full((3, 5), np.nan)) for i in ids]

@@ -1,6 +1,6 @@
 # Analysis code
 
-Scripts that synchronized the recordings, ran the pose models, and compared lifting kinematics with motion capture. They need the videos (steps marked V), which are not public. Scripts for the version 2.0 files are added with the release.
+Scripts that synchronized the recordings, ran the pose models, and compared lifting kinematics with motion capture. They need the videos (steps marked V), which are not public.
 
 ## Folders
 
@@ -28,12 +28,13 @@ Run from this folder, in this order.
 | 7 | `14`, `17` (V), `19` (V), `36` (V), `37`, `14` | Joint positions of the six pose models |
 | 8 | `15`, `SAME=1 14`, `25`, `27`, `22`, `20` | Case study with the revised NIOSH lifting equation |
 | 9 | `28`, `29`, `30` | Kinematic comparison with motion capture, figures, ANOVA |
+| 10 | `DENSE=1` with `17` (V), `36` (V), `37`, `19` (V); `58` (V), `CONTEXT=1 58` (V), `59`; `60`, `62` | Version 2.0 files: every model at 10 Hz, export, check |
 
-`synclib.py`: lens, camera, and timing functions. `label.py`: marker labeling. `decisions.py`: lifting-risk functions. `od_video.py`: video decoding. Switches: `NP` (processes), `ND` (decoding threads), `LIMIT` (first videos only).
+`synclib.py`: lens, camera, and timing functions. `label.py`: marker labeling. `decisions.py`: lifting-risk functions. `od_video.py`: video decoding. `V2=<data folder>` makes `14` and `28` read the released files. `61`: gallery clip. Switches: `NP` (processes), `ND` (decoding threads), `LIMIT` (first videos only).
 
 ## Requirements
 
-Python 3.11 with `numpy`, `scipy`, `pandas`, `pyarrow`, `matplotlib`, `pillow`, `av`; `pingouin` for step 9. The pose models need `torch`, `torchvision`, `transformers`, `pyyaml`, a CUDA GPU, and these weights in `SYNCMMH_MODELS`:
+Python 3.11 with `numpy`, `scipy`, `pandas`, `pyarrow`, `matplotlib`, `pillow`, `av`, `openpyxl`; `pingouin` for step 9; `mediapipe` for `58`. The pose models need `torch`, `torchvision`, `transformers`, `pyyaml`, a CUDA GPU, and these weights in `SYNCMMH_MODELS`:
 
 | Model | File |
 |---|---|

@@ -8,6 +8,7 @@ from paths import WORK as W, MODELS as K, THIRD_PARTY as H
 
 IN = W + os.environ.get("KPOUT", "kp") + "/"
 OUT = W + os.environ.get("KP3D", "kp3d") + "/"
+DENSE = False
 os.makedirs(OUT, exist_ok=True)
 SKIP = int(os.environ.get("SKIP", "1"))
 PAD = 146
@@ -61,6 +62,10 @@ def lift(fr, uv, t):
 
 if __name__ == "__main__":
     S = pd.read_parquet(W + "rnle.parquet", columns=["s", "cam", "file", "start", "end"])
+    if os.environ.get("VIEWS"):  # tier S (set KPOUT=kp_s and KP3D=kp3d_s)
+        from od_video import tier_s_lifts, dense_frames, DENSE
+
+        S = tier_s_lifts()
     n = 0
     for (s, c, f), g in S.groupby(["s", "cam", "file"]):
         b = f"{c}_s{s}_{f}.npz"
@@ -72,7 +77,7 @@ if __name__ == "__main__":
         D = {}
         A = []
         for x, y in zip(g.start, g.end):
-            a = (fr >= x - PAD) & (fr <= y + PAD) & ~own
+            a = (fr >= x - PAD) & (fr <= y + PAD) & (DENSE | ~own)  # DENSE: the frames inside the lift come from the NLF run
             if a.sum() < (y - x + 2 * PAD) / 6 * 0.6:
                 continue  # no context frames: this lift is not in the comparison
             A.append((x, y))
@@ -82,7 +87,7 @@ if __name__ == "__main__":
                 keep = own | ((fr // 6) % SKIP == 0)
             uv = z[m][keep][..., :2].astype(float)
             F = fr[keep]
-            w = [np.unique([x, x + 6, x + 12, y - 12, y - 6, y]) for x, y in A]
+            w = [np.unique([x, x + 6, x + 12, y - 12, y - 6, y] + (dense_frames(x, y) if DENSE else [])) for x, y in A]
             if w:
                 D[m] = np.concatenate([lift(F, uv, t.astype(float)) for t in w]).astype(np.float32)
                 D["frame"] = np.concatenate(w)

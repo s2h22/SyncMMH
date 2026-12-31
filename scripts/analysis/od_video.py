@@ -16,9 +16,29 @@ ND = int(os.environ.get("ND", "9"))  # decoder threads
 LIMIT = int(os.environ.get("LIMIT", "0"))  # only the first videos, for a quick test
 
 
+TIER_S = bool(os.environ.get("VIEWS"))  # VIEWS = the public views.csv: work on tier S, results go to <folder>_s
+DENSE = TIER_S and bool(os.environ.get("DENSE"))  # with DENSE=1: every tier, whole lifts at 10 Hz, results go to <folder>_dense
+SUFFIX = "_dense" if DENSE else "_s" if TIER_S else ""
+STEP = 6
+
+
+def tier_s_lifts():
+    """lifts and carries of tier S (of every tier with DENSE), in the form of rnle.parquet (frames from 1)"""
+    v = pd.read_csv(os.environ["VIEWS"])
+    v = v[((v.tier == "S") | DENSE) & v.recording.str.contains("_lift_|_carry_")]
+    return pd.DataFrame(dict(s=v.motion.str[1:3].astype(int), cam=v.camera, file=v.video, start=v.start_frame + 1, end=v.end_frame + 1))
+
+
+def dense_frames(a, b):
+    """every sixth frame of the video (10 Hz) inside a lift"""
+    return list(range(-(-a // STEP) * STEP, b + 1, STEP))
+
+
 def lift_jobs(folder, offsets, need=None):
     """(output file, video, frames) for every video without a result. offsets: frames inside each 0.2 s window"""
     S = pd.read_parquet(W + "rnle.parquet", columns=["s", "cam", "file", "start", "end"])
+    if TIER_S:
+        S, folder, need = tier_s_lifts(), folder + SUFFIX, need and need + SUFFIX
     jobs = []
     os.makedirs(W + folder, exist_ok=True)
     for (s, c, f), g in S.groupby(["s", "cam", "file"]):
@@ -27,7 +47,7 @@ def lift_jobs(folder, offsets, need=None):
         if os.path.exists(out) or (need and not os.path.exists(f"{W}{need}/{n}")):
             continue
         k = np.unique(
-            np.concatenate([[a + i for i in offsets] + [b - i for i in offsets] for a, b in zip(g.start, g.end)])
+            np.concatenate([[a + i for i in offsets] + [b - i for i in offsets] + (dense_frames(a, b) if DENSE else []) for a, b in zip(g.start, g.end)])
         )
         jobs.append((out, f"{RAW}{c}/{f}.MP4", k[k >= 0]))
     np.random.default_rng(0).shuffle(jobs)  # any partial result is then spread over all participants and cameras
