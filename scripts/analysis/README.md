@@ -28,9 +28,10 @@ Run from this folder, in this order.
 | 7 | `14`, `17` (V), `19` (V), `36` (V), `37`, `14` | Joint positions of the six pose models |
 | 8 | `15`, `SAME=1 14`, `25`, `27`, `22`, `20` | Case study with the revised NIOSH lifting equation |
 | 9 | `28`, `29`, `30` | Kinematic comparison with motion capture, figures, ANOVA |
-| 10 | `DENSE=1` with `17` (V), `36` (V), `37`, `19` (V); `58` (V), `CONTEXT=1 58` (V), `59`; `60`, `62` | Version 2.0 files: every model at 10 Hz, export, check |
+| 10 | `DENSE=1` with `17` (V), `36` (V), `37`, `19` (V); `58` (V), `CONTEXT=1 58` (V), `59`; `60` | Version 2.0 files: every model at 10 Hz, export |
+| 11 | `63`, `64`, `65`, `66` (V) | Validation of a release, test of the validation with deliberate faults, archives, second model run on random videos |
 
-`synclib.py`: lens, camera, and timing functions. `label.py`: marker labeling. `decisions.py`: lifting-risk functions. `od_video.py`: video decoding. `V2=<data folder>` makes `14` and `28` read the released files. `61`: gallery clip. Switches: `NP` (processes), `ND` (decoding threads), `LIMIT` (first videos only).
+`synclib.py`: lens, camera, and timing functions. `label.py`: marker labeling. `decisions.py`: lifting-risk functions. `od_video.py`: video decoding. `V2=<data folder>` makes `14` and `28` read the released files. `61`: gallery clip. `MERGE=1` (`17`, `19`) adds the frames a stored result lacks. Switches: `NP` (processes), `ND` (decoding threads), `LIMIT` (first videos only).
 
 ## Requirements
 

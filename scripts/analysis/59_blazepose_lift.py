@@ -28,10 +28,12 @@ if __name__ == "__main__":
             if ((fr >= x - L.PAD) & (fr <= y + L.PAD)).sum() < (y - x + 2 * L.PAD) / 6 * 0.6:
                 skipped += 1
                 continue  # too few frames with a pose around this lift
-            t = np.array(dense_frames(x, y))
+            t = np.array(dense_frames(x - 1, y - 1))  # start and end count from 1, video frames from 0
             if len(t):
                 F.append(t)
-                J.append(L.lift(fr, uv, t.astype(float)))
+                j = L.lift(fr, uv, t.astype(float))
+                j[~np.isin(t, fr)] = np.nan  # no BlazePose result in this frame: no 3D either (the lifting only bridges it for its neighbours)
+                J.append(j)
         F, i = np.unique(np.concatenate(F) if F else np.zeros(0, int), return_index=True)
         np.savez_compressed(OUT + b + ".tmp.npz", frame=F.astype(np.int32), j3=(np.concatenate(J)[i] if len(i) else np.zeros((0, 17, 3))).astype(np.float32))
         os.replace(OUT + b + ".tmp.npz", OUT + b)

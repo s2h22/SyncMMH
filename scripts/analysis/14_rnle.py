@@ -289,6 +289,8 @@ def load_v2(mo, cam):
             with np.load(f) as z:
                 if f"{cam}_frame" in z.files:
                     out[m, kind] = z[f"{cam}_frame"], z[f"{cam}_{key}"].astype(float)
+                    if (m, kind) == ("blazepose", "3d") and os.environ.get("BP3D") == "own":  # BlazePose's own 3D output, not the lifted one
+                        out[m, kind] = z[f"{cam}_frame"], z[f"{cam}_joints_blazepose"].astype(float)
     return out
 
 
@@ -306,7 +308,7 @@ def window_v2(d, a0, a1, th, Rm):
     ref = out["uv"] = raw_pixels(med(q[..., :2])) if len(q) else none2
     seen = np.isfinite(ref).any()
     for m, (name, i2, i3) in V2SETS.items():
-        q = win((name, "3d"), i3)
+        q = win((name, "3d"), BH if m == "bp" and os.environ.get("BP3D") == "own" else i3)
         if i2 is None:  # 3D models: leave out frames in which the joints fall far from the BlazePose track
             Q = []
             for J in q:
@@ -495,7 +497,8 @@ if __name__ == "__main__":
     J = recordings([int(x) for x in sys.argv[1:]] or SUBJECTS)
     with ProcessPoolExecutor(int(os.environ.get("NP", "16"))) as P:
         D = pd.DataFrame(sum(P.map(job, J), []))
-    D.to_parquet(W + ("rnle_same.parquet" if SAME else "rnle.parquet"))
+    # a comparison run with BlazePose's own 3D output must not replace the file the paper reads
+    D.to_parquet(W + ("rnle_same.parquet" if SAME else "rnle_bp3d_own.parquet" if os.environ.get("BP3D") == "own" else "rnle.parquet"))
     print("lift views", len(D), "recordings", len(J))
     for m in (*ONE, *MULTI.values()):
         print(

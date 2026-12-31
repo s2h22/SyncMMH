@@ -87,7 +87,7 @@ if __name__ == "__main__":
                 keep = own | ((fr // 6) % SKIP == 0)
             uv = z[m][keep][..., :2].astype(float)
             F = fr[keep]
-            w = [np.unique([x, x + 6, x + 12, y - 12, y - 6, y] + (dense_frames(x, y) if DENSE else [])) for x, y in A]
+            w = [np.unique([x, x + 6, x + 12, y - 12, y - 6, y] + (dense_frames(x - 1, y - 1) if DENSE else [])) for x, y in A]
             if w:
                 D[m] = np.concatenate([lift(F, uv, t.astype(float)) for t in w]).astype(np.float32)
                 D["frame"] = np.concatenate(w)

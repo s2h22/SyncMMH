@@ -20,6 +20,7 @@ TIER_S = bool(os.environ.get("VIEWS"))  # VIEWS = the public views.csv: work on 
 DENSE = TIER_S and bool(os.environ.get("DENSE"))  # with DENSE=1: every tier, whole lifts at 10 Hz, results go to <folder>_dense
 SUFFIX = "_dense" if DENSE else "_s" if TIER_S else ""
 STEP = 6
+MERGE = bool(os.environ.get("MERGE"))  # a stored result is not skipped: the frames it lacks are computed and added to it
 
 
 def tier_s_lifts():
@@ -44,12 +45,19 @@ def lift_jobs(folder, offsets, need=None):
     for (s, c, f), g in S.groupby(["s", "cam", "file"]):
         n = f"{c}_s{s}_{f}.npz"
         out = f"{W}{folder}/{n}"
-        if os.path.exists(out) or (need and not os.path.exists(f"{W}{need}/{n}")):
+        if (os.path.exists(out) and not MERGE) or (need and not os.path.exists(f"{W}{need}/{n}")):
             continue
+        # start and end count from 1, video frames from 0: the grid is laid on the frame numbers of the video
         k = np.unique(
-            np.concatenate([[a + i for i in offsets] + [b - i for i in offsets] + (dense_frames(a, b) if DENSE else []) for a, b in zip(g.start, g.end)])
+            np.concatenate([[a + i for i in offsets] + [b - i for i in offsets] + (dense_frames(a - 1, b - 1) if DENSE else []) for a, b in zip(g.start, g.end)])
         )
-        jobs.append((out, f"{RAW}{c}/{f}.MP4", k[k >= 0]))
+        k = k[k >= 0]
+        if os.path.exists(out):
+            with np.load(out) as z:
+                k = np.setdiff1d(k, z["frame"])
+            if not len(k):
+                continue
+        jobs.append((out, f"{RAW}{c}/{f}.MP4", k))
     np.random.default_rng(0).shuffle(jobs)  # any partial result is then spread over all participants and cameras
     if LIMIT:
         jobs = jobs[:LIMIT]
@@ -145,12 +153,12 @@ def batches(jobs):
 def save(out, R):
     """R: (frame, joints, uncertainty, boxes) per frame; written under a temporary name first"""
     t = out + ".tmp.npz"
-    np.savez_compressed(
-        t,
-        frame=np.array([r[0] for r in R]),
-        j3=np.stack([r[1] for r in R]),
-        unc=np.stack([r[2] for r in R]),
-        box=np.stack([r[3] for r in R]),
-        F=F,
-    )
+    d = dict(frame=np.array([r[0] for r in R]), j3=np.stack([r[1] for r in R]), unc=np.stack([r[2] for r in R]), box=np.stack([r[3] for r in R]))
+    if MERGE and os.path.exists(out):  # stored frames stay as they are; new frames are put in their place
+        with np.load(out) as z:
+            new = ~np.isin(d["frame"], z["frame"])
+            d = {k: np.concatenate([z[k], v[new]]) for k, v in d.items()}
+        i = np.argsort(d["frame"], kind="stable")
+        d = {k: v[i] for k, v in d.items()}
+    np.savez_compressed(t, F=F, **d)
     os.replace(t, out)
