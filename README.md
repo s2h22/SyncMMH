@@ -9,7 +9,7 @@ Synchronized motion capture and video-based pose for manual lifting and carrying
 | Trials | 6,247 (5,812 lifts, 435 carries) in 209 recordings |
 | Camera views | 25,350 (15.0 hours) |
 | Pose models | BlazePose, OpenPose, HRNet, ViTPose (2D and 3D), NLF, SAM 3D Body (3D) |
-| Pose frames | Whole trials at 10 Hz, the same frames for every model |
+| Pose frames | 537,166 per model: whole trials at 10 Hz, the same frames for every model |
 | Motion capture | 37 markers and 16 joint centers at 60 Hz |
 | Timing difference on held-out lifts | median 0.44 frame, 95th percentile 2.1 frames (60 Hz) |
 
@@ -25,18 +25,18 @@ Three lifts of one participant. Only skeletons are shown because videos would id
 
 ## Download
 
-| File | Content | Status |
-|---|---|---|
-| [`data/metadata.xlsx`](data/metadata.xlsx) | Trials, participants, boxes, shelves | trials follow with the release |
-| `mocap.zip` | Motion capture and camera parameters | with the release |
-| `pose_blazepose_2d.zip`, `pose_blazepose_3d.zip` | BlazePose, 33 landmarks | being computed |
-| `pose_openpose_2d.zip`, `pose_openpose_3d.zip` | OpenPose, 17 keypoints | being computed |
-| `pose_hrnet_2d.zip`, `pose_hrnet_3d.zip` | HRNet, 17 keypoints | being computed |
-| `pose_vitpose_2d.zip`, `pose_vitpose_3d.zip` | ViTPose, 17 keypoints | being computed |
-| `pose_nlf_3d.zip` | NLF, 24 joints | being computed |
-| `pose_sam3d_body_3d.zip` | SAM 3D Body, 70 joints | being computed |
+| File | Content |
+|---|---|
+| [`data/metadata.xlsx`](data/metadata.xlsx) | Trials, participants, boxes, shelves |
+| [`mocap.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/mocap.zip) | Motion capture and camera parameters |
+| [`pose_blazepose_2d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_blazepose_2d.zip), [`pose_blazepose_3d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_blazepose_3d.zip) | BlazePose, 33 landmarks |
+| [`pose_openpose_2d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_openpose_2d.zip), [`pose_openpose_3d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_openpose_3d.zip) | OpenPose, 17 keypoints |
+| [`pose_hrnet_2d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_hrnet_2d.zip), [`pose_hrnet_3d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_hrnet_3d.zip) | HRNet, 17 keypoints |
+| [`pose_vitpose_2d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_vitpose_2d.zip), [`pose_vitpose_3d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_vitpose_3d.zip) | ViTPose, 17 keypoints |
+| [`pose_nlf_3d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_nlf_3d.zip) | NLF, 24 joints |
+| [`pose_sam3d_body_3d.zip`](https://github.com/s2h22/SyncMMH/releases/download/v2.0/pose_sam3d_body_3d.zip) | SAM 3D Body, 70 joints |
 
-Each pose zip is used with `mocap.zip`. Videos and the original recording files are not distributed because participants can be identified. Version 1.3 stays under [Releases](https://github.com/s2h22/SyncMMH/releases) until version 2.0 is uploaded.
+Each pose zip is used with `mocap.zip`. Videos and the original recording files are not distributed because participants can be identified. Every release passes the checks in [`scripts/analysis/63_validate.py`](scripts/analysis/63_validate.py).
 
 ## Use
 
@@ -80,7 +80,7 @@ Offsets were estimated from the movement of the participant and every video was 
 
 ## To do
 
-- [x] Pose at 10 Hz (version 2.0, being computed)
+- [x] Pose at 10 Hz (version 2.0)
 - [ ] 20 Hz
 - [ ] 30 Hz
 - [ ] 60 Hz, every video frame
