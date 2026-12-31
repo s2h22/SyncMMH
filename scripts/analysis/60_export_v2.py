@@ -1,10 +1,10 @@
 """SyncMMH 2.0: lifts and carries only, one motion capture file per recording, and for each of six pose models separate files
 with its image positions (2d) and its three-dimensional joints (3d), all on the same video frames (every sixth frame, 10 Hz).
-metadata.csv has one row per motion and camera and links the files.
+metadata.xlsx (sheet trials) has one row per trial and camera and links the files.
 
 SRC (the earlier release made by 39_export_dataset.py) supplies the motion capture, the camera fits and the tables;
 the model results come from the work folders written with DENSE=1 (17, 19, 36, 37, 58, 59).
--> OUT/metadata.csv, OUT/mocap/sNN/<recording>.npz, OUT/pose/<model>/2d|3d/sNN/<recording>.npz
+-> OUT/metadata.xlsx, OUT/mocap/sNN/<recording>.npz, OUT/pose/<model>/2d|3d/sNN/<recording>.npz
 Usage: 60_export_v2.py SRC OUT [participant ...]     (SYNC = sync_offsets.csv of the repository)"""
 
 import os
