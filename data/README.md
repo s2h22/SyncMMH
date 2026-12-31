@@ -93,12 +93,12 @@ Scores are on the scale of each model and cannot be compared between models.
 
 | Model | 2d | 3d |
 |---|---|---|
-| BlazePose | 33 landmarks; score = visibility | 17 joints from VideoPose3D, relative to the pelvis; `c1_joints_blazepose` = the model's own 33 landmarks |
+| BlazePose | 33 landmarks; score = visibility | 17 joints from VideoPose3D, relative to the pelvis |
 | OpenPose, HRNet, ViTPose | 17 COCO keypoints | 17 joints from VideoPose3D, relative to the pelvis |
 | NLF | none | 24 SMPL joints, absolute; `c1_uncertainty` per joint |
 | SAM 3D Body | none | 70 joints (body, feet, hands), absolute |
 
-VideoPose3D turns a sequence of image keypoints into 3D joints. For BlazePose its result is closer to motion capture than the model's own 3D output (95 against 116 mm in 5,624 postures).
+VideoPose3D turns a sequence of image keypoints into 3D joints. BlazePose's own 3D output is not included: the VideoPose3D joints are closer to motion capture (95 against 116 mm in 5,624 postures).
 
 ### Model versions
 

@@ -5,7 +5,8 @@ metadata.xlsx (sheet trials) has one row per trial and camera and links the file
 SRC (the earlier release made by 39_export_dataset.py) supplies the motion capture, the camera fits and the tables;
 the model results come from the work folders written with DENSE=1 (17, 19, 36, 37, 58, 59).
 -> OUT/metadata.xlsx, OUT/mocap/sNN/<recording>.npz, OUT/pose/<model>/2d|3d/sNN/<recording>.npz
-Usage: 60_export_v2.py SRC OUT [participant ...]     (SYNC = sync_offsets.csv of the repository)"""
+Usage: 60_export_v2.py SRC OUT [participant ...]     (SYNC = sync_offsets.csv of the repository;
+STEP = distance between frames, 6 = 10 Hz, 3 = 20 Hz; VIEWS = views table of 68_missing_views.py)"""
 
 import os
 import sys
@@ -13,6 +14,7 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 import pandas as pd
 from synclib import W, rays
+import person
 
 STEP = int(os.environ.get("STEP", "6"))
 F = 620.0
@@ -102,20 +104,6 @@ def load(folder, name):
         return {k: z[k] for k in z.files}
 
 
-def track(fr, bx):
-    """the person followed in a video, as in 36_kp_models.py and 58_blazepose_heavy.py: index of the box, -1 = none"""
-    slot, last = np.full(len(fr), -1), None
-    for i in range(len(fr)):
-        q = np.where(np.isfinite(bx[i, :, 0]))[0]
-        if not len(q):
-            continue
-        c = bx[i, q, :2] + bx[i, q, 2:4] / 2
-        j = 0 if last is None else int(np.argmin(np.linalg.norm(c - last, axis=1)))
-        last = c[j]
-        slot[i] = q[j]
-    return slot
-
-
 def at(z, key, frames, shape):
     """rows of z[key] at the given frames, NaN where the frame is missing"""
     out = np.full((len(frames), *shape), np.nan, np.float32)
@@ -142,7 +130,7 @@ def recording(a):
         nlf = load("nlf_od" + SUF, name)
         if nlf is None:
             continue
-        slot = track(nlf["frame"], nlf["box"])
+        slot = person.slots(W + "person" + SUF, name, nlf["frame"], nlf["box"])  # the person followed (67_person.py)
         want = np.zeros(len(slot), bool)
         for x in v.itertuples():
             want |= (nlf["frame"] >= x.start_frame) & (nlf["frame"] <= x.end_frame)
@@ -178,7 +166,7 @@ def recording(a):
             P[m, "3d"] = dict(joints=np.round(at(k3, n, fr, (17, 3)), 4))
         bp, b3 = (load("bp_heavy_ctx", name) or load("bp_heavy", name)), load("bp3d" + SUF, name)
         P["blazepose", "2d"] = dict(keypoints=np.round(at(bp, "kp", fr, (33, 5))[..., [0, 1, 3]], 2))
-        P["blazepose", "3d"] = dict(joints=np.round(at(b3, "j3", fr, (17, 3)), 4), joints_blazepose=np.round(at(bp, "world", fr, (33, 3)), 4))
+        P["blazepose", "3d"] = dict(joints=np.round(at(b3, "j3", fr, (17, 3)), 4))  # 3D of BlazePose = its image positions lifted by VideoPose3D, as for the other image-only models
         for key, d in P.items():
             D[key].update(base)
             D[key].update({f"{cam}_{n}": x.astype(np.float32) for n, x in d.items()})
@@ -195,8 +183,6 @@ def recording(a):
         if not q:
             continue
         q["keypoint_names" if d == "2d" else "joint_names"] = np.array(TWO_D[m] if d == "2d" else THREE_D[m])
-        if (m, d) == ("blazepose", "3d"):
-            q["blazepose_joint_names"] = np.array(BLAZE)
         os.makedirs(f"{out}/pose/{m}/{d}/{s}", exist_ok=True)
         np.savez_compressed(f"{out}/pose/{m}/{d}/{s}/{rec}.npz", **q)
     J = Z["joints"]
@@ -211,7 +197,8 @@ if __name__ == "__main__":
     only = sys.argv[3:]
     M = pd.read_csv(src + "/motions.csv")
     M = M[M.activity.isin(["lift", "carry"])]
-    V = pd.read_csv(src + "/views.csv").merge(M[["motion", "start_sample", "end_sample"]], on="motion")
+    V = pd.read_csv(os.environ.get("VIEWS", src + "/views.csv"))  # VIEWS: the table of 68_missing_views.py, with the views that have no annotation
+    V = V[V.motion.isin(M.motion)].merge(M[["motion", "start_sample", "end_sample"]], on="motion")
     if only:
         V = V[V.motion.str[:3].isin(only)]
     S = pd.read_csv(os.environ["SYNC"])
@@ -242,8 +229,10 @@ if __name__ == "__main__":
         "shelf_level_origin shelf_level_destination duration_s "
         "H_origin_cm V_origin_cm A_origin_deg H_destination_cm V_destination_cm A_destination_deg D_cm "
         "RWL_origin_kg RWL_destination_kg recording mocap_file mocap_start_sample mocap_end_sample mocap_joints_present "
-        "camera video start_frame end_frame offset_frames rate tier aligned_with confirmed_by pose_frames"
+        "camera video start_frame end_frame frames_from offset_frames rate tier aligned_with confirmed_by pose_frames"
     ).split() + counts
+    if "frames_from" not in T:
+        T["frames_from"] = "annotation"
     T = T[T.pose_frames > 0][cols].sort_values(["trial", "camera"])
     # one workbook; a value is stored in one sheet only (trials refer to the other sheets by participant, box and shelf level)
     with pd.ExcelWriter(out + "/metadata.xlsx") as x:
