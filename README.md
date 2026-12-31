@@ -52,6 +52,8 @@ w = (t - i)[:, None, None]
 mocap = (1 - w) * m["joints"][i] + w * m["joints"][i + 1]   # (n_frames, 16, 3) at the instants of p["c1_joints"]
 ```
 
+`scripts/load_recording.py` does the same for every model: `Recording("data", "s02_lift_01").aligned("nlf", "c1")` returns motion capture and pose for the 12 joints all models share. `scripts/dataset_summary.py` prints the counts.
+
 All files, columns, and arrays: [data/README.md](data/README.md).
 
 ## Recordings
