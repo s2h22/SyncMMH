@@ -474,6 +474,7 @@ def decisions():
     x = a[0]
     y = 0
     ticks = []
+    ZF = 100 * J["common_fixed"]["flip"]
     for m in COLOR:
         for k, n in ((m, "One camera"), (m + "S", "One camera + stature"), (MULTI[m], "Several cameras")):
             q = J["common_" + k]
@@ -481,7 +482,10 @@ def decisions():
             x.barh(y, A, 0.72, color=COLOR[m], lw=0)
             x.barh(y, B, 0.72, left=A, color="white", edgecolor=COLOR[m], hatch="//////", lw=0.8)
             x.plot([100 * c for c in q["ci"]], [y, y], color=INK, lw=1)
-            x.text(max(100 * q["ci"][1], A + B) + 0.6, y, f"{100 * q['flip']:.1f}", va="center", bbox=dict(fc="white", ec="none", pad=0.8))
+            x0 = max(100 * q["ci"][1], A + B) + 0.6
+            if ZF - 3 < x0 < ZF + 0.9:  # keep the number clear of the dashed line
+                x0 = ZF + 0.9
+            x.text(x0, y, f"{100 * q['flip']:.1f}", va="center", bbox=dict(fc="white", ec="none", pad=0.8))
             ticks.append((y, n))
             y += 1
         x.text(29.8, y - 2, NAME[m], ha="right", va="center", color=INK, fontweight="bold")
