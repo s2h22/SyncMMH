@@ -45,10 +45,10 @@ Motion capture is in room coordinates, 3D pose in camera coordinates. `c1_camera
 | `H_origin_cm`, `V_origin_cm`, `A_origin_deg`, `H_destination_cm`, `V_destination_cm`, `A_destination_deg`, `D_cm` | Revised NIOSH lifting equation variables from motion capture: horizontal reach, hand height, asymmetry angle, vertical travel |
 | `RWL_origin_kg`, `RWL_destination_kg` | Recommended weight limit (frequency and coupling multipliers 1); 0 outside the limits of the equation |
 | `recording`, `mocap_file` | Recording and its motion capture file |
-| `mocap_start_sample`, `mocap_end_sample` | Trial in motion capture samples (from 0) |
+| `mocap_start_sample`, `mocap_end_sample` | Trial in motion capture samples (from 0), one start and end for all cameras. The lifting variables are taken here: select pose frames by `c1_mocap_sample`, not by `start_frame` |
 | `mocap_joints_present` | Share of the 16 joints captured during the trial |
 | `camera`, `video` | Camera (`c1` to `c5`) and original video number |
-| `start_frame`, `end_frame` | Trial in video frames (from 0, 59.94 Hz) |
+| `start_frame`, `end_frame` | Trial in video frames (from 0, 59.94 Hz), as annotated for this camera; a few frames from the trial start (median 2) |
 | `offset_frames`, `rate` | `mocap_sample = offset_frames + rate × video_frame` |
 | `tier`, `aligned_with`, `confirmed_by` | Quality of the synchronization (below) |
 | `pose_frames` | Frames of the trial with a pose |
