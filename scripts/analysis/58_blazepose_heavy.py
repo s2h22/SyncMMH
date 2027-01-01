@@ -6,12 +6,15 @@ depth, visibility, presence), world (n, 33, 3: metres, origin between the hips).
 Usage: 58_blazepose_heavy.py [LIMIT]   (environment with mediapipe, av, opencv; needs the videos; NP processes)"""
 
 import os, sys, glob, time
+import person
 import numpy as np, av, cv2
 from multiprocessing import Pool
 
 W = os.path.join(os.environ.get("SYNCMMH_WORK", "work"), "")
 RAW = os.path.join(os.environ.get("SYNCMMH_RAW", "raw"), "")
 IN, OUT = W + "nlf_od_dense/", W + "bp_heavy/"
+MERGE = bool(os.environ.get("MERGE"))  # a stored result is kept and only the frames it lacks are computed
+FOLLOW = os.environ.get("FOLLOW")  # a file that exists while the run that writes the input is going on: wait for its results
 CONTEXT = bool(os.environ.get("CONTEXT"))  # second pass: also the frames around each lift that 36_kp_models.py used (work/kp_dense),
 if CONTEXT:  # which VideoPose3D needs; frames of the first pass are copied -> work/bp_heavy_ctx
     IN, OUT, FIRST = W + "kp_dense/", W + "bp_heavy_ctx/", OUT
@@ -31,21 +34,6 @@ def source(px):
     return np.stack([u * G[5] * (1 + G[6] * v + G[7] * v * v) + G[1], Y * d + G[2]], -1).astype(np.float32)
 
 
-def track(fr, bx):
-    """one person per video, as in 36_kp_models.py: the largest box first, then the box nearest to the last one"""
-    B, last = np.full((len(fr), 4), np.nan), None
-    for i in range(len(fr)):
-        q = bx[i][np.isfinite(bx[i, :, 0])]
-        if not len(q):
-            continue
-        c = q[:, :2] + q[:, 2:4] / 2
-        j = 0 if last is None else int(np.argmin(np.linalg.norm(c - last, axis=1)))
-        last = c[j]
-        B[i] = [*q[j, :2], *q[j, 2:4]]
-    ok = np.isfinite(B[:, 0])
-    return {int(f): b for f, b in zip(fr[ok], B[ok])}, fr
-
-
 def one(n):
     import mediapipe as mp
     from mediapipe.tasks.python import vision, BaseOptions
@@ -56,11 +44,13 @@ def one(n):
         if CONTEXT:
             b = z["box"].astype(float)
             fr, box = z["frame"], {int(f): [x[0], x[1], x[2] - x[0], x[3] - x[1]] for f, x in zip(z["frame"], b) if np.isfinite(x[0])}
-            if os.path.exists(FIRST + n):
-                with np.load(FIRST + n) as q:
-                    old = {int(f): (k, w) for f, k, w in zip(q["frame"], q["kp"], q["world"])}
         else:
-            box, fr = track(z["frame"], z["box"])
+            fr = z["frame"]
+            box = {int(f): [b[0], b[1], b[2] - b[0], b[3] - b[1]] for f, b in zip(*person.boxes(W + "person_dense", n, fr, z["box"]))}
+        for p in ([FIRST + n] if CONTEXT else []) + ([OUT + n] if MERGE else []):
+            if os.path.exists(p):
+                with np.load(p) as q:
+                    old.update({int(f): (k, w) for f, k, w in zip(q["frame"], q["kp"], q["world"])})
         cam, video = n.split("_")[0], n[:-4].split("_")[-1]
         det = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(base_options=BaseOptions(model_asset_path=MODEL), running_mode=vision.RunningMode.IMAGE, num_poses=1))
         K, Wd = np.full((len(fr), 33, 5), np.nan, np.float32), np.full((len(fr), 33, 3), np.nan, np.float32)
@@ -112,18 +102,27 @@ def one(n):
         return n, repr(e)[:150], 0
 
 
+def lacks(n):
+    """the stored result is missing or has not every frame of the input"""
+    if not os.path.exists(OUT + n):
+        return True
+    with np.load(IN + n) as a, np.load(OUT + n) as b:
+        return not np.isin(a["frame"], b["frame"]).all()
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     lim = int(sys.argv[1]) if len(sys.argv) > 1 else 0
     t0, done, n = time.time(), set(), 0
     with Pool(int(os.environ.get("NP", "6"))) as P:
         while True:  # follows the NLF run: takes its files as they appear
+            running = os.path.exists(FOLLOW or W + "nlf_dense_running")  # read before the list is made, or the last files could be missed
             J = sorted(os.path.basename(f) for f in glob.glob(IN + "c*.npz"))
-            J = [j for j in J if j not in done and not os.path.exists(OUT + j)]
+            J = [j for j in J if j not in done and (lacks(j) if MERGE else not os.path.exists(OUT + j))]
             if lim:
                 J = J[: lim - len(done)]
             if not J:
-                if lim or CONTEXT or os.environ.get("ONCE") or not os.path.exists(W + "nlf_dense_running"):
+                if lim or os.environ.get("ONCE") or not running or (CONTEXT and not FOLLOW):
                     break
                 time.sleep(60)
                 continue

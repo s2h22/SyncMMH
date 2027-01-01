@@ -17,9 +17,9 @@ LIMIT = int(os.environ.get("LIMIT", "0"))  # only the first videos, for a quick 
 
 
 TIER_S = bool(os.environ.get("VIEWS"))  # VIEWS = the public views.csv: work on tier S, results go to <folder>_s
-DENSE = TIER_S and bool(os.environ.get("DENSE"))  # with DENSE=1: every tier, whole lifts at 10 Hz, results go to <folder>_dense
+DENSE = TIER_S and bool(os.environ.get("DENSE"))  # with DENSE=1: every tier, whole lifts on the grid of STEP, results go to <folder>_dense
 SUFFIX = "_dense" if DENSE else "_s" if TIER_S else ""
-STEP = 6
+STEP = int(os.environ.get("STEP", "6"))  # distance between frames inside a lift: 6 = 10 Hz, 3 = 20 Hz, 2 = 30 Hz, 1 = 60 Hz
 MERGE = bool(os.environ.get("MERGE"))  # a stored result is not skipped: the frames it lacks are computed and added to it
 
 
@@ -31,7 +31,7 @@ def tier_s_lifts():
 
 
 def dense_frames(a, b):
-    """every sixth frame of the video (10 Hz) inside a lift"""
+    """every STEP-th frame of the video inside a lift (every sixth: 10 Hz)"""
     return list(range(-(-a // STEP) * STEP, b + 1, STEP))
 
 

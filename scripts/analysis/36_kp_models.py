@@ -7,7 +7,8 @@ from av.codec.hwaccel import HWAccel
 import sys, os, time, threading, queue, numpy as np, pandas as pd, av, torch, torch.nn.functional as TF
 from synclib import W, GLENS, SV
 from paths import RAW, MODELS as K, THIRD_PARTY as H
-from od_video import superview as src, TIER_S, SUFFIX, tier_s_lifts
+from od_video import superview as src, TIER_S, SUFFIX, MERGE, tier_s_lifts
+import person
 
 OUT = W + os.environ.get("KPOUT", "kp") + "/"
 os.makedirs(OUT, exist_ok=True)
@@ -16,6 +17,7 @@ ND = int(os.environ.get("ND", "8"))
 LIMIT = int(os.environ.get("LIMIT", "0"))
 STEP = int(os.environ.get("STEP", "6"))
 PAD = 146
+BATCH = int(os.environ.get("BATCH", "32"))  # frames per batch; smaller needs less GPU memory
 MODELS = os.environ.get("MODELS", "op,hr,vp").split(",")
 torch.backends.cudnn.benchmark = True
 
@@ -153,7 +155,7 @@ def jobs():
     for (s, c, f), g in S.groupby(["s", "cam", "file"]):
         n = W + f"nlf_od{SUFFIX}/{c}_s{s}_{f}.npz"
         out = OUT + os.path.basename(n)
-        if os.path.exists(out) or not os.path.exists(n):
+        if (os.path.exists(out) and not MERGE) or not os.path.exists(n):
             continue
         z = np.load(n)
         fr = z["frame"]
@@ -162,7 +164,14 @@ def jobs():
         for x, y in zip(g.start, g.end):
             if (s, c, f, x, y) in need:
                 k |= set(range(max(0, (x - PAD) // STEP * STEP), y + PAD + STEP, STEP))
-        J.append((out, f"{RAW}{c}/{f}.MP4", np.array(sorted(k)), track(fr, bx)))
+        if os.path.exists(out):  # MERGE: only the frames that the stored result lacks
+            with np.load(out) as q:
+                if {"op", "hr", "vp"} & set(q.files) != set(MODELS):
+                    sys.exit(f"{out} holds other models than MODELS: a merge needs the same ones")
+                k -= set(q["frame"].tolist())
+            if not k:
+                continue
+        J.append((out, f"{RAW}{c}/{f}.MP4", np.array(sorted(k)), person.boxes(W + "person" + SUFFIX, os.path.basename(n), fr, bx) if SUFFIX else track(fr, bx)))
     np.random.default_rng(1).shuffle(J)
     return J[:LIMIT] if LIMIT else J
 
@@ -216,7 +225,7 @@ def dec():
                             i += 1
                             while i < len(w) and w[i] <= n_:
                                 i += 1
-                            if len(buf) == 32:
+                            if len(buf) == BATCH:
                                 Q.put((out, np.stack(buf), ids, False))
                                 buf = []
                                 ids = []
@@ -290,7 +299,14 @@ if __name__ == "__main__":
             n += len(ids)
         if end is True and R:
             t = out + ".tmp.npz"
-            np.savez_compressed(t, **{k: np.concatenate([r[k] for r in R]) for k in R[0]})
+            d = {k: np.concatenate([r[k] for r in R]) for k in R[0]}
+            if MERGE and os.path.exists(out):  # stored frames stay as they are
+                with np.load(out) as q:
+                    new = ~np.isin(d["frame"], q["frame"])
+                    d = {k: np.concatenate([q[k], v[new]]) for k, v in d.items()}
+                i_ = np.argsort(d["frame"], kind="stable")
+                d = {k: v[i_] for k, v in d.items()}
+            np.savez_compressed(t, **d)
             os.replace(t, out)
             nv += 1
             if nv % 5 == 1:

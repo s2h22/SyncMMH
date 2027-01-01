@@ -1,7 +1,5 @@
 # Data
 
-> In preparation: `metadata.xlsx` holds the sheets `participants`, `boxes`, and `shelves` so far. The sheet `trials`, the motion capture, and the pose files follow with the release.
-
 ```
 metadata.xlsx                          sheets: trials, participants, boxes, shelves
 mocap/s02/s02_lift_01.npz              motion capture of one recording, 60 Hz
@@ -15,7 +13,7 @@ A recording is one motion capture take with about ten trials (lifts or carries).
 
 - Pose and motion capture files of a recording have the same name.
 - Each pose file gives the motion capture sample of every frame (`c1_mocap_sample` for camera 1). It is fractional: interpolate.
-- Within a camera, all models have the same frames (`c1_frame`): whole trials, every sixth video frame (10 Hz).
+- Within a camera, all models have the same frames (`c1_frame`): whole trials, every third video frame (20 Hz).
 - A frame without a result is NaN.
 
 ```python
@@ -48,7 +46,8 @@ Motion capture is in room coordinates, 3D pose in camera coordinates. `c1_camera
 | `mocap_start_sample`, `mocap_end_sample` | Trial in motion capture samples (from 0), one start and end for all cameras. The lifting variables are taken here: select pose frames by `c1_mocap_sample`, not by `start_frame` |
 | `mocap_joints_present` | Share of the 16 joints captured during the trial |
 | `camera`, `video` | Camera (`c1` to `c5`) and original video number |
-| `start_frame`, `end_frame` | Trial in video frames (from 0, 59.94 Hz), as annotated for this camera; a few frames from the trial start (median 2) |
+| `start_frame`, `end_frame` | Trial in video frames (from 0, 59.94 Hz); annotated frames are a few frames from the trial start (median 2) |
+| `frames_from` | Origin of `start_frame` and `end_frame`: `annotation`, or `motion capture` for 242 views whose video annotation lacks the trial. Their frames follow from the motion capture samples of the trial and the timing of the camera |
 | `offset_frames`, `rate` | `mocap_sample = offset_frames + rate × video_frame` |
 | `tier`, `aligned_with`, `confirmed_by` | Quality of the synchronization (below) |
 | `pose_frames` | Frames of the trial with a pose |

@@ -309,7 +309,12 @@ if __name__ == "__main__":
     T = X.get("trials", pd.DataFrame())
     counts = [f"{m}_{k}_frames" for m, k in KINDS]
     need = "trial participant activity box direction shelves shelf_level_origin shelf_level_destination duration_s H_origin_cm V_origin_cm A_origin_deg H_destination_cm V_destination_cm A_destination_deg D_cm RWL_origin_kg RWL_destination_kg recording mocap_file mocap_start_sample mocap_end_sample mocap_joints_present camera video start_frame end_frame offset_frames rate tier aligned_with confirmed_by pose_frames".split() + counts
-    check(1, list(X) == ["trials", "participants", "boxes", "shelves"] and set(need) == set(T.columns), "sheets and columns of metadata.xlsx", (list(X), set(need) ^ set(T.columns)))
+    check(1, list(X) == ["trials", "participants", "boxes", "shelves"] and set(need) == set(T.columns) - {"frames_from"}, "sheets and columns of metadata.xlsx", (list(X), set(need) ^ set(T.columns)))
+    check(1, "frames_from" in T or step == 6, "origin of the frames given (column frames_from, since 2.1)")
+    if "frames_from" in T:  # since 2.1: views without an annotation take their frames from the motion capture samples of the trial
+        A = T[T.frames_from == "motion capture"]
+        gap = [abs((A[f"mocap_{e}_sample"] - A.offset_frames) / A.rate - A[f"{e}_frame"]).max() if len(A) else 0 for e in ("start", "end")]
+        check(2, T.frames_from.isin(["annotation", "motion capture"]).all() and max(gap) <= 0.51, "frames taken from the motion capture follow the timing of their camera", (len(A), gap))
     files = {(m, k): {f[:-4] for _, _, fs in os.walk(f"{root}/pose/{m}/{k}") for f in fs} for m, k in KINDS}
     files["mocap"] = {f[:-4] for _, _, fs in os.walk(root + "/mocap") for f in fs}
     check(1, all(v == set(T.recording) for v in files.values()), "one file per recording for the motion capture and every model", {str(k): len(v) for k, v in files.items() if v != set(T.recording)})
@@ -384,6 +389,12 @@ if __name__ == "__main__":
         lost = set(zip(T0.trial, T0.camera)) - set(zip(T.trial, T.camera))
         m = T0.merge(T, on=["trial", "camera"], suffixes=("_a", "_b"))
         moved = [c for c in ("start_frame", "end_frame", "offset_frames", "rate", "tier", "video") if not m[c + "_a"].equals(m[c + "_b"])]
+        new = T[~pd.MultiIndex.from_frame(T[["trial", "camera"]]).isin(pd.MultiIndex.from_frame(T0[["trial", "camera"]]))]
+        N["added_views"] = len(new)
+        if "frames_from" in T:
+            was = T0.frames_from if "frames_from" in T0 else pd.Series("annotation", T0.index)
+            b = T0[["trial", "camera"]].assign(was=was).merge(T[["trial", "camera", "frames_from"]], on=["trial", "camera"])
+            check(10, (b.was == b.frames_from).all(), "previous release: origin of the frames unchanged", int((b.was != b.frames_from).sum()))
         check(10, not lost and not moved, "previous release: every trial and camera kept, timing unchanged", (len(lost), moved))
     forbidden = [w.strip() for w in open(os.environ["NAMES"]) if w.strip()] if os.environ.get("NAMES") else []
     check(11, bool(forbidden) or bool(os.environ.get("NONAMES")), "a list of forbidden words was given (NAMES)")

@@ -16,6 +16,9 @@ HZ = 60000 / 1001 / 50
 sys.path.insert(0, H + "VideoPose3D")
 from model import TemporalModel
 
+if os.environ.get("VIEWS"):
+    from od_video import dense_frames
+
 N = TemporalModel(17, 2, 17, filter_widths=[3] * 5, causal=False, dropout=0.25, channels=1024)
 N.load_state_dict(
     torch.load(K + "videopose3d_coco.bin", map_location="cpu", weights_only=True)["model_pos"], strict=True
@@ -60,21 +63,70 @@ def lift(fr, uv, t):
     return np.stack([np.interp(t, g, o[:, j, c]) for j in range(17) for c in range(3)], 1).reshape(-1, 17, 3)
 
 
+def ends(g):
+    """the six frames at the ends of every lift that the NLF run adds to the grid"""
+    return np.unique([f for x, y in zip(g.start, g.end) for f in (x, x + 6, x + 12, y - 12, y - 6, y)])
+
+
+def phases(fr, t, extra, step):
+    """(wanted frames, usable input frames) per 10 Hz sequence. The network always reads a sequence at 10 Hz: a wanted frame is
+    lifted from the input frames that lie a multiple of six frames away, so a value does not depend on which other frames exist."""
+    p = np.where(t % step == 0, t % 6, 0)
+    for q in np.unique(p):
+        yield p == q, (fr % 6 == q) | (np.isin(fr, extra) if q == 0 else False)
+
+
+def dense(fr, uv, g, old, step, enough, found=None, with_ends=True):
+    """lifted joints of one video on the grid: stored frames (old = frames, joints) are kept, the others computed -> frames, joints"""
+    F_, J_ = ([old[0]], [old[1]]) if old is not None else ([], [])
+    have = old[0] if old is not None else np.zeros(0, int)
+    extra = ends(g)
+    for x, y in zip(g.start, g.end):
+        t = np.unique(([x, x + 6, x + 12, y - 12, y - 6, y] if with_ends else []) + dense_frames(x - 1, y - 1))  # start and end count from 1, video frames from 0
+        t = t[~np.isin(t, have)]
+        for a, use in phases(fr, t, extra, step):
+            if not enough((use & (fr >= x - PAD) & (fr <= y + PAD)).sum(), x, y):
+                continue  # too few input frames of this sequence around the lift
+            j = lift(fr[use], uv[use], t[a].astype(float))
+            if found is not None:
+                j[~np.isin(t[a], found)] = np.nan  # no result of the model in this frame: no 3D either (the lifting only bridges it for its neighbours)
+            F_.append(t[a])
+            J_.append(j)
+    if not F_:
+        return np.zeros(0, np.int32), np.zeros((0, 17, 3), np.float32)
+    f, i = np.unique(np.concatenate(F_), return_index=True)
+    return f.astype(np.int32), np.concatenate(J_)[i].astype(np.float32)
+
+
 if __name__ == "__main__":
     S = pd.read_parquet(W + "rnle.parquet", columns=["s", "cam", "file", "start", "end"])
     if os.environ.get("VIEWS"):  # tier S (set KPOUT=kp_s and KP3D=kp3d_s)
-        from od_video import tier_s_lifts, dense_frames, DENSE
+        from od_video import tier_s_lifts, dense_frames, DENSE, MERGE, STEP
 
         S = tier_s_lifts()
     n = 0
     for (s, c, f), g in S.groupby(["s", "cam", "file"]):
         b = f"{c}_s{s}_{f}.npz"
-        if not os.path.exists(IN + b) or os.path.exists(OUT + b):
+        if not os.path.exists(IN + b) or (os.path.exists(OUT + b) and not (DENSE and MERGE)):
             continue
         z = np.load(IN + b)
         fr = z["frame"]
         own = z["own"]
         D = {}
+        if DENSE:  # whole lifts on the grid; with MERGE the stored frames stay as they are
+            old = None
+            if os.path.exists(OUT + b):
+                with np.load(OUT + b) as q:
+                    i = np.unique(q["frame"], return_index=True)[1]
+                    old = {k: q[k][i] for k in q.files if k in ("frame", "op", "hr", "vp")}
+            for m in [k for k in ("op", "hr", "vp") if k in z.files]:
+                D["frame"], D[m] = dense(fr, z[m][..., :2].astype(float), g, old and (old["frame"], old[m]), STEP, lambda k, x, y: k >= (y - x + 2 * PAD) / 6 * 0.6)
+            if old is not None and len(D["frame"]) == len(old["frame"]):
+                continue
+            np.savez_compressed(OUT + b + ".tmp.npz", **D)
+            os.replace(OUT + b + ".tmp.npz", OUT + b)
+            n += 1
+            continue
         A = []
         for x, y in zip(g.start, g.end):
             a = (fr >= x - PAD) & (fr <= y + PAD) & (DENSE | ~own)  # DENSE: the frames inside the lift come from the NLF run

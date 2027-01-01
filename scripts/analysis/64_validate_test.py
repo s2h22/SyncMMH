@@ -124,6 +124,9 @@ FAULTS = {  # name: (expected check, change)
     "camera fit changed since the previous release": (10, lambda d: mocap(d, lambda q: q.__setitem__("c1_camera", q["c1_camera"] + 1e-3))),
     "uncertainty changed since the previous release": (10, lambda d: edit(d, "nlf", "3d", lambda q: q.__setitem__("c1_uncertainty", q["c1_uncertainty"] * 1.01))),
     "value changed since the previous release": (10, lambda d: edit(d, "nlf", "3d", lambda q: q["c1_joints"].__setitem__((5, 3, 1), q["c1_joints"][5, 3, 1] + 0.01))),
+    "frames of an added view late": (2, lambda d: table(d, lambda t: [t.__setitem__("frames_from", np.where(t.index == t.index[0], "motion capture", "annotation")), t.__setitem__("end_frame", t.end_frame + np.where(t.index == t.index[0], 3, 0))])),
+    "origin of the frames missing": (1, lambda d: table(d, lambda t: t.drop(columns="frames_from", inplace=True))),
+    "unknown origin of the frames": (2, lambda d: table(d, lambda t: t.__setitem__("frames_from", "guess"))),
     "trial lost since the previous release": (10, lambda d: table(d, lambda t: t.drop(index=t.index[:3], inplace=True) if True else None)),
 }
 

@@ -1,5 +1,5 @@
 """SyncMMH 2.0: lifts and carries only, one motion capture file per recording, and for each of six pose models separate files
-with its image positions (2d) and its three-dimensional joints (3d), all on the same video frames (every sixth frame, 10 Hz).
+with its image positions (2d) and its three-dimensional joints (3d), all on the same video frames (every STEP-th frame).
 metadata.xlsx (sheet trials) has one row per trial and camera and links the files.
 
 SRC (the earlier release made by 39_export_dataset.py) supplies the motion capture, the camera fits and the tables;

@@ -1,6 +1,6 @@
 """Clip for the README: motion capture in 3D, and motion capture with each of the six pose models in the image of one camera.
 Reads a SyncMMH 2.0 folder (metadata.xlsx, mocap/, pose/); only skeletons are drawn. Shown at 30 frames per second: the motion
-capture at its own samples, the pose models (stored at 10 Hz) interpolated between their samples.
+capture at its own samples, the pose models (stored at a lower rate) interpolated between their samples.
 
 Usage: 61_render_models.py DATA RECORDING CAMERA OUT.gif [trial ...]     (LOADER = folder of load_recording.py)"""
 

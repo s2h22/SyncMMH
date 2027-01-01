@@ -1,7 +1,7 @@
 """Load one recording of SyncMMH: motion capture and the pose of any model on the same time axis.
 
 from load_recording import Recording
-r = Recording("data", "s03_lift_01")           # folder with metadata.csv, mocap/ and pose/
+r = Recording("data", "s03_lift_01")           # folder with metadata.xlsx, mocap/ and pose/
 mocap, pose, names = r.aligned("vitpose", "c1")            # 12 common joints, 3D, camera axes, m
 mocap, pose, names = r.aligned("vitpose", "c1", "2d")      # the same in pixels of the undistorted image
 
